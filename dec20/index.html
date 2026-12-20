@@ -28,6 +28,15 @@ table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}td,th{
 <p class="note">Each count is out of six. We added Mistral and DeepSeek as exploratory comparisons. Costs cover the six case runs in US dollars. They exclude setup checks and interrupted attempts.</p>
 <p class="note">One AI reviewer checked reports against private criteria with model labels removed. Independent review is pending. The web can change between runs, and one case per task type is too few to rank the models reliably.</p>
 </section>
+<section id="interface">
+<p class="date">Qwen rerun · Same six cases</p>
+<h2>Did simpler tool calls help?</h2>
+<p>We changed the command instructions and let Qwen send JSON directly. Previously it had to wrap that JSON in shell quotes. The tools, case prompts and 35-call allowance stayed the same.</p>
+<p id="change">Invalid actions fell from 61 to 23. In each round, the two models got 3 of 12 decisions right and earned one full pass.</p>
+<div style="overflow-x:auto"><table id="format-results" style="min-width:580px"><thead><tr><th>Measure</th><th>Qwen3.8 · original</th><th>Revised</th><th>Qwen4 · original</th><th>Revised</th></tr></thead><tbody><tr><td>Full passes</td><td>1/6</td><td>1/6</td><td>0/6</td><td>0/6</td></tr><tr><td>Correct decisions</td><td>2/6</td><td>1/6</td><td>1/6</td><td>2/6</td></tr><tr><td>Reports</td><td>5/6</td><td>6/6</td><td>5/6</td><td>5/6</td></tr><tr><td>Invalid actions</td><td>16/197 (8%)</td><td>5/179 (3%)</td><td>45/178 (25%)</td><td>18/159 (11%)</td></tr><tr><td>Tool errors</td><td>25</td><td>23</td><td>22</td><td>32</td></tr><tr><td>Of which, page or file fetches</td><td>15</td><td>8</td><td>13</td><td>18</td></tr><tr><td>Of which, local analysis</td><td>10</td><td>8</td><td>8</td><td>12</td></tr><tr><td>Model calls</td><td>203</td><td>192</td><td>195</td><td>188</td></tr><tr><td>Cost</td><td>$2.06</td><td>$1.81</td><td>$0.14</td><td>$0.12</td></tr></tbody></table></div>
+<p class="note">Invalid actions failed before a tool could run. Tool errors include missing pages and failed code. Each model ran once per case under each setup. Live search results can differ between attempts.</p>
+<p class="note">We discarded an earlier test batch after finding that the report builder could omit evidence. We fixed the issue and reran both models on all six cases.</p>
+</section>
 <section id="results">
 <p class="date">20 December 2026 · 12 investigations · 2 prompts each</p>
 <h2>Earlier runs with token limits</h2>
