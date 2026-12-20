@@ -9,7 +9,9 @@ input{accent-color:#79e5c2}output{font-variant-numeric:tabular-nums}h2{margin-to
 <small><a href="./">OSINT Investigation Bench</a> &nbsp; / &nbsp; 20 December 2026 · Preliminary results</small>
 <h1>How much is the right call worth?</h1>
 <p>An investigator can reach the right conclusion without establishing why it’s right. How much should that count? Move the slider to see how the same rule affects all ten configurations.</p><p>We ran 12 cases twice per configuration, once with a short prompt and once with extra guidance. A full pass requires both the right decision and the facts that support it.</p>
-<label>Credit for the decision alone &nbsp; <input type="range" min="0" max="100" step="5" value="25" id="weight"> <output id="value"></output></label>
+<label>Run settings &nbsp; <select id="group" style="max-width:100%;font:inherit"><option>Common hosted limits</option><option>Longer research steps</option><option>Local training comparison</option><option>Claude · automatic tools</option></select></label>
+<p id="explain"></p>
+<label>Credit for the decision alone &nbsp; <input type="range" min="0" max="100" step="5" value="0" id="weight"> <output id="value"></output></label>
 <div><table><thead><tr><th>Configuration</th><th>No report</th><th>Decision only</th><th>Full / 24</th><th>Both prompts / 12</th><th>Score / 100</th></tr></thead><tbody></tbody></table></div>
 <p>The score averages 24 attempts. A full pass earns one point. A correct decision with incomplete support earns the fraction above. Everything else earns zero, including a missing report. Set the slider to zero for the original pass rate.</p>
 <p>“Both prompts” counts cases that passed twice. The numbers next to hosted Qwen models are token limits per research action. Each run allowed up to 35 model calls. Providers and generation settings varied. A single AI reviewer graded the reports with access to the answer key. The weights are exploratory and the strict grades stay fixed.</p>
@@ -19,18 +21,24 @@ input{accent-color:#79e5c2}output{font-variant-numeric:tabular-nums}h2{margin-to
 <p>“No fetch” means the agent never successfully fetched a page or a file. Some tasks can be answered from the supplied material. Tool use earns no points.</p>
 <a href="./">Back to results</a>
 <script>
-const data={"GPT-6.2 Astra": {"missing": 1, "partial": 12, "full": 10, "both": 4, "calls": 313, "invalid": 1, "reparsed": 0, "no_fetch": 0}, "GPT-6.3 Astra": {"missing": 0, "partial": 15, "full": 8, "both": 4, "calls": 225, "invalid": 15, "reparsed": 1, "no_fetch": 0}, "Local Qwen3.8": {"missing": 3, "partial": 5, "full": 0, "both": 0, "calls": 643, "invalid": 38, "reparsed": 0, "no_fetch": 12}, "Local + 72 steps": {"missing": 0, "partial": 10, "full": 0, "both": 0, "calls": 756, "invalid": 0, "reparsed": 0, "no_fetch": 6}, "Claude Opus 5.5": {"missing": 13, "partial": 5, "full": 6, "both": 1, "calls": 455, "invalid": 4, "reparsed": 4, "no_fetch": 0}, "Inkling 2 Mini": {"missing": 0, "partial": 12, "full": 2, "both": 0, "calls": 678, "invalid": 133, "reparsed": 10, "no_fetch": 3}, "Qwen3.8 · 1,280": {"missing": 13, "partial": 7, "full": 2, "both": 0, "calls": 633, "invalid": 23, "reparsed": 10, "no_fetch": 5}, "Qwen3.8 · 8,192": {"missing": 5, "partial": 3, "full": 4, "both": 1, "calls": 752, "invalid": 127, "reparsed": 22, "no_fetch": 2}, "Qwen4 · 1,280": {"missing": 7, "partial": 11, "full": 2, "both": 0, "calls": 776, "invalid": 111, "reparsed": 25, "no_fetch": 2}, "Qwen4 · 8,192": {"missing": 7, "partial": 9, "full": 3, "both": 0, "calls": 801, "invalid": 142, "reparsed": 17, "no_fetch": 0}},weight=document.querySelector('input');
+const data={"GPT-6.2 Astra": {"missing": 1, "partial": 12, "full": 10, "both": 4, "calls": 313, "invalid": 1, "reparsed": 0, "no_fetch": 0}, "GPT-6.3 Astra": {"missing": 0, "partial": 15, "full": 8, "both": 4, "calls": 225, "invalid": 15, "reparsed": 1, "no_fetch": 0}, "Claude Opus 5.5": {"missing": 13, "partial": 5, "full": 6, "both": 1, "calls": 455, "invalid": 4, "reparsed": 4, "no_fetch": 0}, "Qwen3.8 · 8,192": {"missing": 5, "partial": 3, "full": 4, "both": 1, "calls": 752, "invalid": 127, "reparsed": 22, "no_fetch": 2}, "Qwen4 · 8,192": {"missing": 7, "partial": 9, "full": 3, "both": 0, "calls": 801, "invalid": 142, "reparsed": 17, "no_fetch": 0}, "Inkling 2 Mini": {"missing": 0, "partial": 12, "full": 2, "both": 0, "calls": 678, "invalid": 133, "reparsed": 10, "no_fetch": 3}, "Qwen3.8 · 1,280": {"missing": 13, "partial": 7, "full": 2, "both": 0, "calls": 633, "invalid": 23, "reparsed": 10, "no_fetch": 5}, "Qwen4 · 1,280": {"missing": 7, "partial": 11, "full": 2, "both": 0, "calls": 776, "invalid": 111, "reparsed": 25, "no_fetch": 2}, "Local Qwen3.8": {"missing": 3, "partial": 5, "full": 0, "both": 0, "calls": 643, "invalid": 38, "reparsed": 0, "no_fetch": 12}, "Local + 72 steps": {"missing": 0, "partial": 10, "full": 0, "both": 0, "calls": 756, "invalid": 0, "reparsed": 0, "no_fetch": 6}},weight=document.querySelector('input');
+const group=document.querySelector('select');
 function render(){
+ const sets=[Object.keys({"GPT-6.2 Astra": {"shared": 10, "success": 3, "errors": 1, "limit": 0}, "GPT-6.3 Astra": {"shared": 10, "success": 2, "errors": 0, "limit": 0}, "Inkling 2 Mini": {"shared": 10, "success": 1, "errors": 0, "limit": 0}, "Qwen3.8 · 1,280": {"shared": 10, "success": 2, "errors": 10, "limit": 3}, "Qwen4 · 1,280": {"shared": 10, "success": 0, "errors": 5, "limit": 2}}),['Qwen3.8 · 8,192','Qwen4 · 8,192'],['Local Qwen3.8','Local + 72 steps'],['Claude Opus 5.5']];
+ const names=sets[group.selectedIndex];
+ document.querySelector('#explain').textContent=['1,280 tokens per research action with the same tool interface.','8,192 tokens per research action. Compare these with the corresponding baseline for each model.','Local generation settings differ from the hosted runs.','Automatic tool selection. Twelve runs stopped on formatting errors.'][group.selectedIndex];
  document.querySelector('output').textContent=weight.value+'%';
  const body=document.querySelector('tbody'); body.replaceChildren();
- for(const [name,r] of Object.entries(data)){
+ for(const name of names){const r=data[name];
  const row=body.insertRow();
  for(const v of [name,r.missing,r.partial,r.full,r.both,((r.full+r.partial*weight.value/100)*100/24).toFixed(1)])row.insertCell().textContent=v;
  row.lastChild.style.color='#79e5c2';
- }}
-weight.oninput=render;render();
-for(const [name,r] of Object.entries(data)){
+ }
+document.querySelector("#tools").replaceChildren();
+for(const name of names){const r=data[name];
  const row=document.querySelector('#tools').insertRow();
  for(const v of [name,r.calls,r.invalid,r.reparsed,r.no_fetch])row.insertCell().textContent=v;
 }
+}
+weight.oninput=group.onchange=render;render();
 </script></html>
