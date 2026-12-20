@@ -1,36 +1,68 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OSINT Investigation Bench · December experiments</title>
 <link rel="canonical" href="https://osint.anormalm.com/dec20/">
-<title>OSINT Investigation Bench · How much is the right call worth?</title>
 <style>
-body{margin:5vh auto;padding:0 5%;max-width:1100px;background:#10151c;color:#edf1f6;font:17px/1.5 system-ui}h1{font:normal clamp(32px,4.7vw,56px) Georgia;margin:.5em 0}p{max-width:76ch;color:#bfccdc}a,output,b{color:#79e5c2}table{width:100%;border-collapse:collapse;white-space:nowrap}td,th{text-align:right;padding:.52em;border-bottom:1px solid #314255}th:first-child,td:first-child{text-align:left}th{font-size:14px;color:#abc6df}tr:hover{background:#1d2a39}div{overflow:auto}label{display:block;margin:1.4em 0}input{vertical-align:middle;width:min(300px,70vw);accent-color:#79e5c2}small{color:#a5b6c6}
-input{accent-color:#79e5c2}output{font-variant-numeric:tabular-nums}h2{margin-top:2em}a{text-underline-offset:.2em}
-@media(max-width:760px){body{font-size:16px}label{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px}input{grid-row:2;grid-column:1/3;width:100%;margin:0}table{font-size:14px}td:first-child,th:first-child{position:sticky;left:0;background:#10151c}th{white-space:normal;min-width:72px}th:first-child{text-align:left}h1{line-height:1.12}div:before{content:"Swipe across for all columns";color:#a5b6c6;font-size:13px}}
+*{box-sizing:border-box}body{margin:auto;width:min(1130px,91%);color:#122f29;background:#f8f9f4;font:17px/1.5 system-ui,sans-serif;--rule:#c8d4cc;--green:#006a52;--rust:#a13f22;font-variant-numeric:tabular-nums}
+header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}header{padding:22px 0;border-bottom:1px solid var(--rule);font-size:15px}a{color:var(--green);text-underline-offset:.25em}header a{text-decoration:none}a:hover{text-decoration:underline}header>a{font-weight:750;color:inherit}
+section{padding:44px 0;border-bottom:1px solid var(--rule)}
+h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(35px,4.8vw,64px)/1.1 Georgia;letter-spacing:-.035em;text-wrap:balance}h2{font-size:clamp(31px,3.6vw,46px)}h3{font-size:21px}p{max-width:73ch;margin-top:14px;color:#37534b}small,.note{font-size:14px;color:#4b685e}.date{font-weight:650;color:var(--green);margin:0 0 12px;font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:28px 0 18px}
+article{background:white;border:1px solid var(--rule);padding:24px;border-radius:12px}article p{font-size:16px;margin-top:8px}
+.big{display:flex;align-items:baseline;gap:14px;font:normal 44px/1.2 Georgia;margin:12px 0}
+.big span{color:#758b81;font-size:32px}.big strong{font-weight:normal;color:var(--green)}.down strong{color:var(--rust)}
+.tiles{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin:9px 0 17px}.tiles i{height:11px;background:#dee6df;border-radius:2px}.tiles .gain{background:var(--green)}.tiles .loss{background:var(--rust)}
+table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}td,th{border-bottom:1px solid var(--rule);padding:11px 9px}th{font-size:14px;color:#39574e}td:first-child,th:first-child{text-align:left;padding-left:0}td:last-child,th:last-child{padding-right:0}td:first-child{font-weight:600}.scroll{overflow:auto;margin:20px 0}select{font:inherit;color:var(--green);border:1px solid #8ca99a;border-radius:7px;padding:9px;background:white}label{font-size:15px}.track{display:inline-block;width:clamp(70px,15vw,205px);vertical-align:middle;margin-left:15px;background:#e0e8e0;height:11px}.bar{display:block;height:100%;background:#00795c;transition:width .25s}tr:hover{background:#ebf0e8}
+#pool{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 42px;margin:30px 0}#pool .track{margin:6px 0;width:100%}.stats{display:flex;gap:40px;margin-top:25px;flex-wrap:wrap}.stats b{display:block;font:normal 36px Georgia;color:var(--green)}footer{margin:30px 0 65px}button{cursor:pointer}
+@media(max-width:730px){body{font-size:16px}.grid,#pool{grid-template-columns:1fr;gap:14px}header{gap:10px}nav{font-size:14px}section{padding:28px 0}article{padding:17px}.big{font-size:36px}table{font-size:14px}td,th{padding:10px 5px}th{font-size:12px}.stats{gap:15px}.stats div{width:45%}#results .track{display:none}select{max-width:100%}#results td:first-child{width:38%}.scroll{margin:15px 0}#previous{min-width:610px}}
 </style>
-<small><a href="/">OSINT Investigation Bench</a> &nbsp; / &nbsp; 20 December 2026 · Preliminary results</small>
-<h1>How much is the right call worth?</h1>
-<p>An investigator can reach the right conclusion without establishing why it’s right. How much should that count? Move the slider to see how the same rule affects all ten configurations.</p><p>We ran 12 cases twice per configuration, once with a short prompt and once with extra guidance. A full pass requires both the right decision and the facts that support it.</p>
-<label>Credit for the decision alone &nbsp; <input type="range" min="0" max="100" step="5" value="25" id="weight"> <output id="value"></output></label>
-<div><table><thead><tr><th>Configuration</th><th>No report</th><th>Decision only</th><th>Full / 24</th><th>Both prompts / 12</th><th>Score / 100</th></tr></thead><tbody></tbody></table></div>
-<p>The score averages 24 attempts. A full pass earns one point. A correct decision with incomplete support earns the fraction above. Everything else earns zero, including a missing report. Set the slider to zero for the original pass rate.</p>
-<p>“Both prompts” counts cases that passed twice. The numbers next to hosted Qwen models are token limits per research action. Each run allowed up to 35 model calls. Providers and generation settings varied. A single AI reviewer graded the reports with access to the answer key. The weights are exploratory and the strict grades stay fixed.</p>
-<h2>Where did tool calls fail?</h2>
-<p>Invalid actions include commands outside the tool list, quoting mistakes and rejected reports. “Reparsed” counts commands we could read as a single JSON request in an offline test. We didn’t execute them or add any points.</p>
-<div><table><thead><tr><th>Configuration</th><th>Model calls</th><th>Invalid actions</th><th>Reparsed</th><th>No fetch / 24</th></tr></thead><tbody id="tools"></tbody></table></div>
-<p>“No fetch” means the agent never successfully fetched a page or a file. Some tasks can be answered from the supplied material. Tool use earns no points.</p>
-<a href="/">About the benchmark</a>
+<header><a href="/">OSINT Investigation Bench</a><nav><a href="#results">Results</a><a href="#collection">Dataset</a><a href="scores.html">Scoring</a></nav></header>
+<section>
+<p class="date">20 December 2026 · Open-web experiments</p>
+<h1>Inkling gained two passes. Qwen4 lost one.</h1>
+<p>We reran the first six investigations with two prompts each. Inkling could generate longer responses on each research step. Qwen4 got reminders based on its tool history. Each model is compared with its own earlier run.</p>
+<div class="grid" id="latest"></div>
+<p class="note">Each strip shows the same 12 prompts in order. Green means a new pass, rust means a lost pass and grey means no change. This interim review covers half the scheduled prompts for each model.</p>
+</section>
+<section id="results">
+<p class="date">Completed comparison · 240 attempts</p>
+<h2>Who solved the investigations?</h2>
+<p>GPT-6.2 led this panel with 10 full passes out of 24. A full pass requires the right decision and the evidence that establishes it. The table keeps the two ongoing experiments separate.</p>
+<div class="row" style="margin-top:22px"><label for="category">Compare by task</label><select id="category"><option value="-1">All 12 investigations</option></select></div>
+<div class="scroll"><table><thead><tr><th>Model and setting</th><th>Reports</th><th>Right decision</th><th>Full passes</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p class="note" id="context"></p>
+<p class="note">Each case has a short and a guided prompt. Numbers beside hosted Qwen models are token limits per research action. Each attempt allowed 35 model calls. Provider settings varied. One AI reviewer graded the reports with access to the answer key.</p>
+<p><a href="scores.html">Try partial credit and inspect tool errors →</a></p>
+</section>
+<section><p class="date">Completed experiments · 24 matched prompts each</p>
+<h2>What changed after each run?</h2>
+<div class="scroll"><table id="previous"><thead><tr><th>Model</th><th>Change</th><th>Measure</th><th>Before</th><th>After</th><th>Gained</th><th>Lost</th></tr></thead><tbody id="paired"></tbody></table></div>
+<p>After 72 training steps, local Qwen3.8 made five more correct decisions overall. It still earned zero full passes. The next training target is to find the record that proves the decision.</p>
+</section>
+<section id="collection">
+<p class="date">Dataset development</p><h2>120 briefs across six types of investigation</h2>
+<p>Each brief starts without source links. The agent can search the web, inspect records and run calculations. We verified the files against the private handouts. Independent review of the tasks and grading rules is still pending.</p>
+<div class="stats"><div><b>64</b>briefs with images</div><div><b>103</b>distinct images</div><div><b>12</b>cases in the table</div><div><b>24</b>cases staged next</div></div>
+<div id="pool"></div>
+<h3>Next batch · four cases per task type</h3>
+<p>We excluded the case IDs and images used in two earlier panels. Qwen4 and Inkling passed all 48 setup checks on the new batch. Those checks verified the inputs and tool configuration without calling either model. We launched a pilot on six of the 24 cases, one per task type. Both models get the same tools and 1,280 tokens per research action. These runs are separate from the table above.</p>
+</section>
+<footer><a href="/">Project overview</a> · <a href="scores.html">Scoring and tool diagnostics</a></footer>
 <script>
-const data={"GPT-6.2 Astra": {"missing": 1, "partial": 12, "full": 10, "both": 4, "calls": 313, "invalid": 1, "reparsed": 0, "no_fetch": 0}, "GPT-6.3 Astra": {"missing": 0, "partial": 15, "full": 8, "both": 4, "calls": 225, "invalid": 15, "reparsed": 1, "no_fetch": 0}, "Local Qwen3.8": {"missing": 3, "partial": 5, "full": 0, "both": 0, "calls": 643, "invalid": 38, "reparsed": 0, "no_fetch": 12}, "Local + 72 steps": {"missing": 0, "partial": 10, "full": 0, "both": 0, "calls": 756, "invalid": 0, "reparsed": 0, "no_fetch": 6}, "Claude Opus 5.5": {"missing": 13, "partial": 5, "full": 6, "both": 1, "calls": 455, "invalid": 4, "reparsed": 4, "no_fetch": 0}, "Inkling 2 Mini": {"missing": 0, "partial": 12, "full": 2, "both": 0, "calls": 678, "invalid": 133, "reparsed": 10, "no_fetch": 3}, "Qwen3.8 · 1,280": {"missing": 13, "partial": 7, "full": 2, "both": 0, "calls": 633, "invalid": 23, "reparsed": 10, "no_fetch": 5}, "Qwen3.8 · 8,192": {"missing": 5, "partial": 3, "full": 4, "both": 1, "calls": 752, "invalid": 127, "reparsed": 22, "no_fetch": 2}, "Qwen4 · 1,280": {"missing": 7, "partial": 11, "full": 2, "both": 0, "calls": 776, "invalid": 111, "reparsed": 25, "no_fetch": 2}, "Qwen4 · 8,192": {"missing": 7, "partial": 9, "full": 3, "both": 0, "calls": 801, "invalid": 142, "reparsed": 17, "no_fetch": 0}},weight=document.querySelector('input');
-function render(){
- document.querySelector('output').textContent=weight.value+'%';
- const body=document.querySelector('tbody'); body.replaceChildren();
- for(const [name,r] of Object.entries(data)){
- const row=body.insertRow();
- for(const v of [name,r.missing,r.partial,r.full,r.both,((r.full+r.partial*weight.value/100)*100/24).toFixed(1)])row.insertCell().textContent=v;
- row.lastChild.style.color='#79e5c2';
- }}
-weight.oninput=render;render();
-for(const [name,r] of Object.entries(data)){
- const row=document.querySelector('#tools').insertRow();
- for(const v of [name,r.calls,r.invalid,r.reparsed,r.no_fetch])row.insertCell().textContent=v;
+const {models,types,counts,experiments}={"models": [{"name": "GPT-6.2 Astra", "full": 10, "byType": [[4, 3, 2], [4, 4, 3], [4, 4, 2], [3, 3, 0], [4, 4, 3], [4, 4, 0]], "decisions": 22, "submitted": 23}, {"name": "GPT-6.3 Astra", "full": 8, "byType": [[4, 3, 2], [4, 4, 2], [4, 4, 2], [4, 4, 0], [4, 4, 2], [4, 4, 0]], "decisions": 23, "submitted": 24}, {"name": "Claude Opus 5.5", "full": 6, "byType": [[2, 2, 2], [2, 2, 1], [2, 2, 1], [1, 1, 0], [2, 2, 2], [2, 2, 0]], "decisions": 11, "submitted": 11}, {"name": "Qwen3.8 · 8,192", "full": 4, "byType": [[3, 1, 1], [4, 2, 2], [3, 0, 0], [2, 2, 0], [3, 1, 1], [4, 1, 0]], "decisions": 7, "submitted": 19}, {"name": "Qwen4 · 8,192", "full": 3, "byType": [[2, 2, 0], [2, 1, 1], [3, 1, 1], [2, 2, 0], [4, 3, 1], [4, 3, 0]], "decisions": 12, "submitted": 17}, {"name": "Inkling 2 Mini", "full": 2, "byType": [[4, 3, 0], [4, 3, 1], [4, 1, 1], [4, 3, 0], [4, 0, 0], [4, 4, 0]], "decisions": 14, "submitted": 24}, {"name": "Qwen3.8 · 1,280", "full": 2, "byType": [[3, 3, 1], [2, 2, 1], [0, 0, 0], [2, 1, 0], [0, 0, 0], [4, 3, 0]], "decisions": 9, "submitted": 11}, {"name": "Qwen4 · 1,280", "full": 2, "byType": [[4, 4, 1], [2, 2, 0], [2, 0, 0], [3, 2, 0], [3, 3, 1], [3, 2, 0]], "decisions": 13, "submitted": 17}, {"name": "Local Qwen3.8", "full": 0, "byType": [[4, 1, 0], [4, 1, 0], [3, 0, 0], [4, 2, 0], [2, 0, 0], [4, 1, 0]], "decisions": 5, "submitted": 21}, {"name": "Local + 72 steps", "full": 0, "byType": [[4, 4, 0], [4, 2, 0], [4, 0, 0], [4, 2, 0], [4, 0, 0], [4, 2, 0]], "decisions": 10, "submitted": 24}], "types": ["Entity resolution", "Event reconstruction", "Geolocation", "Provenance", "Timing", "Claim verification"], "counts": [22, 29, 16, 17, 17, 19], "experiments": [["Inkling 2 Mini", 0, 2, 2, 0, 12, [0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 1, 0]], ["Qwen4", 2, 1, 1, 2, 12, [0, 0, -1, 0, 0, 0, 0, 0, 0, 0, -1, 1]], ["Hosted Qwen3.8", 2, 4, 3, 1, 24, [0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, -1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 0]], ["Hosted Qwen4", 2, 3, 3, 2, 24, [0, 0, -1, 1, 0, 0, 0, 0, 0, 0, -1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1]], ["Local Qwen3.8", 5, 10, 6, 1, 24, [0, 1, 0, 0, 0, 1, 0, 0, 0, 0, 1, 1, 0, 0, 0, -1, 1, 0, 0, 0, 1, 0, 0, 0]]]},get=id=>document.getElementById(id);
+const changes=['Output limit increased from 1,280 to 8,192 tokens per action.','Tool reminders added at the original 1,280 tokens per action.'];
+const notes=['Both gains came on guided prompts. One required checking a time conversion. The other required comparing two clauses in a record.','One new pass came with two regressions. The model reached the call limit on four prompts and hit repeated formatting errors on another.'];
+experiments.forEach(([name,a,b,w,l,n,signs],i)=>{
+if(i<2)get('latest').innerHTML+='<article><h3>'+name+'</h3><p>'+changes[i]+'</p><div class="big '+(a>b?'down':'')+'">'+a+'/'+n+' <span>→</span> <strong>'+b+'/'+n+'</strong></div><small>Full passes · '+w+' gained · '+l+' lost</small><div class="tiles" aria-hidden="true">'+signs.map(x=>'<i class="'+(x>0?'gain':x<0?'loss':'')+'"></i>').join('')+'</div><p>'+notes[i]+'</p></article>';
+else get('paired').innerHTML+='<tr>'+[name,i===4?'72 training steps':'1,280 → 8,192 tokens',i===4?'Right decisions':'Full passes',a,b,w,l].map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+});
+function bar(x,n){return '<span class="track"><span class="bar" style="width:'+100*x/n+'%"></span></span>'}
+types.forEach((t,i)=>{get('category').add(new Option(t,i));get('pool').innerHTML+='<div><div class="row">'+t+'<b>'+counts[i]+'</b></div>'+bar(counts[i],30)+'</div>'});
+function update(){
+const i=+get('category').value,n=i===-1?24:4;
+const rows=models.map(m=>[m.name,...(i===-1?[m.submitted,m.decisions,m.full]:m.byType[i])]).sort((x,y)=>y[3]-x[3]);
+get('rows').innerHTML=rows.map(([name,r,d,f])=>'<tr><td>'+name+'</td><td>'+r+'</td><td>'+d+'</td><td><b>'+f+'/'+n+'</b>'+bar(f,n)+'</td></tr>').join('');
+get('context').textContent=(i===-1?'12 cases · 24 prompts':'2 cases · 4 prompts')+'. Correct decisions include full passes. Missing reports count as failures.';
 }
+get('category').onchange=update;update();
 </script></html>
