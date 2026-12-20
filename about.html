@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OSINT Investigation Bench · Lifan Hu</title>
+<meta name="description" content="Can an AI agent trace a public claim to its source and recognize what the evidence leaves unresolved? A research overview by Lifan Hu.">
+<link rel="canonical" href="https://osint.anormalm.com/about.html">
+<meta name="theme-color" content="#122f29">
+<style>
+*{box-sizing:border-box}
+:root{color:#122f29;background:#f8f9f4;font:100%/1.55 system-ui,sans-serif;--line:#bdcfc2;--green:#006a52}
+body{margin:0}header,main,footer{width:min(1140px,89%);margin:auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.45rem 0;font-size:.94rem}
+header{border-bottom:1px solid var(--line)}header a{font-weight:650}
+a{color:var(--green);text-underline-offset:.25em}a:hover{color:#111}a:focus-visible{outline:3px solid #009477;outline-offset:5px}
+small,.tag,dt{font:500 .875rem/1.5 ui-monospace,monospace;letter-spacing:.055em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.13fr 1fr;align-items:center;gap:5%;padding:clamp(3.5rem,7vw,6.5rem) 0}
+h1,h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.049em;line-height:.99;text-wrap:balance}
+h1{font-size:clamp(3.6rem,6.85vw,6.4rem);margin:1.35rem 0 1.55rem}
+.tag{color:var(--green);display:flex;align-items:center;gap:.75em}.tag:before{content:"";width:2.4rem;height:2px;background:currentColor}
+p{margin:0} .lead{font-size:clamp(1.16rem,1.6vw,1.38rem);max-width:37ch;line-height:1.48;letter-spacing:-.016em}
+figure{background:#122f29;color:#edf7ef;margin:0;overflow:hidden;border-radius:4px}
+svg{display:block;width:100%}figcaption{border-top:1px solid #456359;padding:1.25em 1.5em;font-size:1.02rem}
+.explain{border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1.4fr;gap:6%;padding:3.3rem 0 4rem}
+h2{font-size:clamp(2.4rem,4.1vw,3.9rem);margin:0 0 1.5rem}
+dl{margin:0}dt{color:var(--green);margin-bottom:.45rem}dd{margin:0;font-size:1.07rem}dd:not(:last-child){padding-bottom:1.35rem;border-bottom:1px solid var(--line);margin-bottom:1.35rem}
+footer{border-top:1px solid var(--line);flex-wrap:wrap}
+@media(max-width:800px){.hero,.explain{display:block}figure{margin-top:2.4rem}.hero{padding:3rem 0}h1{font-size:clamp(3rem,11.6vw,5rem)}.explain{padding:2.5rem 0}dl{margin-top:2.5rem}header small{font-size:.75rem}figcaption{padding:1rem}dd{font-size:1rem}}
+</style>
+</head>
+<body>
+<header><a href="https://anormalm.com/">Lifan Hu</a><a href="/">Browse the tasks</a></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div><div class="tag">Open-source intelligence</div>
+<h1 id="title">OSINT<br>Investigation<br>Bench</h1>
+<p class="lead">Can an AI agent trace a public claim back to its source and tell us what remains uncertain?</p></div>
+<figure>
+<svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of three reports tracing back to a single original notice.">
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#416158"/></pattern>
+<g id="doc"><path fill="#e6eee6" d="M-33 -40h45l21 21v59h-66z"/><path fill="#98b9a9" d="M12 -40v21h21z"/><path d="M-20 -7H19M-20 4H19M-20 15H5" fill="none" stroke="#23463e" stroke-width="3"/></g>
+</defs>
+<path fill="url(#dots)" d="M0 0h480v360H0z"/>
+<g stroke="#b4ed9a" fill="none" stroke-width="2"><path d="M240 114V219M240 145C240 189 88 149 88 219M240 145C240 189 392 149 392 219"/></g>
+<circle cx="240" cy="154" r="6" fill="#b4ed9a"/>
+<g transform="translate(240 85)"><rect x="-43" y="-32" width="86" height="64" rx="2" fill="#b4ed9a"/><path stroke="#193a32" stroke-width="4" d="M-29 -14H6M-29 -2H29M-29 10H17"/></g>
+<use href="#doc" x="88" y="256"/><use href="#doc" x="240" y="256"/><use href="#doc" x="392" y="256"/>
+<g font-family="ui-monospace,monospace" font-size="18" text-anchor="middle" fill="#e6eee6"><text x="240" y="33" fill="#b4ed9a">Original notice</text><text x="88" y="326">Report A</text><text x="240" y="326">Report B</text><text x="392" y="326">Report C</text></g></svg>
+<figcaption>Three reports can agree because they all quote the same notice. How much independent evidence is there?</figcaption>
+</figure>
+</section>
+<section class="explain" aria-labelledby="questions"><div><h2 id="questions">What counts as a good investigation?</h2><p>Imagine a town announces a new library. Three newspapers repeat the planned opening date. A reader wants to know whether the library actually opened.</p></div>
+<dl><dt>Trace the claim</dt><dd>Which document first gave the date? A useful answer lets the reader follow each citation back to the original announcement.</dd>
+<dt>Check independence</dt><dd>Did any reporter visit the library, or did all three rely on the same announcement? The answer changes how much confidence the reports deserve.</dd>
+<dt>State the limit</dt><dd>The announcement supports a planned date. Without evidence that the doors opened, the actual opening date remains unknown.</dd></dl>
+</section>
+</main>
+<footer><span>Illustrative example · Research in progress</span><a href="https://anormalm.com/projects/">More projects by Lifan Hu</a></footer>
+</body>
+</html>

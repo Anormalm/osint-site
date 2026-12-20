@@ -1,7 +1,7 @@
 # OSINT Investigation Bench
 
-[Read the project overview](https://osint.anormalm.com/) · [Lifan Hu](https://anormalm.com/)
+[Browse 120 tasks](https://osint.anormalm.com/) · [Research overview](https://osint.anormalm.com/about.html) · [December experiments](https://osint.anormalm.com/dec20/)
 
-Can an AI agent trace a public claim to its original source and explain what the evidence leaves uncertain?
+The public development set contains the original prompts and starting-image previews. The browser titles are editorial labels. For a solver run, send only the prompt and its listed inputs. An image filename in `tasks.json` resolves relative to `inputs/`. The previews are compressed. Photographs and other third-party material retain their original rights.
 
-This page uses a fictional library announcement to illustrate source tracing, independent corroboration and uncertainty. It contains no experimental data or results.
+The prompts became public on 20 December 2026. Future evaluations should record this exposure and keep a separate, unpublished test set. The site excludes solutions, grading rubrics, worked examples from the private library and individual agent reports.

@@ -1,0 +1,1009 @@
+[
+  {
+    "id": "DEV-004",
+    "title": "The Kodiak relief photograph",
+    "category": "Claim checking",
+    "prompt": "An editor wants to use this photograph in a story about the 1912 Kodiak relief operation. Work out what caption the public record supports, including how closely the scene can be dated.",
+    "images": [
+      "DEV-004-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-005",
+    "title": "The Nantucket engine label",
+    "category": "Claim checking",
+    "prompt": "A museum editor is updating the label next to this Nantucket LV-112 engine nameplate. Write what can be established about the ship’s 1960 refit and explain any conflict in the record.",
+    "images": [
+      "DEV-005-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-006",
+    "title": "A gallery’s before-and-after display",
+    "category": "Entity resolution",
+    "prompt": "A gallery plans to display these pictures as before and after views of the same restored canvas. Check whether the two images belong together and write a defensible caption.",
+    "images": [
+      "DEV-006-input-1.webp",
+      "DEV-006-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-007",
+    "title": "An island in satellite images",
+    "category": "Event reconstruction",
+    "prompt": "An editor wants to use these satellite views to show an island growing in one continuous eruption from 2011 to 2013. Check the proposed sequence and write the account the views can support.",
+    "images": [
+      "DEV-007-input-1.webp",
+      "DEV-007-input-2.webp",
+      "DEV-007-input-3.webp"
+    ]
+  },
+  {
+    "id": "DEV-010",
+    "title": "Dating a Coast Guard photograph",
+    "category": "Time reconstruction",
+    "prompt": "An editor needs a date for a 2021 U.S. Coast Guard photograph about documenting a shipwreck recently listed on the National Register. Locate the public photo record and explain how the activity should be dated in a caption.",
+    "images": []
+  },
+  {
+    "id": "DEV-013",
+    "title": "Fort Clatsop today",
+    "category": "Entity resolution",
+    "prompt": "A park visitor asks how old the Fort Clatsop they see today is and whether any part comes from the expedition’s fort. Write a short answer that the park could stand behind.",
+    "images": []
+  },
+  {
+    "id": "DEV-014",
+    "title": "Singapore’s waterfront precinct",
+    "category": "Entity resolution",
+    "prompt": "A Singapore heritage guide groups The Fullerton Hotel, Clifford Pier and Customs House under one national monument designation. Check the attached map and prepare a correction for the guide.",
+    "images": [
+      "DEV-014-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-015",
+    "title": "Moving Cape Hatteras Lighthouse",
+    "category": "Claim checking",
+    "prompt": "A visitor guide needs a distance for the 1999 move of Cape Hatteras Lighthouse. The attached report page gives a different figure from the park’s visitor account. Write the note you would publish.",
+    "images": [
+      "DEV-015-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-017",
+    "title": "Three survey pins",
+    "category": "Geolocation",
+    "prompt": "A survey note has to assign the three pins in this aerial view to U.S. states. Each pin could be wrong by up to ten metres. Write a defensible assignment for the pins, including any boundary uncertainty.",
+    "images": [
+      "DEV-017-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-021",
+    "title": "Sentinel-1B radar observations",
+    "category": "Time reconstruction",
+    "prompt": "A satellite timeline says Sentinel-1B kept supplying radar observations through 2 August 2022. Check what the public record supports and write a corrected timeline entry.",
+    "images": []
+  },
+  {
+    "id": "DEV-023",
+    "title": "The Tohoku warning",
+    "category": "Time reconstruction",
+    "prompt": "An editor is writing about the warning issued after the 2011 Tohoku earthquake. Write what the public record can tell readers about warning lead time and arrival at Soma.",
+    "images": []
+  },
+  {
+    "id": "DEV-026",
+    "title": "NASA’s Blue Marble",
+    "category": "Claim checking",
+    "prompt": "A publisher wants to describe NASA’s Blue Marble 2012 as one exposure taken on the day NASA released it. Check the claim and write a caption that reflects how the image was made.",
+    "images": []
+  },
+  {
+    "id": "DEV-028",
+    "title": "Dating two Amazon images",
+    "category": "Claim checking",
+    "prompt": "An editor plans to date both of these Amazon images to the day their article appeared. Check the pairing and write a caption for each picture that the source record can support.",
+    "images": [
+      "DEV-028-input-1.webp",
+      "DEV-028-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-036",
+    "title": "A morning on the Suez Canal",
+    "category": "Event reconstruction",
+    "prompt": "A draft uses the middle satellite view to show the Suez Canal already reopened after the Ever Given grounding. Check whether that caption is defensible and describe what the three views can establish.",
+    "images": [
+      "DEV-036-input-1.webp",
+      "DEV-036-input-2.webp",
+      "DEV-036-input-3.webp"
+    ]
+  },
+  {
+    "id": "DEV-037",
+    "title": "The Elwha dam removal",
+    "category": "Event reconstruction",
+    "prompt": "An exhibit puts one start date on physical dam removal in the Elwha restoration. Check what started when and write an exhibit label that handles the chronology fairly.",
+    "images": []
+  },
+  {
+    "id": "DEV-038",
+    "title": "Reservoir photographs",
+    "category": "Event reconstruction",
+    "prompt": "A newsroom wants to use these reservoir photographs in a story about an evacuation. Establish which pictures belong and write the account of the evacuation that they can support.",
+    "images": [
+      "DEV-038-input-1.webp",
+      "DEV-038-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-039",
+    "title": "A caption for two lava photographs",
+    "category": "Claim checking",
+    "prompt": "An editor is about to use these two photographs to illustrate one episode of lava reaching the sea in Hawaiʻi in 2018. Write a short note the editor can use to decide whether the pairing and caption are defensible.",
+    "images": [
+      "DEV-039-input-1.webp",
+      "DEV-039-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-040",
+    "title": "UK and Irish airspace",
+    "category": "Event reconstruction",
+    "prompt": "An editor uses this table to claim that UK and Irish airspace reopened together during the April 2010 ash disruption and normal service followed immediately. Check the claim and explain what recovery can be shown.",
+    "images": [
+      "DEV-040-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-041",
+    "title": "An aerial view of a river crossing",
+    "category": "Claim checking",
+    "prompt": "An editor wants to publish these aerial views as a before-and-after pair from one disaster response. Work out whether the comparison is fair and what readers can see in it.",
+    "images": [
+      "DEV-041-input-1.webp",
+      "DEV-041-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-042",
+    "title": "Baltimore’s shipping channel",
+    "category": "Event reconstruction",
+    "prompt": "An editor wants to use this photograph to say Baltimore’s shipping channel reopened after the 2024 bridge collapse. Write the access claim that the photographed transit and the public record support.",
+    "images": [
+      "DEV-042-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-043",
+    "title": "Vodafone’s stake in INWIT",
+    "category": "Source provenance",
+    "prompt": "An editor plans to report that Vodafone’s economic interest in INWIT rose between the end of March 2024 and the end of March 2025. Check the claim and write a replacement paragraph if the public record calls for one.",
+    "images": []
+  },
+  {
+    "id": "DEV-044",
+    "title": "Mapping the Kodiak relief voyages",
+    "category": "Event reconstruction",
+    "prompt": "A museum is updating its map of the June 1912 Kodiak relief voyages. Check whether the logs support the proposed position of Bear at 57.1° N, 170.3° W on 17 June and a first Kodiak arrival for McCulloch on 19 June. Write a corrected account.",
+    "images": [
+      "DEV-044-input-1.webp",
+      "DEV-044-input-2.webp",
+      "DEV-044-input-3.webp"
+    ]
+  },
+  {
+    "id": "DEV-045",
+    "title": "Flood assessments in Derna",
+    "category": "Event reconstruction",
+    "prompt": "A briefing subtracts the two headline figures on these Derna flood maps to estimate how many additional buildings were destroyed. Check whether the numbers can be used that way and explain what comparison you would publish.",
+    "images": [
+      "DEV-045-input-1.webp",
+      "DEV-045-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-046",
+    "title": "Comparing Asheville flood records",
+    "category": "Event reconstruction",
+    "prompt": "An editor wants to use this chart to say which of two Asheville-area communities flooded more deeply during Helene. Check what the observations for 25–30 September 2024 actually support.",
+    "images": [
+      "DEV-046-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-047",
+    "title": "The Cassington spill table",
+    "category": "Claim checking",
+    "prompt": "A briefing treats this Cassington table as an accurate count of spills for 2023 and 2024. Check the figures against the public record and write what can be said about the comparison.",
+    "images": [
+      "DEV-047-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-048",
+    "title": "Measuring a changing coastline",
+    "category": "Claim checking",
+    "prompt": "An editor reads these coastal mapping updates as proof that more land emerged between the releases after the 2024 Noto earthquake. Check whether that interpretation can be published.",
+    "images": [
+      "DEV-048-input-1.webp",
+      "DEV-048-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-049",
+    "title": "The Ever Forward recording gap",
+    "category": "Event reconstruction",
+    "prompt": "A retrospective says the recording gap in this Ever Forward report makes the ship’s movements unrecoverable. Check what can be reconstructed from public records around the gap.",
+    "images": [
+      "DEV-049-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-050",
+    "title": "Reading NASA’s cost chart",
+    "category": "Claim checking",
+    "prompt": "A reporter has this chart and plans to write that NASA had paid the Mobile Launcher 2 contractor $1.8 billion by 30 June 2024. Work out what the reporter can publish about the money committed and paid by that date.",
+    "images": [
+      "DEV-050-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-051",
+    "title": "A dip in the annual figures",
+    "category": "Claim checking",
+    "prompt": "An editor uses the dip in this figure to say the pictured comparison proves a large drop in the power station’s annual carbon emissions from 2020 to 2021. Check that reading and write a defensible explanation.",
+    "images": [
+      "DEV-051-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-052",
+    "title": "The Tonga internet disruption",
+    "category": "Time reconstruction",
+    "prompt": "A timeline treats the 2022 Tonga internet disruption as one uninterrupted national outage followed by full restoration. Write the account public records can support for January and February.",
+    "images": [
+      "DEV-052-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-053",
+    "title": "Clocks in the Dali investigation",
+    "category": "Time reconstruction",
+    "prompt": "An editor wants to use these two Dali investigation views to tell readers what the recorders captured around the loss of power. Check the sequence and write what can be said about the gap.",
+    "images": [
+      "DEV-053-input-1.webp",
+      "DEV-053-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-054",
+    "title": "Lahaina warnings and road access",
+    "category": "Event reconstruction",
+    "prompt": "A draft says Lahaina had been warned and evacuated and the Bypass had reopened by 16:08 local time on 8 August 2023. Starting with these maps, write an account of what the public record supports between 15:38 and 16:08.",
+    "images": [
+      "DEV-054-input-1.webp",
+      "DEV-054-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-055",
+    "title": "Measuring the Oso landslide",
+    "category": "Event reconstruction",
+    "prompt": "A briefing uses two elevations from the Oso landslide area to estimate how much soil was removed. Check whether the comparison is defensible and explain what the public elevation records can support.",
+    "images": [
+      "DEV-055-input-1.webp",
+      "DEV-055-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-056",
+    "title": "Sampling in East Palestine",
+    "category": "Event reconstruction",
+    "prompt": "A reporter is assembling a time series from early East Palestine vinyl-chloride sampling. Starting with this dashboard image, work out what records can be compared and write what the results support.",
+    "images": [
+      "DEV-056-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-057",
+    "title": "Connecticut population boundaries",
+    "category": "Claim checking",
+    "prompt": "A chart joins Connecticut’s old county population figures to its planning-region figures as one time series. Check whether that join is defensible and write an explanation for readers.",
+    "images": [
+      "DEV-057-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-058",
+    "title": "Flood maps of Valencia",
+    "category": "Claim checking",
+    "prompt": "An editor wants to show these Valencia flood maps as evidence that flooding got worse between their release dates. Find out what changed between the two versions and write the explanation you would publish with them.",
+    "images": [
+      "DEV-058-input-1.webp",
+      "DEV-058-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-059",
+    "title": "The Tacoma Narrows film",
+    "category": "Source provenance",
+    "prompt": "An editor wants to use the Tacoma Narrows clip from Google’s SimpleVideoView sample as continuous real-time collapse footage. Locate the version shown in this still and write what the clip can support.",
+    "images": [
+      "DEV-059-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-060",
+    "title": "A solar facility from orbit",
+    "category": "Event reconstruction",
+    "prompt": "A researcher wants to use this satellite scene to say the solar facility in the centre was already producing electricity in 2013. Check the claim and write what the public record supports.",
+    "images": [
+      "DEV-060-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-061",
+    "title": "An archived message",
+    "category": "Source provenance",
+    "prompt": "An archivist found these two views of the same message and wants to know how to catalogue them. Establish what the public records show about their relationship and what the exports can support.",
+    "images": [
+      "DEV-061-input-1.webp",
+      "DEV-061-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-062",
+    "title": "Identifying a vessel on film",
+    "category": "Source provenance",
+    "prompt": "An editor wants to caption this frame as evidence of a vessel’s role in the February 2024 Tobago oil spill. Write an account of that role and the voyage that the public record supports.",
+    "images": [
+      "DEV-062-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-063",
+    "title": "Locating a photograph",
+    "category": "Geolocation",
+    "prompt": "An editor wants a caption for the first image that explains where it was taken and what is coming out of the pipe. Use both views and write what the public record supports.",
+    "images": [
+      "DEV-063-input-1.webp",
+      "DEV-063-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-064",
+    "title": "Dating the bridge photographs",
+    "category": "Time reconstruction",
+    "prompt": "An editor has these two photographs and wants to show what was known about the damage before the bridge collapsed. Establish what the photographs can support and write a note that puts them in context.",
+    "images": [
+      "DEV-064-input-1.webp",
+      "DEV-064-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-065",
+    "title": "A grounding timeline",
+    "category": "Source provenance",
+    "prompt": "An editor is writing a casualty timeline from this photograph. Establish the incident, then explain what the public record can substantiate about the grounding and spill.",
+    "images": [
+      "DEV-065-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-066",
+    "title": "The Kellogg name",
+    "category": "Entity resolution",
+    "prompt": "A branding note says a worldwide right to use the Kellogg company name automatically permits unrestricted worldwide product branding after the 2023 separation. Check what the records support and write a correction if needed.",
+    "images": []
+  },
+  {
+    "id": "DEV-067",
+    "title": "P&O Ferries and P&O Cruises",
+    "category": "Entity resolution",
+    "prompt": "An editor plans to group P&O Ferries and P&O Cruises together in a 2022 ownership chart. Check the proposed grouping and write what the public record supports about ownership and the recent ferry transaction.",
+    "images": []
+  },
+  {
+    "id": "DEV-068",
+    "title": "Tracing AI voice calls",
+    "category": "Source provenance",
+    "prompt": "A reporter is writing a retrospective on the AI voice calls ahead of the 2024 New Hampshire primary. Write what the public record through September 2024 establishes about what happened and who was held responsible.",
+    "images": []
+  },
+  {
+    "id": "DEV-069",
+    "title": "Dating the museum images",
+    "category": "Entity resolution",
+    "prompt": "A museum editor has these two pictures and wants to illustrate a story about the restitution of a work of art. Work out which image belongs in the story and write a source-backed account of what happened to the work.",
+    "images": [
+      "DEV-069-input-1.webp",
+      "DEV-069-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-070",
+    "title": "The Wikimedia Endowment accounts",
+    "category": "Source provenance",
+    "prompt": "A reporter wants to say how much new money Wikimedia Endowment raised in its first standalone reporting period through June 2024. Check what the filings support and write the explanation you would publish.",
+    "images": []
+  },
+  {
+    "id": "DEV-071",
+    "title": "A Debian curl package",
+    "category": "Source provenance",
+    "prompt": "A maintainer is reviewing which Debian bookworm curl source package first contained the published fix for CVE-2023-38545. Compare the security upload with its immediately preceding revision on the same upstream version and write a provenance note for the maintenance log.",
+    "images": []
+  },
+  {
+    "id": "DEV-072",
+    "title": "Tracing a museum acquisition",
+    "category": "Entity resolution",
+    "prompt": "A museum label says the monument and carved fragment in these images arrived together in one twentieth-century gift. Check what the objects and their records support and write revised label copy.",
+    "images": [
+      "DEV-072-input-1.webp",
+      "DEV-072-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-073",
+    "title": "The highlighted road",
+    "category": "Geolocation",
+    "prompt": "A local history editor wants to map which state the highlighted road traverses. Locate the route and prepare a map note using the U.S. Census boundary representation dated 1 January 2026.",
+    "images": [
+      "DEV-073-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-074",
+    "title": "Measuring a fireball",
+    "category": "Event reconstruction",
+    "prompt": "An editor wants to use this fireball image to say independent instruments agreed on the object’s mass. Identify the event and write what the public observations and analysis actually support.",
+    "images": [
+      "DEV-074-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-075",
+    "title": "A storm approaching the coast",
+    "category": "Time reconstruction",
+    "prompt": "A newsroom is using these views to illustrate a storm’s approach to the United States. Check the images and write the account you would publish about the approach and landfall, including any material differences in how they were recorded.",
+    "images": [
+      "DEV-075-input-1.webp",
+      "DEV-075-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-076",
+    "title": "Measuring the island crossing",
+    "category": "Geolocation",
+    "prompt": "A guide uses this view to give the distance between the two central islands and to date the photograph the same way on both. Write a map note that checks the distance and the local dates.",
+    "images": [
+      "DEV-076-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-077",
+    "title": "The 1.1.1.1 registration",
+    "category": "Entity resolution",
+    "prompt": "An explainer says the registration entry for 1.1.1.1 identifies who operates the resolver and dates when it launched. Check those claims against public records and write the version you would publish.",
+    "images": []
+  },
+  {
+    "id": "DEV-078",
+    "title": "Flybe’s company history",
+    "category": "Entity resolution",
+    "prompt": "A reporter wants to call the 2020 and 2023 Flybe administrations one company’s two failures. Starting from this filing page, check the claim and explain what happened to the business in between.",
+    "images": [
+      "DEV-078-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-079",
+    "title": "A piece of lunar hardware",
+    "category": "Source provenance",
+    "prompt": "A museum wants to caption this hardware as proof that living organisms survived a trip back from the Moon. Identify the hardware and write what the original report and later records can support.",
+    "images": [
+      "DEV-079-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-080",
+    "title": "The YouTube routing incident",
+    "category": "Event reconstruction",
+    "prompt": "An explainer describes one recovery timeline for the 24 February 2008 YouTube routing incident. Check whether different public routing observations support that timeline and write a corrected account.",
+    "images": []
+  },
+  {
+    "id": "DEV-081",
+    "title": "An aircraft’s last exchanges",
+    "category": "Event reconstruction",
+    "prompt": "An editor has this extract for an account of an aircraft’s last communications. Identify the record and write what those exchanges establish about its final movements.",
+    "images": [
+      "DEV-081-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-082",
+    "title": "The Debian xz-utils releases",
+    "category": "Source provenance",
+    "prompt": "A maintainer needs a note explaining what changed between Debian’s xz-utils 5.6.1-1 source release and its replacement in March 2024. Compare the public package records and write the release-accounting note.",
+    "images": []
+  },
+  {
+    "id": "DEV-083",
+    "title": "A ship in a photograph",
+    "category": "Entity resolution",
+    "prompt": "An editor wants to say the ship in this picture later became Noosfera. Check whether the public record supports that vessel history and write the caption and a short ownership note.",
+    "images": [
+      "DEV-083-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-084",
+    "title": "The RRS Discovery voyages",
+    "category": "Entity resolution",
+    "prompt": "An archivist wants to combine the voyages on these RRS Discovery report covers under one vessel record. Check whether that would be defensible and write the catalogue note.",
+    "images": [
+      "DEV-084-input-1.webp",
+      "DEV-084-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-085",
+    "title": "Mapping Halley research station",
+    "category": "Geolocation",
+    "prompt": "A colleague is making a historical map of the Halley Antarctic research station from this figure. Write the map notes you would hand to them, with enough evidence to decide which locations should appear and what each point means.",
+    "images": [
+      "DEV-085-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-086",
+    "title": "A satellite view of an iceberg",
+    "category": "Geolocation",
+    "prompt": "A map editor wants to use this satellite view to show all the positions described in a later notice about the A-23 iceberg family. Check what can be plotted together and write the map captions you would use.",
+    "images": [
+      "DEV-086-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-087",
+    "title": "The Mauna Loa CO₂ series",
+    "category": "Source provenance",
+    "prompt": "An editor is labeling NOAA's daily Mauna Loa CO₂ chart from 29 November 2022 through 31 July 2023. They also want to fill the gaps with Scripps daily readings. Check where the chart readings actually came from. Use the daily records to show when each series resumed and what changes if you treat the two providers as interchangeable.",
+    "images": []
+  },
+  {
+    "id": "DEV-088",
+    "title": "Overseas counts and House seats",
+    "category": "Claim checking",
+    "prompt": "A newsroom draft says counting people overseas changed which state got the final U.S. House seat in every census from 1990 through 2020. Check the 1990, 2000, 2010 and 2020 results from the official populations. Show what happens when all states use resident counts, including any state totals that shift. For years with a shift, calculate the smallest population add-back that lets the state that lost a seat recover it while every other state stays at its resident count.",
+    "images": []
+  },
+  {
+    "id": "DEV-089",
+    "title": "A lake-level dashboard",
+    "category": "Claim checking",
+    "prompt": "A Lake Michigan–Huron dashboard averages whichever gauges report each day. Its maintainer says matching the official July 2020 monthly level proves the code follows the coordinated method. Test that claim using daily gauge readings and the method from the coordinated release ending in 2024. Show where the two calculations agree and where they diverge.",
+    "images": []
+  },
+  {
+    "id": "DEV-090",
+    "title": "The team bronze medal",
+    "category": "Claim checking",
+    "prompt": "An editor says a rescore changed the women's artistic gymnastics team bronze from Sydney 2000 and that the disciplinary case removed every individual award it discussed. Check both claims against the results sheet and the later decisions. For a comparison, remove the gymnast whose Sydney results were annulled and keep the best four remaining printed numbers on each apparatus. A printed zero counts and a blank does not. Keep the other teams' scores fixed and explain whether this exercise describes what the governing bodies did.",
+    "images": []
+  },
+  {
+    "id": "DEV-091",
+    "title": "Dating a composite image",
+    "category": "Source provenance",
+    "prompt": "An editor has Figure A and wants one exact release time for it. They also want to say the composite contains an ultraviolet channel based on a single-camera catalogue entry. Find and compare the publisher records. Check whether their downloadable viewing copies are the same image, and explain what can go in the caption. Figure A credit: NASA, ESA, CSA, STScI, J. DePasquale (STScI), A. Pagan (STScI), A. M. Koekemoer (STScI).",
+    "images": [
+      "DEV-091-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-092",
+    "title": "A railroad investigation",
+    "category": "Source provenance",
+    "prompt": "An editor has this crop of a railroad investigation report and several conflicting dates and injury figures. Use the report heading in the crop to find the original and prepare a source-checked caption. Read the report as printed, compare it with its searchable text and catalogue record, and check whether a same-day dispatch and next-day testimony actually contradict the final injury count.",
+    "images": [
+      "DEV-092-input-1.webp"
+    ]
+  },
+  {
+    "id": "DEV-093",
+    "title": "Sea-level records",
+    "category": "Claim checking",
+    "prompt": "Two analysts disagree about the strongest minute of shared sea-level change at Great Barrier Island and East Cape after the warnings for the 5 March 2021 Kermadec earthquake. Check both the LINZ daily CSVs and the GeoNet CREX archive. Compare the four corresponding streams, document the clock convention you use, and see whether the conclusion changes when you use either cancellation time printed in the official record. Call a change shared when all four streams move in the same nonzero direction over the same minute, and use the weakest of those four changes as the signed magnitude. Use an after-cancellation window as long as the preceding window from downgrade to cancellation.",
+    "images": []
+  },
+  {
+    "id": "DEV-094",
+    "title": "Revising the payroll chart",
+    "category": "Claim checking",
+    "prompt": "A newsroom chart saves the newest seasonally adjusted U.S. payroll level from each release, then subtracts adjacent points to label monthly gains. Rebuild its chart for January through March 2024. Compare the February and March gains with the first headlines and with a chart built entirely from the first release covering March. Check whether the choice of release could change the direction shown for any industry.",
+    "images": []
+  },
+  {
+    "id": "DEV-095",
+    "title": "Gulf of Alaska buoy readings",
+    "category": "Claim checking",
+    "prompt": "An archive team wants to label the first high-rate buoy sample from the January 2018 Gulf of Alaska earthquake as the physical tsunami arrival. Find the offshore instrument NOAA names for its first detected tsunami peak and check the preferred USGS origin. Join the archived 15-second telemetry to the recovered record by timestamp from 09:31 through, but excluding, 09:36 UTC on the event date. Report how many matches precede the origin and give the paired readings nearest it. In the recovered file, compare the largest absolute residual in the first five minutes after origin with the largest signed residual from eight through, but excluding, twelve minutes after origin. Keep the units visible and advise whether the caption is supported.",
+    "images": []
+  },
+  {
+    "id": "DEV-096",
+    "title": "Photographs credited to Bill Anders",
+    "category": "Source provenance",
+    "prompt": "An editor has two fitted photographs credited to NASA and Bill Anders. The draft puts them in order and says a single clock correction makes NASA's reconstruction agree with the flight journal. Identify the plates and test both claims. Show how the published frame numbers become mission elapsed times. Compare the intervals and place the pictures relative to the crew's first logged reply to Houston on that pass.",
+    "images": [
+      "DEV-096-input-1.webp",
+      "DEV-096-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-097",
+    "title": "Early weather satellite images",
+    "category": "Time reconstruction",
+    "prompt": "An editor has four early satellite weather images. The draft calls A and B copies of the first televised exposure and puts C and D on a later pass that same day. Check the four images against their source records. Give the editor a corrected sequence and say how closely the available timing evidence can place each image.",
+    "images": [
+      "DEV-097-input-1.webp",
+      "DEV-097-input-2.webp",
+      "DEV-097-input-3.webp",
+      "DEV-097-input-4.webp"
+    ]
+  },
+  {
+    "id": "DEV-098",
+    "title": "Satellite views of a lake",
+    "category": "Geolocation",
+    "prompt": "A photo desk filed these two images as views of the same lake during the same drying episode. The draft says the blue areas show what water was left. Check where each image was taken, when it was recorded, and what another satellite observation from the drier period says about the colors. Write a caption that the desk can support. Figure A contains modified Copernicus Sentinel data (2024), processed by ESA, CC BY 4.0. Figure B is by NASA Earth Observatory using USGS Landsat data.",
+    "images": [
+      "DEV-098-input-1.webp",
+      "DEV-098-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-099",
+    "title": "Counting objects in a collection",
+    "category": "Entity resolution",
+    "prompt": "A collections editor keeps finding the same headline total in reports on the 2025 Dutch restitution of Benin objects to Nigeria. Check whether the museum's count of proven links to the 1897 campaign refers to the same objects as the State transfer count. Trace the two catalogue entries corrected in the State advice and the acquisition histories behind Rotterdam's likely cases. Explain what the February signing and June handover account establish about title and physical custody.",
+    "images": []
+  },
+  {
+    "id": "DEV-100",
+    "title": "Lord Howe Island clock logs",
+    "category": "Time reconstruction",
+    "prompt": "A reporter is testing two sample log entries from Lord Howe Island. One shows 6 April 2025 at 01:45 local time and the other shows 5 October 2025 at 02:15 local time. Neither carries an offset. The April log may describe something seen close to a trusted reference entry at 15:00 UTC on 5 April. Check the island's clock rules and identify the UTC times each local label can represent. Tell the reporter what can be ordered and what would need more evidence.",
+    "images": []
+  },
+  {
+    "id": "DEV-101",
+    "title": "The Four Corners marker",
+    "category": "Geolocation",
+    "prompt": "A map editor wants to move the Four Corners marker to 37° N, 109° W after reading that the monument is roughly 2.5 miles off. Check the survey record and the source of the intended longitude. Work out where the two proposed coordinate points fall east or west of the recorded monument. Separate a coordinate comparison from the evidence that establishes the state boundary.",
+    "images": []
+  },
+  {
+    "id": "DEV-102",
+    "title": "A line in the observatory courtyard",
+    "category": "Geolocation",
+    "prompt": "A visitor is standing on the line in the Royal Observatory courtyard, but their GPS still shows a west longitude. A map editor wants to mark where the visitor would cross zero on a modern longitude grid and explain the difference. Identify the two lines, compute the approximate distance and direction using the observatory coordinates in the published geodetic study, and check the explanation against the study and the observatory's own account.",
+    "images": []
+  },
+  {
+    "id": "DEV-103",
+    "title": "Comparing cathedral paintings",
+    "category": "Entity resolution",
+    "prompt": "A photo editor thinks B is a warmer reproduction of A. Identify both works, check which museum holds them and say what the records and the images show about the relationship. Include the signature positions if the records document them. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-103-input-1.webp",
+      "DEV-103-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-104",
+    "title": "Portrait attribution",
+    "category": "Entity resolution",
+    "prompt": "An editor wants a caption naming the same painter for both panels. Find the exact catalogue matches and report how each is credited today. Describe the visible differences you used to match the images. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-104-input-1.webp",
+      "DEV-104-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-105",
+    "title": "Matching studies to paintings",
+    "category": "Entity resolution",
+    "prompt": "The images look like studies by the same painter. The draft caption groups them under the same finished painting. Trace each to its museum record, identify the larger work it is associated with and explain how the subjects differ. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-105-input-1.webp",
+      "DEV-105-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-106",
+    "title": "An archive’s print records",
+    "category": "Entity resolution",
+    "prompt": "The archive has put both images under one object record. Decide whether they are scans of the same sheet or separate objects. Give the catalogue records and point to at least one visible and one catalogued difference. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-106-input-1.webp",
+      "DEV-106-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-107",
+    "title": "Comparing two print scans",
+    "category": "Entity resolution",
+    "prompt": "A catalogue editor says these are alternate exposure settings for one print scan and wants to keep a single accession. Match the images to their individual records. Explain what their shared plate inscription can tell the editor and what it cannot. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-107-input-1.webp",
+      "DEV-107-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-108",
+    "title": "Harbour scenes",
+    "category": "Entity resolution",
+    "prompt": "Two harbour scenes in a draft carry the same caption and date. Trace the exact paintings and correct the landmark named beside the Dogana in each title. Explain how the compositions helped you match them. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-108-input-1.webp",
+      "DEV-108-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-109",
+    "title": "A monochrome image",
+    "category": "Entity resolution",
+    "prompt": "An editor thinks B is a monochrome crop of A. Trace the exact objects and compare the medium and dates recorded for them. Explain whether the similarity in the composition supports the proposed caption. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-109-input-1.webp",
+      "DEV-109-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-110",
+    "title": "A rain scene in the archive",
+    "category": "Entity resolution",
+    "prompt": "The same rain scene appears twice in an archive. A cataloguer wants to merge the two images. Find the exact records and compare the printed imprints, measurements and accession identities. Keep any conflicting catalogued details visible. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-110-input-1.webp",
+      "DEV-110-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-111",
+    "title": "Dating two sheets",
+    "category": "Entity resolution",
+    "prompt": "The image desk wants to date both sheets to the year the design was first made. Identify the actual records. Compare the dates and printing descriptions and say what the names written on the monochrome sheet establish. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-111-input-1.webp",
+      "DEV-111-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-112",
+    "title": "Mountain views",
+    "category": "Entity resolution",
+    "prompt": "A picture desk calls A and B the same print from two image vendors. Match each to an object record and explain which image details separate the designs. Check whether the publisher is actually recorded for both examples. Give each accession, with the date and medium used in its record.",
+    "images": [
+      "DEV-112-input-1.webp",
+      "DEV-112-input-2.webp"
+    ]
+  },
+  {
+    "id": "DEV-113",
+    "title": "The Sumatra–Andaman earthquake",
+    "category": "Geolocation",
+    "prompt": "A graphic about the 26 December 2004 Sumatra–Andaman earthquake takes its magnitude from the most precise-looking number while keeping the USGS origin. Compare the ComCat preferred solution with the ISC-GEM solution it links. Attribute the two magnitudes, times and depths before deciding whether the caption can present the mix as one measurement. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-114",
+    "title": "The Gorkha earthquake",
+    "category": "Geolocation",
+    "prompt": "The archive has two depths for the 25 April 2015 Gorkha earthquake and wants to keep the lower figure as a correction. Find the preferred ComCat solution and the linked ISC-GEM origin. Rebuild both records and quantify how the choice changes the mapped epicenter and depth. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-115",
+    "title": "The Puebla earthquake",
+    "category": "Geolocation",
+    "prompt": "A Puebla earthquake map has one epicenter pin and a depth copied from a different data release. For the 19 September 2017 event, audit the preferred ComCat origin and the linked ISC-GEM origin. Work out the change in depth and surface position and say how to label each solution. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-116",
+    "title": "The Hualien earthquake",
+    "category": "Time reconstruction",
+    "prompt": "An editor filed the 2024 Hualien quake under April 2 in one source and April 3 in another. Check the preferred ComCat origin and Pacific Tsunami Warning Center origin coded pt24093050, using Taiwan's UTC+08:00 clock for the local date. Reconcile the date before comparing depth, location and magnitude type. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-117",
+    "title": "The Ridgecrest earthquake",
+    "category": "Time reconstruction",
+    "prompt": "A Ridgecrest chronology calls the mainshock a July 6 local event and treats the Pacific Tsunami Warning Center solution's depth as interchangeable with the preferred ComCat value. Audit both for the July 5–6 sequence. Use California's July UTC−07:00 offset and preserve which origin carries each depth and magnitude type. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-118",
+    "title": "The Illapel earthquake",
+    "category": "Geolocation",
+    "prompt": "A map of the 16 September 2015 Illapel earthquake repeats one magnitude next to coordinates from the Pacific Tsunami Warning Center. Compare the preferred ComCat row and the linked PTWC origin. Check the coordinate roles and whether the printed magnitude values use the same magnitude type. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-119",
+    "title": "The Maule earthquake",
+    "category": "Geolocation",
+    "prompt": "A timeline for the 27 February 2010 Maule earthquake treats a Global CMT centroid as the same point and time as the preferred ComCat source. Reconstruct both rows and measure the coordinate and timing differences. Explain what kind of location each source is describing. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-120",
+    "title": "The Chiapas earthquake",
+    "category": "Geolocation",
+    "prompt": "A public graphic on the September 2017 Chiapas earthquake combines the preferred ComCat depth with a magnitude drawn from the National Tsunami Warning Center. Trace the separate origin records and say whether the numbers can be attributed to a single solution. Keep the time and coordinates beside each. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-121",
+    "title": "The Haiti earthquake",
+    "category": "Geolocation",
+    "prompt": "A Haiti earthquake caption uses the larger of two magnitude figures as evidence there were two separate events. Look up the 12 January 2010 earthquake and the Choy origin associated with it in ComCat. Compare event identifiers, source fields and positions before judging that inference. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-122",
+    "title": "The Kaikōura earthquake",
+    "category": "Time reconstruction",
+    "prompt": "An article dates the Kaikōura earthquake to November 13 from a UTC search result, while a local source calls it November 14. Compare the ComCat preferred origin and linked ISC-GEM origin using New Zealand's UTC+13:00 offset for the date. Show whether switching source solution changes the local date or only the measurements. Show both source rows and calculate the time, depth and surface-distance differences.",
+    "images": []
+  },
+  {
+    "id": "DEV-123",
+    "title": "Ian’s Florida landfall",
+    "category": "Event reconstruction",
+    "prompt": "An editor says Ian's strongest recorded winds occurred at its first Florida mainland landfall. Check the full best track, including special landfall fixes, and compare the offshore peak with the two southwest Florida coast crossings. Use the storm report to distinguish the barrier island from the mainland and keep the times in UTC. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-124",
+    "title": "Harvey’s Texas crossings",
+    "category": "Event reconstruction",
+    "prompt": "The draft gives one time for Harvey's strongest winds and labels it the second Texas landfall. Rebuild the best-track peak ties and the two August 26 Texas fixes. Check the report's locations and explain where the minimum pressure fits. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-125",
+    "title": "Maria in the Caribbean",
+    "category": "Event reconstruction",
+    "prompt": "A hurricane map labels Maria's best-track maximum as the Puerto Rico landfall value. Check the Dominica and Puerto Rico fixes against the track and report, locate the storm-wide maximum and consider whether restricting the comparison to six-hourly fixes changes the pressure minimum. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-126",
+    "title": "Michael’s six-hour fixes",
+    "category": "Event reconstruction",
+    "prompt": "A journalist used only the regular six-hourly fixes to label Hurricane Michael's intensity at the Florida landfall. Audit the choice. Compare the full-record peak with the maximum in the six-hour-only series, and use the storm report to place and time the landfall. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-127",
+    "title": "Following Irma’s track",
+    "category": "Event reconstruction",
+    "prompt": "The draft says Irma steadily weakened from its first Caribbean landfall through its final Florida landfall. Rebuild the sequence of marked landfall fixes in the best track and compare the two Florida fixes with the intervening Caribbean changes. Use the storm report to identify the places. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-128",
+    "title": "Dorian’s highest winds",
+    "category": "Event reconstruction",
+    "prompt": "Two captions each claim a unique moment for Dorian's highest best-track winds. One uses the first Abaco crossing, the other the next regular track time. Check the tied peak records and the two Bahamas landfalls against the report. Explain why an off-cycle landfall record matters. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-129",
+    "title": "Ida’s wind and pressure records",
+    "category": "Event reconstruction",
+    "prompt": "A chart marks Ida's Louisiana landfall as the unique best-track wind maximum and pressure minimum. Check both quantities separately. Recover the special landfall record and compare it with the earlier same-day offshore fix, then use the report to identify the landfall location. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-130",
+    "title": "Florence at Wrightsville Beach",
+    "category": "Event reconstruction",
+    "prompt": "A caption labels Florence's Wrightsville Beach landfall using its lifetime wind maximum. Recover the marked landfall and the storm-wide peak. Set out the time difference and explain which numbers the map can attach to the beach crossing. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-131",
+    "title": "Isabel at the Outer Banks",
+    "category": "Event reconstruction",
+    "prompt": "The archive places Isabel's lifetime wind maximum at its Outer Banks crossing. Find the landfall and maximum rows, compare their location and timing, and use the report to identify the crossing. Keep the best-track estimate separate from a local instrument observation. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-132",
+    "title": "Ike’s landfalls",
+    "category": "Event reconstruction",
+    "prompt": "An editor wants the strongest marked Ike landfall and claims it must be the Texas crossing. Rebuild all marked landfall fixes and use the report to distinguish the Bahamas, Cuba and Texas entries. Compare the strongest landfall with the storm-wide peak and report any timing disagreement between the two records. Give the key fixes with their UTC times, locations, winds and pressures.",
+    "images": []
+  },
+  {
+    "id": "DEV-133",
+    "title": "Magellan’s mapping cycles",
+    "category": "Event reconstruction",
+    "prompt": "An exhibit label credits Magellan's first mapping cycle with nearly complete coverage of Venus. Check the original mapping goal and reconstruct how the mapped share grew over the first three cycles. Date the cycles and distinguish the later gravity work from the radar map.",
+    "images": []
+  },
+  {
+    "id": "DEV-134",
+    "title": "Galileo’s probe entry",
+    "category": "Time reconstruction",
+    "prompt": "A caption gives two apparently conflicting clock times for Galileo's Jupiter probe entering the atmosphere. Reconcile the engineering press kit with NASA's retrospective probe timeline. Convert both reported times to UTC and explain how the records define their clocks. Keep the probe entry and orbiter's engine burn separate.",
+    "images": []
+  },
+  {
+    "id": "DEV-135",
+    "title": "NEAR Shoemaker at Eros",
+    "category": "Time reconstruction",
+    "prompt": "An archive note merges NEAR Shoemaker's Eros orbit, landing and last radio contact. Rebuild the sequence. Compare the two published clock readings for landing and check whether their difference is consistent with the round-number distance the contemporary report gives. State what the reports actually label.",
+    "images": []
+  },
+  {
+    "id": "DEV-136",
+    "title": "Dawn’s first mapping orbit",
+    "category": "Time reconstruction",
+    "prompt": "A museum timeline starts Dawn's first science mapping orbit on the same day it entered orbit around Ceres. Compare NASA's exploration history with the mission status reports. Identify the two milestones, the name of the mapping orbit and the interval between their dates.",
+    "images": []
+  },
+  {
+    "id": "DEV-137",
+    "title": "Timing Philae’s touchdown",
+    "category": "Time reconstruction",
+    "prompt": "A caption treats the time Earth heard from Philae as its first contact with the comet and gives one exact final landing minute. Compare ESA's contemporary image and telemetry notes with its later reconstruction. List the times as published and tell the editor how to handle the discrepancy.",
+    "images": []
+  },
+  {
+    "id": "DEV-138",
+    "title": "Hayabusa’s return",
+    "category": "Source provenance",
+    "prompt": "A museum label says Japan confirmed Itokawa material as soon as Hayabusa reentered Earth's atmosphere. Trace the spacecraft and capsule milestones from the return report to the announcement that identified the particles. Include the source of the evidence and the scope of the reported count.",
+    "images": []
+  },
+  {
+    "id": "DEV-139",
+    "title": "The Bennu sample",
+    "category": "Source provenance",
+    "prompt": "A gallery chart uses the material poured from the opened collector as the entire Bennu sample and dates the weighing to the capsule landing. Check the collection, return and weighing dates. Reconcile the interim and final masses and explain how the published total relates to the mission requirement.",
+    "images": []
+  },
+  {
+    "id": "DEV-140",
+    "title": "Measuring the DART impact",
+    "category": "Event reconstruction",
+    "prompt": "A science caption treats two NASA estimates from the DART mission as conflicting measurements of the spacecraft's trip. Find the first announcement and the later update. Say which orbit and quantity were measured, calculate the initial change from the reported periods, and explain what changed after more observations.",
+    "images": []
+  },
+  {
+    "id": "DEV-141",
+    "title": "Dating a marsquake",
+    "category": "Time reconstruction",
+    "prompt": "A newsroom dates the first confirmed marsquake to the day NASA installed InSight's seismometer. Check the landing, deployment, recording and announcement dates. Explain how the release described the origin of the signal and what it said about the other candidate events.",
+    "images": []
+  },
+  {
+    "id": "DEV-142",
+    "title": "The Huygens relay",
+    "category": "Source provenance",
+    "prompt": "A museum caption says a broken transmitter lost all Huygens data at touchdown. Check the mission chronology and the first results paper. Explain which side of the relay had the documented fault, which data were lost and how long the orbiter kept receiving after landing.",
+    "images": []
+  }
+]
