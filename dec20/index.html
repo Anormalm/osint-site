@@ -16,7 +16,7 @@ table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}td,th{
 #pool{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 42px;margin:30px 0}#pool .track{margin:6px 0;width:100%}.stats{display:flex;gap:40px;margin-top:25px;flex-wrap:wrap}.stats b{display:block;font:normal 36px Georgia;color:var(--green)}footer{margin:30px 0 65px}button{cursor:pointer}
 @media(max-width:730px){body{font-size:16px}.grid,#pool{grid-template-columns:1fr;gap:14px}header{gap:10px}nav{font-size:14px}section{padding:28px 0}article{padding:17px}.big{font-size:36px}table{font-size:14px}td,th{padding:10px 5px}th{font-size:12px}.stats{gap:15px}.stats div{width:45%}#results .track{display:none}select{max-width:100%}#results td:first-child{width:38%}.scroll{margin:15px 0}#previous{min-width:610px}}
 #current td:first-child{white-space:nowrap}#current td:nth-child(4){color:var(--green);font-weight:700}#current tr:nth-child(6) td{border-top:2px solid var(--green)}#current{min-width:630px}#panel .scroll{overflow-x:auto}#finding{font-weight:600}summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}#breakdown td:last-child{font-weight:bold}</style>
-<header><a href="/">OSINT Investigation Bench</a><nav><a href="#panel">Results</a><a href="#collection">Dataset</a><a href="scores.html">Scoring</a></nav></header>
+<header><a href="/">OSINT Investigation Bench</a><nav><a href="#panel">Results</a><a href="#checks">Qwen rerun</a><a href="#collection">Dataset</a><a href="scores.html">Scoring</a></nav></header>
 <section id="panel">
 <p class="date">20 December 2026 · Six cases · One per task type</p>
 <h1>35 calls per investigation</h1>
@@ -27,6 +27,19 @@ table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}td,th{
 <p>A correct decision answers the main question. A full pass also needs the records, calculations and caveats that establish it. One model submitted a test placeholder. It counts as a submission and earns no credit.</p>
 <p class="note">Each count is out of six. We added Mistral and DeepSeek as exploratory comparisons. Costs cover the six case runs in US dollars. They exclude setup checks and interrupted attempts.</p>
 <p class="note">One AI reviewer checked reports against private criteria with model labels removed. Independent review is pending. The web can change between runs, and one case per task type is too few to rank the models reliably.</p>
+</section>
+<section id="checks">
+<p class="date">Latest experiment · 12 attempts</p>
+<h2>When should the agent change course?</h2>
+<p>We added a short reminder before each call. It changes with the tools the agent has used. For example, after repeated image inspections with no outside source, the agent gets a prompt to search for another possible match.</p>
+<p><strong>With reminders, the models got 5 of 12 decisions right and earned 1 full pass. The previous run had 3 correct decisions and one full pass.</strong></p>
+<div style="overflow-x:auto"><table id="evidence-results" style="min-width:615px">
+<thead><tr><th>Model and setup</th><th>Decisions</th><th>Full passes</th><th>Calls</th><th>Empty searches</th><th>Cost</th></tr></thead>
+<tbody><tr><td>Qwen3.8 · Interface only</td><td>1/6</td><td>1/6</td><td>192</td><td>18/37</td><td>$1.81</td></tr><tr><td>Qwen3.8 · With checks</td><td>2/6</td><td>1/6</td><td>176</td><td>19/29</td><td>$3.31</td></tr><tr><td>Qwen4 · Interface only</td><td>2/6</td><td>0/6</td><td>188</td><td>15/21</td><td>$0.12</td></tr><tr><td>Qwen4 · With checks</td><td>3/6</td><td>0/6</td><td>166</td><td>11/14</td><td>$0.33</td></tr></tbody></table></div>
+<p class="note">Both versions used the revised command interface. The reminder saw tool names and outcomes only. Each version ran once on the same six public cases per model. The search index and model responses could vary between runs.</p>
+<h3 style="margin-top:26px">How often did search return a lead?</h3>
+<p>Across the original seven-model comparison, 160 of 252 completed searches delivered no leads. Mwmbl returned no results for 158 queries. The other 2 returned only results excluded by the search settings.</p>
+<p class="note">An empty search delivered no usable links. Models could still open URLs directly. One AI reviewer checked the reports against private criteria. The cases have informed development, so these results need replication on fresh tasks.</p>
 </section>
 <section id="interface">
 <p class="date">Qwen rerun · Same six cases</p>
