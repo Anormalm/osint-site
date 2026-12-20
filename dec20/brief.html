@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where Qwen loses the evidence · OSINT Investigation Bench</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6ef;color:#17332d;font:clamp(16px,1.5vw,26px)/1.45 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main,nav{width:min(88%,65em);margin:auto}section{display:none;padding:5vh 0 1em}section.active{display:block}
+header,nav,.line{display:flex;align-items:center;justify-content:space-between;gap:1em}
+header,footer,nav{font-size:.78em;color:#425e55}header{border-bottom:1px solid #bdccc3;padding-bottom:.7em}
+h1{font:normal 2.65em/1.09 Georgia,serif;letter-spacing:-.035em;margin:.65em 0 .45em;text-wrap:balance}
+p{max-width:55em;margin:.75em 0}a{color:#08674f}b,strong{color:#00644d}
+table{width:100%;border-collapse:collapse;margin:1.1em 0}td,th{border-bottom:1px solid #cad4ca;text-align:right;padding:.5em .2em}th{font-size:.78em;color:#446159}td:first-child,th:first-child{text-align:left}
+footer{margin-top:1.5em;max-width:74em}button{background:none;border:1px solid #809d8d;border-radius:2em;font:inherit;color:inherit;cursor:pointer;padding:.45em 1em}button:disabled{opacity:.38;cursor:default}
+nav{width:min(88%,83.33em);padding-bottom:2em}nav div{display:flex;gap:.6em}
+.line{margin:1em 0}.line span{width:12em}.bar{flex:1;display:flex;gap:5px}.bar i{height:1.45em;flex:1;background:#dbe3da;border-radius:3px}.bar i.full{background:#08634d}.bar i.partial{background:#deb365}
+.line strong{width:5em;text-align:right}.legend{font-size:.8em;display:flex;flex-wrap:wrap;gap:1.5em}.legend span:before{content:"";display:inline-block;background:var(--c);width:.8em;height:.8em;margin-right:.45em}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:2em;margin:1em 0}.two article{border-top:2px solid #08634d;padding:.7em 0}.number{font:normal 2.5em Georgia;color:#08634d}
+.callout{padding:.65em 1em;border-left:4px solid #08634d;background:#e6ede4;margin:1em 0}
+@media screen and (max-width:720px){h1{font-size:2em}.two{grid-template-columns:1fr;gap:.3em}.line{gap:.35em}.line span{width:7em;font-size:.85em}.line strong{font-size:.8em}.bar{gap:2px}table{font-size:.85em}section{padding-top:2em}nav a:nth-child(2){display:none}}
+@media screen and (prefers-reduced-motion:no-preference){section.active{animation:appear .22s ease-out}@keyframes appear{from{opacity:.2;transform:translateY(6px)}}}
+@page{size:1280px 800px;margin:0}
+@media print{body{font-size:19px;print-color-adjust:exact;-webkit-print-color-adjust:exact}section{display:block!important;break-after:page;padding-top:42px}section:last-child{break-after:auto}nav{display:none}}
+</style>
+<main>
+<section><header>OSINT Investigation Bench · Development runs<span>01 / 04</span></header>
+<h1>Where does Qwen lose the evidence?</h1>
+<p>Four of seven models on six public investigations. Each agent had the same tools and up to 35 calls, including its report. The harness set no output-token cap.</p>
+<div id="bars"></div>
+<div class="legend"><span style="--c:#08634d">Full pass</span><span style="--c:#deb365">Right decision, incomplete support</span><span style="--c:#dbe3da">Miss or no report</span></div>
+<p>Both GPT models reached the right decision on all six cases. Each passed four in full.</p>
+<footer>Counts at right show full passes. One run per model and case. One AI reviewer used private criteria. These cases informed development, so this is an exploratory comparison.</footer></section>
+<section><header>Qwen3.8 27B and Qwen4 35B A3B<span>02 / 04</span></header>
+<h1>Two more decisions. One full pass.</h1>
+<p>We changed the tool interface first. Then we added a reminder based on the tools the agent had used and whether they worked.</p>
+<table><thead><tr><th>Setup</th><th>Right decisions</th><th>Full passes</th><th>Calls</th><th>API cost</th></tr></thead><tbody id="steps"></tbody></table>
+<p>Invalid actions fell from 61 to 23 after the interface change. With reminders, each model got one more decision right. Neither gain met all the evidence requirements.</p>
+<footer>Each row pools two models on the same six cases. Qwen3.8 accounted for the one full pass in every row. Model weights stayed fixed. Costs exclude setup checks.</footer></section>
+<section><header>One failure worth discussing<span>03 / 04</span></header>
+<h1>The agent measured before it had a match</h1>
+<p>On an aerial-photo task, Qwen3.8 had to identify the site before it could interpret the marked positions.</p>
+<div class="two"><article>Revised interface<div class="number">18 analyses</div>0 successful page fetches</article><article>With reminders<div class="number">6 analyses</div>7 successful page fetches</article></div>
+<div class="callout">Both reports left the site unidentified. Opening more pages didn’t settle which location matched the photo.</div>
+<footer>These counts cover successful local code executions and page fetches for one case. Neither tells us whether a page contains a decisive clue.</footer></section>
+<section><header>Proposed next experiment<span>04 / 04</span></header>
+<h1>Can we separate search from reasoning?</h1>
+<p>We replayed 43 searches from both Qwen models. The first result supported a case finding on <b>4 searches with Mwmbl</b> and <b>10 with English Wikipedia</b>.</p>
+<p id="trial"></p>
+<div class="two"><article><strong>Open web</strong><p>Run the same agents on 24 fresh cases. Record whether they reach a decisive source.</p></article><article><strong>Same records supplied</strong><p>Give each agent the same source material. Measure how many conclusions it can now justify.</p></article></div>
+<div class="callout">Should we train the agent to find better records first or to check the match more carefully?</div>
+<footer>Proposed design · Four new cases per task family. Keep the supplied-record diagnostic separate from the open-web score.</footer></section>
+</main>
+<nav><a href="./#retrieval">Results and methods</a><a href="brief.pdf">Download PDF</a><div><button id="prev">← Back</button><button id="next">Next →</button></div></nav>
+<script>
+const panel=[["GPT 6.3 Astra", 6, 4], ["GPT 6.2 Astra", 6, 4], ["Qwen3.8 27B", 2, 1], ["Qwen4 35B A3B", 1, 0]],steps=[["Original", "3/12", "1/12", 398, "$2.20"], ["Simpler interface", "3/12", "1/12", 380, "$1.93"], ["With reminders", "5/12", "1/12", 342, "$3.64"]];
+const bars=document.querySelector('#bars');
+for(const [name,d,f] of panel){
+ const pieces=Array.from({length:6},(_,i)=>'<i class="'+(i<f?'full':i<d?'partial':'')+'"></i>').join('');
+ bars.insertAdjacentHTML('beforeend','<div class="line"><span>'+name+'</span><div class="bar" role="img" aria-label="'+d+' right decisions, '+f+' full passes">'+pieces+'</div><strong>'+f+'/6</strong></div>');
+}
+for(const row of steps)document.querySelector('#steps').insertAdjacentHTML('beforeend','<tr>'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>');
+document.querySelector('#trial').textContent="Qwen4 used the default index for all 12 searches. It got 2/6 decisions right and passed 1/6 in full. We can’t credit the extra index for that pass.";
+const slides=[...document.querySelectorAll('section')],prev=document.querySelector('#prev'),next=document.querySelector('#next');
+let pos=0;
+function show(){pos=Math.min(3,Math.max(0,(parseInt(location.hash.slice(1))||1)-1));slides.forEach((s,i)=>s.classList.toggle('active',pos===i));prev.disabled=!pos;next.disabled=pos===3;scrollTo(0,0)}
+function step(n){location.hash=String(1+Math.max(0,Math.min(3,pos+n)))}
+prev.onclick=()=>step(-1);next.onclick=()=>step(1);onhashchange=show;
+onkeydown=e=>{if(e.target.closest('button,a')&&e.key===' ')return;if(['ArrowRight',' ','ArrowLeft'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}};show()
+</script></html>

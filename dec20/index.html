@@ -16,7 +16,7 @@ table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}td,th{
 #pool{display:grid;grid-template-columns:repeat(2,1fr);gap:20px 42px;margin:30px 0}#pool .track{margin:6px 0;width:100%}.stats{display:flex;gap:40px;margin-top:25px;flex-wrap:wrap}.stats b{display:block;font:normal 36px Georgia;color:var(--green)}footer{margin:30px 0 65px}button{cursor:pointer}
 @media(max-width:730px){body{font-size:16px}.grid,#pool{grid-template-columns:1fr;gap:14px}header{gap:10px}nav{font-size:14px}section{padding:28px 0}article{padding:17px}.big{font-size:36px}table{font-size:14px}td,th{padding:10px 5px}th{font-size:12px}.stats{gap:15px}.stats div{width:45%}#results .track{display:none}select{max-width:100%}#results td:first-child{width:38%}.scroll{margin:15px 0}#previous{min-width:610px}}
 #current td:first-child{white-space:nowrap}#current td:nth-child(4){color:var(--green);font-weight:700}#current tr:nth-child(6) td{border-top:2px solid var(--green)}#current{min-width:630px}#panel .scroll{overflow-x:auto}#finding{font-weight:600}summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}#breakdown td:last-child{font-weight:bold}</style>
-<header><a href="/">OSINT Investigation Bench</a><nav><a href="#panel">Results</a><a href="#checks">Qwen rerun</a><a href="#collection">Dataset</a><a href="scores.html">Scoring</a></nav></header>
+<header><a href="/">OSINT Investigation Bench</a><nav><a href="brief.html">Slides</a><a href="#panel">Results</a><a href="#retrieval">Search</a><a href="#checks">Qwen rerun</a><a href="#collection">Dataset</a><a href="scores.html">Scoring</a></nav></header>
 <section id="panel">
 <p class="date">20 December 2026 · Six cases · One per task type</p>
 <h1>35 calls per investigation</h1>
@@ -28,8 +28,24 @@ table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}td,th{
 <p class="note">Each count is out of six. We added Mistral and DeepSeek as exploratory comparisons. Costs cover the six case runs in US dollars. They exclude setup checks and interrupted attempts.</p>
 <p class="note">One AI reviewer checked reports against private criteria with model labels removed. Independent review is pending. The web can change between runs, and one case per task type is too few to rank the models reliably.</p>
 </section>
+<section id="retrieval">
+<p class="date">21 December 2026 · Search replay</p>
+<h2>Which searches led to evidence?</h2>
+<p>We replayed the same 43 searches from both Qwen models against two indexes. We opened the first result for each query and checked whether it supported a specific finding in the case.</p>
+<div class="scroll" style="overflow-x:auto"><table id="search-replay" style="min-width:560px">
+<thead><tr><th>Index</th><th>Any links</th><th>Readable first page</th><th>Useful evidence</th><th>After one redirect</th></tr></thead>
+<tbody><tr><td>Mwmbl</td><td>13/43</td><td>5/43</td><td>4/43</td><td>6/43</td></tr><tr><td>English Wikipedia</td><td>32/43</td><td>22/43</td><td>10/43</td><td>10/43</td></tr></tbody></table></div>
+<p class="note">All counts are out of 43 searches. The final column includes pages reached by following a single redirect. One AI reviewer assessed the returned text against the case criteria. A page can establish one fact without resolving the whole case. Repeated links count once per query.</p>
+<p>Of 37 distinct first results, 10 exceeded our reader’s limit. In a separate offline test we recovered the complete text of 7 of those pages by omitting the list of hyperlinks. The table uses the original reader.</p>
+<h3 style="margin-top:26px">What did Qwen4 choose?</h3>
+<p>With both options available, Qwen4 chose Wikipedia for 0 of 12 searches. Mwmbl was the default. Opening a Wikipedia page directly counts as a page fetch.</p>
+<div class="scroll" style="overflow-x:auto"><table id="indexes" style="min-width:540px">
+<thead><tr><th>Available indexes</th><th>Decisions</th><th>Full passes</th><th>Empty searches</th><th>Cost</th></tr></thead>
+<tbody><tr><td>Mwmbl</td><td>3/6</td><td>0/6</td><td>11/14</td><td>$0.33</td></tr><tr><td>Mwmbl + Wikipedia</td><td>2/6</td><td>1/6</td><td>9/12</td><td>$0.27</td></tr></tbody></table></div>
+<p class="note">One run per case. Both rounds used the same six public prompts, evidence checks, original reader and 35-call allowance. Each search used one index. Qwen4 could also open URLs directly. Search results and model responses vary between runs.</p>
+</section>
 <section id="checks">
-<p class="date">Latest experiment · 12 attempts</p>
+<p class="date">Evidence checks · 12 attempts</p>
 <h2>When should the agent change course?</h2>
 <p>We added a short reminder before each call. It changes with the tools the agent has used. For example, after repeated image inspections with no outside source, the agent gets a prompt to search for another possible match.</p>
 <p><strong>With reminders, the models got 5 of 12 decisions right and earned 1 full pass. The previous run had 3 correct decisions and one full pass.</strong></p>
