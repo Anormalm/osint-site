@@ -20,9 +20,9 @@ summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}
 <section>
 <p class="date">New protocol · Six cases · One per task type</p>
 <h1>35 calls per investigation</h1>
-<p>Claude Opus 5.5, GPT-6.2 Astra, GPT-6.3 Astra, Qwen4, Qwen3.8 and Inkling 2 Mini get the same six briefs and tools. We leave response length and reasoning effort to each provider. The 35 calls include the final report.</p>
+<p>GPT-6.2 Astra, GPT-6.3 Astra, Qwen4, Qwen3.8 and Inkling 2 Mini get the same six briefs and tools. We leave response length and reasoning effort to each provider. The 35 calls include the final report.</p>
 <p>All six use automatic tool selection. Invalid responses spend a call. The agent can try again while it has calls left. Reaching the limit without submitting counts as a failure. A provider interruption leaves the case unscored.</p>
-<p class="note">The comparison is pending. An earlier pilot stopped after three consecutive formatting errors. We removed that shortcut for all six models. No scores from this protocol are included below. The task prompts are public, so these are development cases.</p>
+<p class="note">The comparison is pending. An earlier pilot stopped after three consecutive formatting errors. We removed that shortcut for all five models. No scores from this protocol are included below. The task prompts are public, so these are development cases.</p>
 </section>
 <section id="results">
 <p class="date">20 December 2026 · 12 investigations · 2 prompts each</p>
@@ -39,7 +39,7 @@ summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}
 <div class="scroll"><table><thead><tr><th>All tasks</th><th>Format stops</th><th>Call limit</th><th>Passes on shared prompts</th></tr></thead><tbody id="breakdown"></tbody></table></div>
 <p class="note">All five submitted a report on the same 10 prompts. The last column counts full passes on those prompts alone. Filtering this way favors cases the agents could finish, so we use it only to diagnose failures.</p>
 <h3 style="margin-top:24px">Claude Opus 5.5 · 6 of 24 full passes</h3>
-<p>Claude submitted 11 reports. It used automatic tool selection and no explicit reasoning setting. The other five used a required tool call and low reasoning effort.</p>
+<p>Claude appeared only in the earlier comparison. It submitted 11 reports. It used automatic tool selection and no explicit reasoning setting. The other five used a required tool call and low reasoning effort.</p>
 <details><summary>What happened on the other 13 attempts?</summary><p> Twelve stopped after repeated formatting errors and one reached the call limit. We’d need a compatible tool interface and another run to interpret that gap.</p></details>
 <p><a href="scores.html">Explore scoring choices and the other configurations →</a></p>
 </section>
@@ -61,7 +61,7 @@ summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}
 <div class="stats"><div><b>64</b>briefs with images</div><div><b>103</b>distinct images</div><div><b>12</b>cases in the table</div><div><b>24</b>cases staged next</div></div>
 <div id="pool"></div>
 <h3>Next batch · four cases per task type</h3>
-<p>We excluded the case IDs and images used in two earlier panels. Qwen4 and Inkling passed all 48 setup checks on the new batch. Those checks verified the inputs and tool configuration without calling either model. In the first six cases, Inkling submitted five reports and Qwen4 submitted two. Neither earned a full pass in the initial review. Both had 1,280 tokens per research step. We selected these same six cases for the new six-model comparison.</p>
+<p>We excluded the case IDs and images used in two earlier panels. Qwen4 and Inkling passed all 48 setup checks on the new batch. Those checks verified the inputs and tool configuration without calling either model. In the first six cases, Inkling submitted five reports and Qwen4 submitted two. Neither earned a full pass in the initial review. Both had 1,280 tokens per research step. We selected these same six cases for the new five-model comparison.</p>
 </section>
 <footer><a href="/">Project overview</a> · <a href="scores.html">Scoring and tool diagnostics</a></footer>
 <script>
