@@ -17,9 +17,16 @@ table{width:100%;border-collapse:collapse;font-size:16px;text-align:right}td,th{
 @media(max-width:730px){body{font-size:16px}.grid,#pool{grid-template-columns:1fr;gap:14px}header{gap:10px}nav{font-size:14px}section{padding:28px 0}article{padding:17px}.big{font-size:36px}table{font-size:14px}td,th{padding:10px 5px}th{font-size:12px}.stats{gap:15px}.stats div{width:45%}#results .track{display:none}select{max-width:100%}#results td:first-child{width:38%}.scroll{margin:15px 0}#previous{min-width:610px}}
 summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}#breakdown td:last-child{font-weight:bold}</style>
 <header><a href="/">OSINT Investigation Bench</a><nav><a href="#results">Results</a><a href="#collection">Dataset</a><a href="scores.html">Scoring</a></nav></header>
+<section>
+<p class="date">New protocol · Six cases · One per task type</p>
+<h1>35 calls per investigation</h1>
+<p>Claude Opus 5.5, GPT-6.2 Astra, GPT-6.3 Astra, Qwen4, Qwen3.8 and Inkling 2 Mini get the same six briefs and tools. We leave response length and reasoning effort to each provider. The 35 calls include the final report.</p>
+<p>All six use automatic tool selection. We count a failed investigation if the agent reaches its call limit or repeatedly sends invalid responses. A provider interruption leaves the case unscored.</p>
+<p class="note">The comparison is incomplete. No scores from this protocol are included below. The task prompts are public, so these are development cases.</p>
+</section>
 <section id="results">
 <p class="date">20 December 2026 · 12 investigations · 2 prompts each</p>
-<h1>Five agents under the same limits</h1>
+<h2>Earlier runs with token limits</h2>
 <p>Each agent got the same prompts, images and tools for each investigation. We allowed 35 model calls, up to 1,280 output tokens per research step and 4,096 for the report. A full pass requires the right decision and the facts that establish it.</p>
 <p class="note">These are first-pass results from a single AI reviewer who could see the answer keys. The web changed between runs. Equal limits can still mean different costs and different amounts of reasoning across providers.</p>
 <div class="row" style="margin-top:22px"><label for="category">Compare by task</label><select id="category"><option value="-1">All 12 investigations</option></select></div>
@@ -31,7 +38,9 @@ summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}
 <p>Inkling submitted all 24 reports. Qwen4 submitted 17. The main table counts an unfinished investigation as a failure. That mixes the agent’s ability to use the interface with the quality of its findings.</p>
 <div class="scroll"><table><thead><tr><th>All tasks</th><th>Format stops</th><th>Call limit</th><th>Passes on shared prompts</th></tr></thead><tbody id="breakdown"></tbody></table></div>
 <p class="note">All five submitted a report on the same 10 prompts. The last column counts full passes on those prompts alone. Filtering this way favors cases the agents could finish, so we use it only to diagnose failures.</p>
-<details><summary>Why is Claude separate?</summary><p>Claude Opus 5.5 used automatic tool selection and no explicit reasoning setting. It passed 6 of 24 attempts. Twelve stopped after repeated formatting errors and one reached the call limit. We’d need a compatible tool interface and another run to interpret that gap.</p></details>
+<h3 style="margin-top:24px">Claude Opus 5.5 · 6 of 24 full passes</h3>
+<p>Claude submitted 11 reports. It used automatic tool selection and no explicit reasoning setting. The other five used a required tool call and low reasoning effort.</p>
+<details><summary>What happened on the other 13 attempts?</summary><p> Twelve stopped after repeated formatting errors and one reached the call limit. We’d need a compatible tool interface and another run to interpret that gap.</p></details>
 <p><a href="scores.html">Explore scoring choices and the other configurations →</a></p>
 </section>
 <section>
@@ -52,7 +61,7 @@ summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}
 <div class="stats"><div><b>64</b>briefs with images</div><div><b>103</b>distinct images</div><div><b>12</b>cases in the table</div><div><b>24</b>cases staged next</div></div>
 <div id="pool"></div>
 <h3>Next batch · four cases per task type</h3>
-<p>We excluded the case IDs and images used in two earlier panels. Qwen4 and Inkling passed all 48 setup checks on the new batch. Those checks verified the inputs and tool configuration without calling either model. We launched a pilot on six of the 24 cases, one per task type. Both models get the same tools and 1,280 tokens per research action. These runs are separate from the table above.</p>
+<p>We excluded the case IDs and images used in two earlier panels. Qwen4 and Inkling passed all 48 setup checks on the new batch. Those checks verified the inputs and tool configuration without calling either model. In the first six cases, Inkling submitted five reports and Qwen4 submitted two. Neither earned a full pass in the initial review. Both had 1,280 tokens per research step. We selected these same six cases for the new six-model comparison.</p>
 </section>
 <footer><a href="/">Project overview</a> · <a href="scores.html">Scoring and tool diagnostics</a></footer>
 <script>
