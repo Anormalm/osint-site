@@ -21,8 +21,8 @@ summary{cursor:pointer;color:var(--green);font-weight:650}details{margin:24px 0}
 <p class="date">New protocol · Six cases · One per task type</p>
 <h1>35 calls per investigation</h1>
 <p>Claude Opus 5.5, GPT-6.2 Astra, GPT-6.3 Astra, Qwen4, Qwen3.8 and Inkling 2 Mini get the same six briefs and tools. We leave response length and reasoning effort to each provider. The 35 calls include the final report.</p>
-<p>All six use automatic tool selection. We count a failed investigation if the agent reaches its call limit or repeatedly sends invalid responses. A provider interruption leaves the case unscored.</p>
-<p class="note">The comparison is incomplete. No scores from this protocol are included below. The task prompts are public, so these are development cases.</p>
+<p>All six use automatic tool selection. Invalid responses spend a call. The agent can try again while it has calls left. Reaching the limit without submitting counts as a failure. A provider interruption leaves the case unscored.</p>
+<p class="note">The comparison is pending. An earlier pilot stopped after three consecutive formatting errors. We removed that shortcut for all six models. No scores from this protocol are included below. The task prompts are public, so these are development cases.</p>
 </section>
 <section id="results">
 <p class="date">20 December 2026 · 12 investigations · 2 prompts each</p>
