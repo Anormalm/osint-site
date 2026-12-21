@@ -101,12 +101,13 @@ progress{width:100%;height:4px;accent-color:#08634d;display:block}
 <div class="two"><article><b>Original report input</b><p>Of 120 baseline attempts, 63 reached the reserved report call. We shortened source text on 57 of them, leaving 387 observations incomplete.</p></article>
 <article><b>Reusing spare space</b><p>We joined adjacent excerpts and used the remaining space to restore short passages. That restored 49 observations across 32 cases under the same 24,000-byte limit. Outside the 24-case panel, 12 of 42 restored items were link lists.</p></article></div>
 <div class="callout">We replayed the storm report four times. The complete row appeared correctly in both answers with the fix and neither answer with the original excerpts.</div>
-<footer>One case selected after observing the failure. Only the final call was repeated. One repaired answer still misclassified the storm. Replays are excluded from scoring.</footer></section><section><header><a href="../">OSINT Investigation Bench</a> Qwen4 · 24 cases<span>16 / 17</span></header><h1>How much space do old links take?</h1>
-<p>We replayed the 733 saved requests from the tool-count run. We shortened older lists of links and kept the two latest successful results in full.</p>
-<div class="two"><article><b>203 requests changed</b><p>Across 16 cases, we removed 5.66 MB of link text. We left page text, tables and images alone.</p></article>
-<article><b>0.41% smaller overall</b><p>That percentage counts every byte of model input, including images. The provider bills for tokens.</p></article></div>
-<div class="callout">In the live rerun, does Qwen spend less and still recover the same facts?</div>
-<footer>Offline replay measures input size. We’ll compare the live bills and grade the reports separately.</footer></section><section><header><a href="../">OSINT Investigation Bench</a> Next experiment<span>17 / 17</span></header><h1>Where should we spend the next training run?</h1>
+<footer>One case selected after observing the failure. Only the final call was repeated. One repaired answer still misclassified the storm. Replays are excluded from scoring.</footer></section><section><header><a href="../">OSINT Investigation Bench</a> Qwen4 · 24 paired cases<span>16 / 17</span></header><h1>Did shorter link lists help?</h1>
+<p>We trimmed older lists of links during research. Qwen used 7.2% fewer input tokens and made 18 more calls.</p>
+<table><thead><tr><th>Setup</th><th>Main decision</th><th>All findings</th><th>Calls</th><th>Cost</th></tr></thead>
+<tbody><tr><td>Tool counts</td><td>15/24</td><td>5/24</td><td>733</td><td>$1.303</td></tr>
+<tr><td>Shorter lists</td><td>13/24</td><td>4/24</td><td>751</td><td>$1.268</td></tr></tbody></table>
+<div class="callout">I’d keep the original lists. Qwen got 2 more decisions right and lost 4 it had answered correctly. One submission was a placeholder.</div>
+<footer>Provisional AI review with setup visible. One run per setup on a changing web. Costs cover completed attempts. Including a rate-limited attempt brings the shorter-list total to $1.302.</footer></section><section><header><a href="../">OSINT Investigation Bench</a> Next experiment<span>17 / 17</span></header><h1>Where should we spend the next training run?</h1>
 <p>The 120-case Qwen study uses the simpler interface and evidence reminders. Six earlier cases count once per model. We’ll grade the reports separately for the main decision and the evidence that supports it.</p>
 <div class="two"><article><b>Measure difficulty</b><p>Run the same frontier and open models under one shared configuration. Keep easy cases for calibration. Check ambiguous misses before assigning difficulty.</p></article>
 <article><b>Separate search from interpretation</b><p>On 24 new cases, compare open search with the same records supplied to every agent. Keep the two scores separate.</p></article></div>
