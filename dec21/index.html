@@ -124,15 +124,15 @@ progress{width:100%;height:4px;accent-color:#08634d;display:block}
 <div class="two"><article><b>8 / 120 valid first calls</b><p>With one function called <code>bash</code>, Qwen had to put the tool name and arguments inside a command.</p></article>
 <article><b>106 / 120 valid first calls</b><p>With individual functions, Qwen could call <code>web_search</code> or <code>image_view</code> directly.</p></article></div>
 <div class="callout">After seeing 14 requests for multiple tools, I added one instruction to wait for each result. On the same cases, 120 / 120 first calls passed.</div>
-<footer>Base model, offline. This checks the format of the first action. No tools ran. We changed the prompt after reviewing these cases.</footer></footer></section><section><header><a href="../">OSINT Investigation Bench</a> Qwen4 · First six paired cases<span>20 / 23</span></header><h1>What changed in the full investigations?</h1>
-<table><thead><tr><th>Across six cases</th><th>Command wrapper</th><th>Direct tools</th></tr></thead><tbody>
-<tr><td>Model calls</td><td>158</td><td>100</td></tr>
-<tr><td>Error, invalid or no logged action</td><td>70</td><td>17</td></tr>
-<tr><td>Successful page or file calls</td><td>20</td><td>28</td></tr>
-<tr><td>Correct main decision</td><td>3 / 6</td><td>3 / 6</td></tr>
-<tr><td>Complete report</td><td>0 / 6</td><td>0 / 6</td></tr></tbody></table>
+<footer>Base model, offline. This checks the format of the first action. No tools ran. We changed the prompt after reviewing these cases.</footer></footer></section><section><header><a href="../">OSINT Investigation Bench</a> Qwen4 · 24 paired cases<span>20 / 23</span></header><h1>Fewer calls, about the same cost</h1>
+<table><thead><tr><th><a href="pairs.html">Compare all 24 cases</a></th><th>Command wrapper</th><th>Direct tools</th></tr></thead><tbody>
+<tr><td>Model calls</td><td>733</td><td>559</td></tr>
+<tr><td>Error, invalid or no logged action</td><td>300</td><td>133</td></tr>
+<tr><td>Successful page or file calls</td><td>146</td><td>190</td></tr>
+<tr><td>Cases reaching 35 calls</td><td>14 / 24</td><td>4 / 24</td></tr>
+<tr><td>Provider cost</td><td>$1.30</td><td>$1.33</td></tr></tbody></table>
 <div class="callout">Follow the direct calls &nbsp; <a href="traces.html#056-1">Water samples</a> · <a href="traces.html#075-1">Storm</a> · <a href="traces.html#017-3">Survey pins</a> · <a href="traces.html#067-1">Ferry</a> · <a href="traces.html#138-1">Spacecraft</a> · <a href="traces.html#090-1">Team score</a></div>
-<footer>Preliminary, unblinded AI review. A source can return successfully and still say nothing useful.</footer></section><section><header><a href="../">OSINT Investigation Bench</a> DEV-056 · Water sampling<span>21 / 23</span></header><h1>Are we comparing the same stations?</h1>
+<footer>Only the first six pairs have a preliminary, unblinded AI review. Both settings scored 3/6 on the main decision and 0/6 on complete reports.</footer></section><section><header><a href="../">OSINT Investigation Bench</a> DEV-056 · Water sampling<span>21 / 23</span></header><h1>Are we comparing the same stations?</h1>
 <div class="two"><figure><a href="traces.html?slide=21#056-1"><img src="../inputs/DEV-056-input-1.webp" alt="Water sampling dashboard"></a></figure>
 <article><b><a href="traces.html?slide=21#056-5">Call 5</a></b> · Qwen downloads the results table.
 <p><a href="traces.html?slide=21#056-6">Call 6</a> · The first read fails.</p>
