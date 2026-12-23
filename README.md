@@ -1,6 +1,10 @@
-# OSINT Investigation Bench
+# ScrutinyBench · OSINT-120
 
-[Hugging Face v0.1](https://huggingface.co/datasets/Anormalm/OSINT-Investigation-Bench) · [Browse 120 tasks](https://osint.anormalm.com/) · [Research overview](https://osint.anormalm.com/about.html) · [December experiments](https://osint.anormalm.com/dec20/)
+OSINT-120 is the first benchmark from ScrutinyBench. It contains 120 open-source intelligence investigations for web research agents. Of these, 64 include images.
+
+[Browse the task library](https://osint.anormalm.com/) · [Project overview](https://osint.anormalm.com/about.html) · [Research discussion](https://osint.anormalm.com/dec21/) · [December experiments](https://osint.anormalm.com/dec20/)
+
+The task library and its JSON and JSONL downloads are public. The Hugging Face repository is private.
 
 The public development set contains the original prompts and starting-image previews. The browser titles are editorial labels. For a solver run, send only the prompt and its listed inputs. An image filename in `tasks.json` resolves relative to `inputs/`. The previews are compressed. Photographs and other third-party material retain their original rights.
 

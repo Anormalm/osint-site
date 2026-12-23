@@ -10,7 +10,7 @@ function openList(yes){
 function show(t,write=true){
  current=t;
  $('task').hidden=!t;$('empty').hidden=!!t;$('feedback').textContent='';
- document.title=(t?t.id+' · '+t.title:'Task library')+' | OSINT Investigation Bench';
+ document.title=(t?t.id+' · '+t.title:'Task library')+' | OSINT-120 · ScrutinyBench';
  const active=$('list').querySelector('[aria-current]');
  if(active)active.removeAttribute('aria-current');
  if(!t)return;
