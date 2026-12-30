@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScrutinyBench · RC200 research update</title>
+<link rel="icon" href="/scrutiny.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:black;color:#f6f4ef;font:clamp(16px,1.54vw,32px)/1.45 system-ui,sans-serif;--mint:#71e4c1;--sand:#ffbe69;--gray:#acb9c0}
+main{max-width:1950px;margin:auto;padding:0 5vw;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
+header,footer,nav,.logo{display:flex;align-items:center;justify-content:space-between;gap:1em}header,footer{font-size:clamp(14px,1.1vw,22px);padding:2.5vh 0;color:var(--gray)}header{border-bottom:1px solid #293134}footer{border-top:1px solid #293134}.logo{color:white;gap:.7em;font-weight:600;letter-spacing:-.04em;font-size:1.18em}
+.logo img{width:1.8em}a{color:inherit;text-underline-offset:.32em;text-decoration-color:#586268}a:hover,button:hover{color:var(--mint)}
+section{display:grid;grid-template-columns:44% 53%;align-items:center;justify-content:space-between;padding:2vh 0}section[hidden]{display:none}
+h1{font:normal min(5.45vw,9.2vh,116px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:.36em 0 .44em;text-wrap:balance}
+em{color:var(--mint);font-weight:400}p{max-width:33ch;color:#d3dbde;margin:.8em 0;text-wrap:pretty}small{font-size:.76em;color:var(--gray);display:block;max-width:42ch}b{color:var(--mint);font-weight:500}strong{color:var(--sand);font-weight:500}
+label,.count{font:normal .76em/1.4 ui-monospace,monospace;letter-spacing:.09em;color:var(--mint);text-transform:uppercase}
+figure{margin:0;text-align:center}video,figure>img{width:100%;max-height:67vh;object-fit:contain;display:block;margin:auto}
+button{font:inherit;color:inherit;background:none;cursor:pointer;border:0;padding:.5em .7em}button:disabled{opacity:.35;cursor:default}#next{border:1px solid #405452;border-radius:3em;color:var(--mint);padding:.5em 1em}
+#dots{display:flex;gap:4px;flex:1;max-width:34vw}#dots button{flex:1;padding:.8em 0}#dots button:before{content:'';display:block;background:#394245;height:3px}#dots button[aria-current=true]:before{background:var(--mint)}
+.count{font-size:1em}table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}th,td{font-weight:400;padding:.86em .3em;border-bottom:1px solid #354247}th{font-size:.81em;color:var(--gray)}th:first-child,td:first-child{text-align:left}
+.map{position:relative;display:block}.map img{width:100%;max-height:56vh;object-fit:contain}input{accent-color:var(--mint);width:55%;vertical-align:middle}figcaption{color:var(--gray);font-size:.8em;margin-top:.7em}#wipe{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}#divider{position:absolute;left:50%;height:100%;border-left:3px solid var(--sand);top:0}
+@media(max-width:760px) and (orientation:portrait){section{grid-template-columns:1fr;gap:1em}h1{font-size:clamp(39px,10vw,62px)}video{max-height:40svh}header,footer{padding:12px 0}footer{gap:.25em}nav{gap:0}#dots,#full{display:none}.logo{font-size:1em}p,small{max-width:none}label{font-size:12px}th,td{padding:.5em .2em}header a{font-size:12px}}
+@media(max-height:540px) and (orientation:landscape){body{font-size:2vw}header,footer{font-size:11px;padding:4px 0}h1{font-size:4.3vw}}
+dialog{background:black;color:white;border:1px solid #465757;max-width:min(95vw,960px);padding:1em}dialog::backdrop{background:#000c}dialog p{max-width:65ch;font-size:.85em}#example{color:var(--mint);padding:.7em 0;font-size:.85em}#close{float:right;color:var(--mint)}table{font-size:.91em}
+@media(max-width:450px){footer button{padding:.45em .28em}footer{font-size:13px}}
+</style></head>
+<body><main>
+<header><span class="logo"><img src="/scrutiny.svg" alt="">ScrutinyBench</span><a href="details.html#3" target="_blank" rel="noopener">Full results ↗</a></header>
+<section hidden><article><label>RC200 · Development set</label><h1>200 open-web <em>investigations</em></h1><p>We added 68 cases, from museum loans to historical flight records.</p><small>All 200 loaded in the harness. Independent review is still ahead.</small></article><figure><video data-name="Cases200" aria-label="71 cases have images and 129 start with text alone."></video><figcaption>119 images · 83 groups of related cases</figcaption></figure></section>
+<section hidden><article><label>OSINT-120 · Earlier runs</label><h1>Four models,<br><em>one harness</em></h1><p>The grader accepted 28 of GPT’s main answers and 14 of Qwen4’s.</p></article><figure><video data-name="Panel32" aria-label="Main answers accepted out of 32. GPT-6.3 Astra 28, Qwen4 14, Qwen3.8 11, Inkling 4."></video><figcaption>Same tools · 35 calls per case · Qwen3.8 grader</figcaption></figure></section>
+<section hidden><article><label>Qwen4</label><h1>Qwen4 with <em>extra records</em></h1><p>We picked eight cases Qwen4 missed. With documents from GPT’s searches, it got five right.</p><small>We track retrieval separately. Finding the right file earns no answer credit if the conclusion is wrong.</small></article><figure><video data-name="Replay" aria-label="Zero of eight control reports and five of eight with added records earned main credit."></video><figcaption>Qwen4 saw the documents without GPT’s answers.</figcaption></figure></section>
+<section hidden><article><label>Next steps</label><h1>Training Qwen <em>to search</em></h1><p>We’ll start with supervised training on successful searches. Then we’ll test a reward for correct claims backed by records.</p></article><figure><video data-name="NextRuns" aria-label="GPT has completed 32 of 120 cases. Resume at case 33 with the same harness."></video><figcaption>88 GPT cases remain on OSINT-120. We’ll request OpenRouter credits to finish them.</figcaption></figure></section>
+<section hidden><article><label>Hugging Face · Release plan</label><h1>We’ll start with <em>OSINT-120</em></h1><p>We’ll publish the original 120 tasks as a development set, with a dataset card and links to images we can share.</p><p>Each revised case needs an independent solve before we add it.</p></article><figure><video data-name="Release200" aria-label="Publish OSINT-120 on Hugging Face first. Add independently solved RC200 cases later. Keep fresh test cases and grading keys private."></video><figcaption>We’ll publish the harness and scoring code on GitHub.</figcaption></figure></section>
+<footer><span class="count" aria-live="polite"></span><div id="dots"></div><nav><button id="notes" title="Open speaker notes (P)">Notes</button><button id="full" title="Fullscreen (F)">Fullscreen</button><button id="replay" title="Replay animation (R)">Replay</button><button id="back" aria-label="Previous slide">←</button><button id="next">Next →</button></nav></footer>
+</main><script>
+const $=q=>document.querySelector(q), slides=[...document.querySelectorAll('section')],N=slides.length;
+let i=-1;
+const scriptNotes=[["The new cases", "The collection has grown from 132 to 200 cases. A good example of what\u2019s changed is a museum loan. An agent might identify a painting straight away, but the registrar needs to know whether it will fit through an opening with the frame on. That takes a different kind of check. We\u2019ve tested that all 200 cases load. Independent reviewers still need to solve them."], ["The baseline", "The results here come from the original OSINT-120. All four models tried the same 32 investigations with the same tools and up to 35 calls. We used the hosted models without fine-tuning. Our automated grader accepted 28 main answers from GPT and 14 from Qwen4."], ["Where Qwen struggled", "We picked eight cases Qwen4 missed and ran the report step again. On its own material it still got zero. With documents from GPT\u2019s searches it got five, without seeing GPT\u2019s answers. That gives us a reason to work on retrieval. We score it separately because an agent can find the right file and still misread it."], ["The next runs", "There are 88 GPT cases left on the original benchmark. The next step is to get faculty approval for the OpenRouter credits to finish them. The Qwen experiment can start separately. First comes supervised training on successful searches. Then we\u2019ll test whether rewarding correct claims backed by records improves the reports."], ["The release", "We\u2019ll start with OSINT-120 on Hugging Face. For RC200, we\u2019ll release cases as independent reviewers solve them. Some questions share the same underlying record, so we\u2019ll keep related cases together when we split the data. The runner and scoring code can go on GitHub. The unseen test cases and grading keys stay private."]];
+let notesWindow;
+function syncNotes(){
+ if(!notesWindow||notesWindow.closed)return;
+ const d=notesWindow.document;
+ d.querySelector('h2').textContent=(i+1)+' / '+N+'   ·   '+scriptNotes[i][0];
+ d.querySelector('p').textContent=scriptNotes[i][1];
+ d.querySelector('small').textContent=i+1<N?'Up next  ·  '+scriptNotes[i+1][0]:'End of presentation';
+ d.querySelector('#prev').disabled=i===0;
+ d.querySelector('#forward').disabled=i===N-1;
+}
+function openNotes(){
+ if(notesWindow&&!notesWindow.closed){notesWindow.focus();syncNotes();return}
+ notesWindow=window.open('','_blank','popup,width=630,height=660');
+ if(!notesWindow){alert('Allow pop-ups for this page or open the speaker PDF.');return}
+ const d=notesWindow.document;
+ d.title='ScrutinyBench · Speaker notes';
+ d.body.style.cssText='padding:5vw;background:#121919;color:#fafaf7;font:22px/1.55 system-ui';
+ d.body.innerHTML='<style>button{border:1px solid #588c7e;background:none;color:white;border-radius:9px;padding:.65em 1em;font:16px system-ui}button:disabled{opacity:.4}h2,small{font-size:17px;color:#71e4c1}button:hover{background:#27463f}</style><h2></h2><p></p><small></small><hr style="border:0;border-top:1px solid #435451;margin:24px 0"><button id="prev">← Back</button> <button id="again">Replay</button> <button id="forward">Next →</button>';
+ d.querySelector('#prev').onclick=()=>show(i-1);
+ d.querySelector('#forward').onclick=()=>show(i+1);
+ d.querySelector('#again').onclick=()=>$('#replay').click();
+ notesWindow.onkeydown=e=>{if(['ArrowLeft','ArrowRight',' ','r','Home','End','PageDown','PageUp'].includes(e.key))window.onkeydown(e)};
+ syncNotes();
+}
+$('#notes').onclick=openNotes;
+
+const dots=slides.map((s,k)=>{let b=document.createElement('button');b.title=(k+1)+' · '+s.querySelector('label').textContent;b.setAttribute('aria-label',b.title);b.onclick=()=>show(k);$('#dots').append(b);return b});
+document.querySelectorAll('video').forEach(v=>{v.muted=true;v.playsInline=true;v.preload='auto';v.src=v.dataset.name+'.mp4';v.onerror=()=>{v.poster=v.dataset.name+'.png'}});
+function play(v){v.currentTime=0;v.play().catch(()=>{if(!v.closest('section').hidden)v.poster=v.dataset.name+'.png'})}
+function show(k){
+ if(k<0||k>=N||k===i)return;
+ if(i>=0){let old=slides[i].querySelector('video');if(old){old.pause();old.currentTime=0}slides[i].hidden=true}
+ i=k;slides[i].hidden=false;syncNotes();history.replaceState(null,'','#'+(i+1));scrollTo(0,0);
+ dots.forEach((b,j)=>b.setAttribute('aria-current',i===j));
+ $('.count').textContent=String(i+1).padStart(2,'0')+' / '+N;
+ $('#back').disabled=!i;$('#next').disabled=i===N-1;
+ const v=slides[i].querySelector('video');$('#replay').disabled=!v;
+ if(v){if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.poster=v.dataset.name+'.png';v.currentTime=v.duration||0}else play(v)}
+}
+$('#next').onclick=()=>show(i+1);$('#back').onclick=()=>show(i-1);
+$('#replay').onclick=()=>{const v=slides[i].querySelector('video');if(v)play(v)};
+$('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+onkeydown=e=>{if(e.altKey||e.metaKey||e.ctrlKey)return;
+let f={p:openNotes,'ArrowRight':()=>show(i+1),' ':()=>show(i+1),PageDown:()=>show(i+1),ArrowLeft:()=>show(i-1),PageUp:()=>show(i-1),Home:()=>show(0),End:()=>show(N-1),r:()=>$('#replay').click(),f:()=>$('#full').click()}[e.key];if(f){e.preventDefault();f()}};
+show(Math.min(N,Math.max(1,parseInt(location.hash.slice(1))||1))-1);
+</script></body></html>
