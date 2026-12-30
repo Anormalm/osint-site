@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ScrutinyBench · Opening the benchmark</title>
+<link rel="icon" href="/scrutiny.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;background:black;color:#f6f4ef;font:clamp(16px,1.54vw,32px)/1.45 system-ui,sans-serif;--mint:#71e4c1;--sand:#ffbe69;--gray:#acb9c0}
+main{max-width:1950px;margin:auto;padding:0 5vw;min-height:100svh;display:grid;grid-template-rows:auto 1fr auto}
+header,footer,nav,.logo{display:flex;align-items:center;justify-content:space-between;gap:1em}header,footer{font-size:clamp(14px,1.1vw,22px);padding:2.5vh 0;color:var(--gray)}header{border-bottom:1px solid #293134}footer{border-top:1px solid #293134}.logo{color:white;gap:.7em;font-weight:600;letter-spacing:-.04em;font-size:1.18em}
+.logo img{width:1.8em}a{color:inherit;text-underline-offset:.32em;text-decoration-color:#586268}a:hover,button:hover{color:var(--mint)}
+section{display:grid;grid-template-columns:44% 53%;align-items:center;justify-content:space-between;padding:2vh 0}section[hidden]{display:none}
+h1{font:normal min(5.45vw,9.2vh,116px)/1.02 Georgia,serif;letter-spacing:-.045em;margin:.36em 0 .44em;text-wrap:balance}
+em{color:var(--mint);font-weight:400}p{max-width:33ch;color:#d3dbde;margin:.8em 0;text-wrap:pretty}small{font-size:.76em;color:var(--gray);display:block;max-width:42ch}b{color:var(--mint);font-weight:500}strong{color:var(--sand);font-weight:500}
+label,.count{font:normal .76em/1.4 ui-monospace,monospace;letter-spacing:.09em;color:var(--mint);text-transform:uppercase}
+figure{margin:0;text-align:center}video,figure>img{width:100%;max-height:67vh;object-fit:contain;display:block;margin:auto}
+button{font:inherit;color:inherit;background:none;cursor:pointer;border:0;padding:.5em .7em}button:disabled{opacity:.35;cursor:default}#next{border:1px solid #405452;border-radius:3em;color:var(--mint);padding:.5em 1em}
+#dots{display:flex;gap:4px;flex:1;max-width:34vw}#dots button{flex:1;padding:.8em 0}#dots button:before{content:'';display:block;background:#394245;height:3px}#dots button[aria-current=true]:before{background:var(--mint)}
+.count{font-size:1em}table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}th,td{font-weight:400;padding:.86em .3em;border-bottom:1px solid #354247}th{font-size:.81em;color:var(--gray)}th:first-child,td:first-child{text-align:left}
+.map{position:relative;display:block}.map img{width:100%;max-height:56vh;object-fit:contain}input{accent-color:var(--mint);width:55%;vertical-align:middle}figcaption{color:var(--gray);font-size:.8em;margin-top:.7em}#wipe{position:absolute;inset:0;clip-path:inset(0 50% 0 0)}#divider{position:absolute;left:50%;height:100%;border-left:3px solid var(--sand);top:0}
+@media(max-width:760px) and (orientation:portrait){section{grid-template-columns:1fr;gap:1em}h1{font-size:clamp(39px,10vw,62px)}video{max-height:40svh}header,footer{padding:12px 0}footer{gap:.25em}nav{gap:0}#dots,#full{display:none}.logo{font-size:1em}p,small{max-width:none}label{font-size:12px}th,td{padding:.5em .2em}header a{font-size:12px}}
+@media(max-height:540px) and (orientation:landscape){body{font-size:2vw}header,footer{font-size:11px;padding:4px 0}h1{font-size:4.3vw}}
+</style></head>
+<body><main>
+<header><span class="logo"><img src="/scrutiny.svg" alt="">ScrutinyBench</span><a href="/" target="_blank" rel="noopener">Original task library ↗</a></header>
+<section><article><label>RC120 &nbsp; / &nbsp; Lifan Hu</label><h1>Opening the<br><em>benchmark</em></h1><p>Can a second investigator reproduce an agent’s answer?</p><small>120 development cases · Proposed Hugging Face release</small></article>
+<figure><video data-name="Grid" aria-label="120 tasks, 63 with images and 57 text only"></video></figure></section>
+<section hidden><article><label>Valencia &nbsp; / &nbsp; Original task</label><h1>Did the flood<br><em>get worse?</em></h1><p>An editor has two maps of the same flood. Does the later map support that headline?</p><small>Move the slider to compare the two public task images.</small></article>
+<figure><div class="map"><img src="/inputs/DEV-058-input-2.webp" alt="Second Valencia flood map"><img id="wipe" src="/inputs/DEV-058-input-1.webp" alt="First Valencia flood map"><span id="divider"></span></div><figcaption>Map A &nbsp; <input aria-label="Compare maps" type="range" value="50"> &nbsp; Map B</figcaption></figure></section>
+<section hidden><article><label>Valencia &nbsp; / &nbsp; Revised task</label><h1>Can we repeat <em>the count?</em></h1><p>Find the building records behind each map. Check which points fall outside the later footprints.</p><p>Qwen4 compared pixels. We couldn’t reproduce the count from its report.</p></article>
+<figure><video data-name="Overlay" aria-label="Illustrative points over two building footprints"></video><figcaption>Illustration only. The points are fictional.</figcaption></figure></section>
+<section hidden><article><label>Qwen4 &nbsp; / &nbsp; Six paired cases</label><h1>Main answers<br><em>4 of 6 → 2 of 6</em></h1><p>We changed the brief and kept the tools and 35-call limit fixed.</p><small>One attempt per version. The automated reader gave “Main” for a correct main answer with gaps. “Full” also counts.</small></article><figure><video data-name="Pilot" aria-label="Valencia and Huygens fell from main to miss. New Hampshire and Amazon stayed misses, Lightship stayed main, Harvey stayed full."></video><figcaption>First reference order · Automated grades</figcaption></figure></section>
+<section hidden><article><label>Scoring &nbsp; / &nbsp; Sensitivity check</label><h1>One grade <em>flipped.</em></h1><p>We reversed the reference order and graded the same reports again.</p><p>The reader changed its mind about the Lightship conclusion.</p><small>That report needs a human decision.</small></article>
+<figure><table><thead><tr><th>Qwen4</th><th>First order</th><th>Reversed</th></tr></thead><tbody><tr><td>Original</td><td>4 / 6</td><td>4 / 6</td></tr><tr><td>Revised</td><td>2 / 6</td><td><strong>1 / 6</strong></td></tr></tbody></table><figcaption>Reports credited for the main answer</figcaption></figure></section>
+<section hidden><article><label>Frontier check &nbsp; / &nbsp; Partial run</label><h1>Three cases <em>overlap.</em></h1><p>Both models missed Valencia and Amazon. GPT got the main answer on New Hampshire.</p><small>Only three GPT reports were available. Both reference orders agreed on these cases.</small></article>
+<figure><table><thead><tr><th>Revised brief</th><th>Qwen4</th><th>GPT-6.3 Astra</th></tr></thead><tbody><tr><td>Valencia</td><td>Miss</td><td>Miss</td></tr><tr><td>New Hampshire</td><td>Miss</td><td><b>Main</b></td></tr><tr><td>Amazon</td><td>Miss</td><td>Miss</td></tr></tbody></table><figcaption>Automated grades · Matched cases only</figcaption></figure></section>
+<section hidden><article><label>Dataset &nbsp; / &nbsp; Split design</label><h1>120 briefs,<br><em>74 groups.</em></h1><p>113 briefs revisit public cases. Seven add related weather investigations.</p><p>We’ll keep cases together if they share records, images or a known family.</p><small>The largest group has 18 briefs. We still need a fresh test set.</small></article><figure><video data-name="Split" aria-label="6 groups with multiple briefs, 68 singleton groups"></video></figure></section>
+<section hidden><article><label>Proposed experiment &nbsp; / &nbsp; Qwen4</label><h1>When should it <em>search again?</em></h1><p>Try one change. Before writing, ask the agent which claim it still can’t reproduce. Let it search again within the same allowance.</p><small>Both runs get web search, page and file access, PDF reading, image viewing and code execution. No starting URLs.</small></article><figure><video data-name="Flow" aria-label="Search, inspect, check, and return to search if necessary before reporting."></video></figure></section>
+<section hidden><article><label>Hugging Face &nbsp; / &nbsp; Release proposal</label><h1>What should<br>we <em>open first?</em></h1><p>I’d start with a small, independently solved development split. Publish the prompts, cleared images and a dataset card.</p><p>Which cases should we ask someone else to solve first?</p><small>All 120 packets passed offline checks. Independent review is pending.</small></article><figure><video data-name="Release" aria-label="Proposed Hugging Face development data and GitHub harness. Keep unseen cases and keys private."></video></figure></section>
+<footer><span class="count" aria-live="polite"></span><div id="dots"></div><nav><button id="full" title="Fullscreen (F)">Fullscreen</button><button id="replay" title="Replay animation (R)">Replay</button><button id="back" aria-label="Previous slide">←</button><button id="next">Next →</button></nav></footer>
+</main><script>
+const $=q=>document.querySelector(q), slides=[...document.querySelectorAll('section')],N=slides.length;
+let i=-1;
+const dots=slides.map((s,k)=>{let b=document.createElement('button');b.title=(k+1)+' · '+s.querySelector('label').textContent;b.setAttribute('aria-label',b.title);b.onclick=()=>show(k);$('#dots').append(b);return b});
+document.querySelectorAll('video').forEach(v=>{v.muted=true;v.playsInline=true;v.preload='auto';v.src=v.dataset.name+'.mp4';v.onerror=()=>{v.poster=v.dataset.name+'.png'}});
+function play(v){v.currentTime=0;v.play().catch(()=>{if(!v.closest('section').hidden)v.poster=v.dataset.name+'.png'})}
+function show(k){
+ if(k<0||k>=N||k===i)return;
+ if(i>=0){let old=slides[i].querySelector('video');if(old){old.pause();old.currentTime=0}slides[i].hidden=true}
+ i=k;slides[i].hidden=false;history.replaceState(null,'','#'+(i+1));scrollTo(0,0);
+ dots.forEach((b,j)=>b.setAttribute('aria-current',i===j));
+ $('.count').textContent=String(i+1).padStart(2,'0')+' / 09';
+ $('#back').disabled=!i;$('#next').disabled=i===N-1;
+ const v=slides[i].querySelector('video');$('#replay').disabled=!v;
+ if(v){if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.poster=v.dataset.name+'.png';v.currentTime=v.duration||0}else play(v)}
+}
+const range=$('input');range.onpointerup=()=>range.blur();range.oninput=()=>{$('#wipe').style.clipPath='inset(0 '+(100-range.value)+'% 0 0)';$('#divider').style.left=range.value+'%'};
+$('#next').onclick=()=>show(i+1);$('#back').onclick=()=>show(i-1);
+$('#replay').onclick=()=>{const v=slides[i].querySelector('video');if(v)play(v)};
+$('#full').onclick=()=>document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen();
+onkeydown=e=>{if(e.altKey||e.metaKey||e.ctrlKey)return;
+if(e.target===range&&e.key.startsWith('Arrow'))return;
+let f={'ArrowRight':()=>show(i+1),' ':()=>show(i+1),PageDown:()=>show(i+1),ArrowLeft:()=>show(i-1),PageUp:()=>show(i-1),Home:()=>show(0),End:()=>show(N-1),r:()=>$('#replay').click(),f:()=>$('#full').click()}[e.key];if(f){e.preventDefault();f()}};
+show(Math.min(N,Math.max(1,parseInt(location.hash.slice(1))||1))-1);
+</script></body></html>
