@@ -1,0 +1,5 @@
+model,cases,submitted,main,complete,reversed_main,reversed_complete,model_calls,cases_at_limit,case_cost_usd
+GPT-6.3 Astra,30,30,26,18,28,17,314,0,39.099778
+Qwen4 35B A3B,30,30,12,7,12,7,847,12,1.26724
+Qwen3.8 27B,30,30,11,7,13,9,935,19,11.858898
+Inkling 2 Mini,30,22,4,2,5,2,1021,27,0.848079
