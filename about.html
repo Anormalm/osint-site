@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>About ScrutinyBench · OSINT-120</title>
-<meta name="description" content="ScrutinyBench studies how web agents use public records to investigate claims. OSINT-120 is its first benchmark.">
+<title>About ScrutinyBench-120</title>
+<meta name="description" content="ScrutinyBench studies how web agents use public records to investigate claims. ScrutinyBench-120 is its first benchmark.">
 <link rel="canonical" href="https://osint.anormalm.com/about.html">
 <link rel="icon" type="image/svg+xml" href="/scrutiny.svg">
 <meta name="theme-color" content="#072e31">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ScrutinyBench">
-<meta property="og:title" content="About ScrutinyBench · OSINT-120">
-<meta property="og:description" content="ScrutinyBench studies how web agents use public records to investigate claims. OSINT-120 is its first benchmark.">
+<meta property="og:title" content="About ScrutinyBench-120">
+<meta property="og:description" content="ScrutinyBench studies how web agents use public records to investigate claims. ScrutinyBench-120 is its first benchmark.">
 <meta property="og:url" content="https://osint.anormalm.com/about.html">
-<meta property="og:image" content="https://osint.anormalm.com/osint-120.png">
-<meta property="og:image:alt" content="ScrutinyBench · OSINT-120 · 120 investigations, 64 with images, six task types">
+<meta property="og:image" content="https://osint.anormalm.com/scrutinybench-120.png">
+<meta property="og:image:alt" content="ScrutinyBench-120 · 120 investigations, 64 with images, six task types">
 <meta name="twitter:card" content="summary_large_image">
 <style>
 *{box-sizing:border-box}
@@ -38,18 +38,18 @@ footer{border-top:1px solid var(--line);flex-wrap:wrap}
 @media(max-width:800px){.hero,.explain{display:block}figure{margin-top:2.4rem}.hero{padding:3rem 0}h1{font-size:clamp(2rem,12vw,5rem)}.explain{padding:2.5rem 0}dl{margin-top:2.5rem}header small{font-size:.75rem}figcaption{padding:1rem}dd{font-size:1rem}}
 </style>
 <link rel="stylesheet" href="/project.css">
-</head>
+<style>header,nav{flex-wrap:wrap}</style></head>
 <body>
 <header class="site-header">
 <a class="brand" href="/"><img src="/scrutiny.svg" width="29" height="29" alt="">ScrutinyBench</a>
-<nav aria-label="Project"><a href="/">Task library</a><a href="/dec21/">Discussion</a><a href="/about.html" aria-current="page">About</a><a href="https://anormalm.com/">Lifan Hu <span aria-hidden="true">↗</span></a></nav>
+<nav aria-label="Project"><a href="/">ScrutinyBench-120</a><a href="/rc200/cases/">ScrutinyBench-200</a><a href="/rc200/">Slides</a><a href="/about.html" aria-current="page">About</a><a href="https://anormalm.com/">Lifan Hu <span aria-hidden="true">↗</span></a></nav>
 </header>
 <main>
 <section class="hero" aria-labelledby="title">
 <div><div class="tag">About the project</div>
 <h1 id="title">ScrutinyBench</h1>
 <p class="lead">ScrutinyBench studies how AI agents use public records to investigate claims. A report can reach the right conclusion even when its citations leave a crucial step unexplained.</p>
-<p class="lead">Our first benchmark, <a href="/">OSINT-120</a>, asks agents to write reports that readers can check against the original sources.</p></div>
+<p class="lead">Our first benchmark, <a href="/">ScrutinyBench-120</a>, asks agents to write reports that readers can check against the original sources.</p><p>Our second collection, <a href="/rc200/cases/">ScrutinyBench-200</a>, has 200 development cases, including 71 with images. Independent review is still underway.</p></div>
 <figure>
 <svg viewBox="0 0 480 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of three reports tracing back to a single original notice.">
 <defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1" fill="#416158"/></pattern>
@@ -70,7 +70,7 @@ footer{border-top:1px solid var(--line);flex-wrap:wrap}
 <dt>State the limit</dt><dd>The announcement supports a planned date. Without evidence that the doors opened, the actual opening date remains unknown.</dd></dl>
 </section>
 <section class="explain" id="access" aria-labelledby="access-title">
-<div><h2 id="access-title">OSINT-120</h2><p>120 investigations across six task types. Of these, 64 include images and 56 use text alone.</p></div>
+<div><h2 id="access-title">ScrutinyBench-120</h2><p>120 investigations across six task types. Of these, 64 include images and 56 use text alone.</p></div>
 <dl><dt>Public task library</dt><dd><a href="/">Browse the cases</a> or download the prompts as <a href="/tasks.json" download>JSON</a> or <a href="/dec21/development-v0.1.jsonl" download>JSONL</a>. The library includes 103 compressed image previews. The Hugging Face repository is private.</dd>
 <dt>Running a case</dt><dd>Give the agent the prompt and the images in the order shown. Keep the case ID for your records. Titles and filenames can give away search terms.</dd>
 <dt>Evaluation</dt><dd>The prompts first appeared online on 20 December 2026. Use them for development and error analysis. Answer keys and scoring rubrics remain private. See the <a href="/dec21/">research discussion</a> and <a href="/dec20/">preliminary experiments</a> for methods and limitations.</dd></dl>

@@ -1,6 +1,8 @@
-# ScrutinyBench · OSINT-120
+# ScrutinyBench
 
-OSINT-120 is the first benchmark from ScrutinyBench. It contains 120 open-source intelligence investigations for web research agents. Of these, 64 include images.
+[ScrutinyBench-200](https://osint.anormalm.com/rc200/cases/) contains 200 development prompts and 119 image previews. Independent review is pending. [Presentation](https://osint.anormalm.com/rc200/) · [Methods](https://osint.anormalm.com/rc200/protocol.html)
+
+ScrutinyBench-120 is the first benchmark from ScrutinyBench. It contains 120 open-source intelligence investigations for web research agents. Of these, 64 include images.
 
 [Browse the task library](https://osint.anormalm.com/) · [Project overview](https://osint.anormalm.com/about.html) · [Research discussion](https://osint.anormalm.com/dec21/) · [December experiments](https://osint.anormalm.com/dec20/)
 

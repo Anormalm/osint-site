@@ -2,11 +2,11 @@
 <style>
 body{margin:0 auto;padding:2rem 5%;max-width:830px;background:#101919;color:#eef4f1;font:17px/1.6 system-ui}nav{display:flex;gap:1.5em;flex-wrap:wrap}a,output{color:#71e4c1}h1,h2{font:normal clamp(36px,5vw,60px)/1.1 Georgia}h2{font-size:32px;margin-top:1.7em}small{color:#bdc9c6}table{width:100%;border-collapse:collapse;text-align:left;font-size:.93em}th,td{border-bottom:1px solid #41524d;padding:12px 5px;vertical-align:top}section{background:#192b29;padding:1.3em;border-radius:10px}input{width:100%;accent-color:#71e4c1}output{display:block;font-size:1.42em}strong{color:#ffcb87}li{margin:.8em 0}summary{cursor:pointer} @media(max-width:550px){table{font-size:14px}body{font-size:16px}}
 </style></head><body>
-<nav><a href="./">Presentation</a><a href="cases/">RC200 cases</a><a href="details.html#3">Results</a></nav>
+<nav><a href="./">Presentation</a><a href="cases/">ScrutinyBench-200 cases</a><a href="details.html#3">Results</a></nav>
 <h1>Which record changed the answer?</h1>
 <p>A museum needs the width of a framed painting. An agent finds the right painting and reports the width of the canvas. Did it miss the loan record, or did it read the wrong column? We want to measure those failures separately.</p>
 <h2>What we have measured</h2>
-<p>On 32 OSINT-120 cases the grader accepted 28 main answers from GPT and 14 from Qwen4. All 14 Qwen4 successes overlapped with GPT’s. Reversing the reference order gave 30 and 14 respectively. We’ll ask reviewers to resolve disagreements before treating automated grades as final.</p>
+<p>On 32 ScrutinyBench-120 cases the grader accepted 28 main answers from GPT and 14 from Qwen4. All 14 Qwen4 successes overlapped with GPT’s. Reversing the reference order gave 30 and 14 respectively. We’ll ask reviewers to resolve disagreements before treating automated grades as final.</p>
 <p>We replayed the last report call on eight selected Qwen4 misses. With its own history it recovered zero. Adding text from documents opened by GPT recovered five main answers, including three complete reports. We didn’t control for the extra context. The experiment below would address that.</p>
 <a href="matched32.csv">Download the four-model aggregates</a>
 <h2>What to try before training</h2>
@@ -17,7 +17,7 @@ body{margin:0 auto;padding:2rem 5%;max-width:830px;background:#101919;color:#eef
 <tr><td>Five of eight selected Qwen4 misses improved when we supplied documents.</td><td>Start with 24 fresh development cases from distinct groups. Test the document swap below. If the decisive record fails to improve on both controls, inspect extraction and grading before training search.</td></tr></table>
 <p><strong>Decision rule.</strong> Use the pilot to estimate disagreement and select a test size for a five percentage point improvement with 80% power at a two-sided 5% level. Plan around independent groups. If the available sample falls short, report uncertainty and collect more groups. Advance a trained method only if the paired 95% interval for the main-answer gain over the strongest frozen control excludes zero on the positive side, with no drop in complete-report rate. Publish losses and costs too.</p>
 <h2>Why a random split is risky</h2>
-<p>We grouped cases by shared records, images and known families. RC200 has 67 singletons and 16 groups with multiple cases. We can estimate how often a random split would place relatives on both sides.</p>
+<p>We grouped cases by shared records, images and known families. ScrutinyBench-200 has 67 singletons and 16 groups with multiple cases. We can estimate how often a random split would place relatives on both sides.</p>
 <section><label for="n">Test cases out of 200</label><input id="n" type="range" min="1" max="199" value="40"><output id="risk"></output><p id="message"></p>
 <small>Expected overlap under uniform random sampling. Grouping removes known cross-split relatives. It cannot rule out unseen overlap.</small></section>
 <details><summary>How we calculated it</summary><p>Condition on a case being in a test set of size t. If its group has k cases, the probability that all its relatives are also in the test set is C(t−1, k−1) / C(199, k−1), or zero when k exceeds t. Take one minus that probability and average over all cases. The larger groups have sizes 2, 2, 4, 6, 6, 8, 8, 8, 8, 8, 8, 9, 10, 10, 14 and 22.</p></details>
@@ -47,4 +47,4 @@ const n=document.querySelector('#n'),groups=[...Array(67).fill(1),2,2,4,6,6,8,8,
 function update(){const t=Number(n.value);let risk=0;for(const k of groups){let p=1;for(let i=1;i<k;i++)p*=Math.max(0,t-i)/(200-i);risk+=k*(1-p)/200}
 document.querySelector('#risk').textContent=(t*risk).toFixed(1)+' of '+t+' expected to have a relative in training';
 document.querySelector('#message').textContent=(200-t)+' training cases · '+(100*risk).toFixed(1)+'% expected overlap'}
-n.oninput=update;update()</script></body></html>
+n.oninput=update;update()</script><h2>Presentation files</h2><p><a href="ScrutinyBench-200-slides.pdf">Slides PDF</a> · <a href="ScrutinyBench-200-speaker-notes.pdf">Speaker notes PDF</a> · <a href="ScrutinyBench-200-offline.html" download>Download the offline presentation</a></p></body></html>
