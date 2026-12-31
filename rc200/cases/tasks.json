@@ -368,8 +368,8 @@
  },
  {
   "id": "RC-046",
-  "category": "Mapping",
-  "title": "A national monument boundary",
+  "category": "Public records",
+  "title": "Waterfront heritage designations",
   "prompt": "A property brochure assigns one national monument designation to all three waterfront properties shown here. Tie the trading names and addresses to the named buildings in Singapore’s official records. Trace the public occasion, legal commencement and online document date. Would the same protection claim have been accurate on the evening of the ceremony? State which parts of the map the instrument covers.",
   "images": [
    "RC-046-input-1.webp"
@@ -1466,7 +1466,7 @@
  {
   "id": "RC-183",
   "category": "Transport",
-  "title": "Airport coordinate precision",
+  "title": "Runway lengths and surfaces",
   "prompt": "A photo archive merged airport records by rounded length and normalized asphalt surface. Test the loss of distinct open strips at Hong Kong International and Berlin Brandenburg if length in feet is rounded to the nearest hundred and ASP and ASPH are equivalent. Recover the end labels of any collisions. Use the OurAirports airport and runway exports together. State the snapshot used, reconcile identifiers and allow one count per physical row.",
   "images": []
  },
@@ -1578,7 +1578,7 @@
  {
   "id": "RC-199",
   "category": "Transport",
-  "title": "Scheduled and completed flights",
+  "title": "Aircraft frequency and destination counts",
   "prompt": "A reporter calls the most frequently scheduled aircraft the busiest by destinations served. Identify the most common recorded tail number. Check the aircraft lookup for both ranking leaders and report model, manufacturer and seats where available. Compare its number of destinations with the maximum over all known tail numbers. Does it lead both rankings? Use the 2013 NYC flights archive and its companion tables.",
   "images": []
  },
