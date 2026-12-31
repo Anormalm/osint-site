@@ -1,0 +1,50 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Which record changed the answer? · ScrutinyBench</title>
+<style>
+body{margin:0 auto;padding:2rem 5%;max-width:830px;background:#101919;color:#eef4f1;font:17px/1.6 system-ui}nav{display:flex;gap:1.5em;flex-wrap:wrap}a,output{color:#71e4c1}h1,h2{font:normal clamp(36px,5vw,60px)/1.1 Georgia}h2{font-size:32px;margin-top:1.7em}small{color:#bdc9c6}table{width:100%;border-collapse:collapse;text-align:left;font-size:.93em}th,td{border-bottom:1px solid #41524d;padding:12px 5px;vertical-align:top}section{background:#192b29;padding:1.3em;border-radius:10px}input{width:100%;accent-color:#71e4c1}output{display:block;font-size:1.42em}strong{color:#ffcb87}li{margin:.8em 0}summary{cursor:pointer} @media(max-width:550px){table{font-size:14px}body{font-size:16px}}
+</style></head><body>
+<nav><a href="./">Presentation</a><a href="cases/">RC200 cases</a><a href="details.html#3">Results</a></nav>
+<h1>Which record changed the answer?</h1>
+<p>A museum needs the width of a framed painting. An agent finds the right painting and reports the width of the canvas. Did it miss the loan record, or did it read the wrong column? We want to measure those failures separately.</p>
+<h2>What we have measured</h2>
+<p>On 32 OSINT-120 cases the grader accepted 28 main answers from GPT and 14 from Qwen4. All 14 Qwen4 successes overlapped with GPT’s. Reversing the reference order gave 30 and 14 respectively. We’ll ask reviewers to resolve disagreements before treating automated grades as final.</p>
+<p>We replayed the last report call on eight selected Qwen4 misses. With its own history it recovered zero. Adding text from documents opened by GPT recovered five main answers, including three complete reports. We didn’t control for the extra context. The experiment below would address that.</p>
+<a href="matched32.csv">Download the four-model aggregates</a>
+<h2>What to try before training</h2>
+<p>We’ll start with the changes we can test on existing runs. All results here are development observations. We’ll register the final comparisons before collecting a fresh test set.</p>
+<table><tr><th>Observed result</th><th>Experiment it motivates</th></tr>
+<tr><td>Inkling opened records on 78 of 108 cases with required calls, up from 42. Complete reports rose from 5 to 13.</td><td>Try automatic versus required research calls on each Qwen. Keep the option to submit. Count failed calls and wrong answers as well as submissions. The Inkling main-answer gain remains uncertain (17 wins, 7 losses, exact paired p = 0.064).</td></tr>
+<tr><td>Qwen3.8 and Qwen4 shared 38 successes. One or the other solved another 27.</td><td>Replay in both directions on all 120 cases without revealing which model was right. Compare the other model’s documents with a second independent run of the same model. Match document volume and combined calls. Report corrections and newly introduced errors.</td></tr>
+<tr><td>Five of eight selected Qwen4 misses improved when we supplied documents.</td><td>Start with 24 fresh development cases from distinct groups. Test the document swap below. If the decisive record fails to improve on both controls, inspect extraction and grading before training search.</td></tr></table>
+<p><strong>Decision rule.</strong> Use the pilot to estimate disagreement and select a test size for a five percentage point improvement with 80% power at a two-sided 5% level. Plan around independent groups. If the available sample falls short, report uncertainty and collect more groups. Advance a trained method only if the paired 95% interval for the main-answer gain over the strongest frozen control excludes zero on the positive side, with no drop in complete-report rate. Publish losses and costs too.</p>
+<h2>Why a random split is risky</h2>
+<p>We grouped cases by shared records, images and known families. RC200 has 67 singletons and 16 groups with multiple cases. We can estimate how often a random split would place relatives on both sides.</p>
+<section><label for="n">Test cases out of 200</label><input id="n" type="range" min="1" max="199" value="40"><output id="risk"></output><p id="message"></p>
+<small>Expected overlap under uniform random sampling. Grouping removes known cross-split relatives. It cannot rule out unseen overlap.</small></section>
+<details><summary>How we calculated it</summary><p>Condition on a case being in a test set of size t. If its group has k cases, the probability that all its relatives are also in the test set is C(t−1, k−1) / C(199, k−1), or zero when k exceeds t. Take one minus that probability and average over all cases. The larger groups have sizes 2, 2, 4, 6, 6, 8, 8, 8, 8, 8, 8, 9, 10, 10, 14 and 22.</p></details>
+<h2>Proposed evaluation</h2>
+<p>Before any model runs, two reviewers independently solve each candidate. They flag the decisive field, alternative valid records and plausible distractors. A third reviewer resolves disagreements. Exclude ambiguous pairs from the replay analysis and publish the exclusion counts.</p>
+<table><tr><th>Condition</th><th>What the reader gets</th></tr>
+<tr><td>Original</td><td>The frozen search history up to the last report call.</td></tr>
+<tr><td>Related</td><td>The same history plus an excerpt about the right object that omits the decisive field.</td></tr>
+<tr><td>Decisive</td><td>The same history plus an excerpt that supplies the field. Match source type, length and position to the related excerpt.</td></tr></table>
+<p>Use fresh, isolated contexts in randomized order. Keep the reader, decoding settings and report instruction fixed. Select histories missing the decisive fact before grading answers. Report the fraction eligible. Never insert a model’s answer or a grading key.</p>
+<p><strong>Primary contrast</strong> &nbsp; Subtract main-answer accuracy with the related excerpt from accuracy with the decisive one. Compare both with the original. If the decisive condition only beats a misleading distractor, we can’t claim an improvement over the original.</p>
+<p>In a separate live run, record whether the agent opened a sufficient record, whether the answer was correct, and how many calls it took. Accept equivalent records after blind review. Use paired differences and resample whole case groups for 95% intervals. Publish group counts and the number of wins and losses alongside the mean.</p>
+<h2>How we’d train Qwen</h2>
+<p>Use a separate training pool and exclude evaluation families before collecting traces. Reserve new, unpublished families for the final test. The public tasks are for development.</p>
+<ol>
+<li><b>Choose the harness.</b> Test plain history, a running notebook and an evidence graph on the same development cases. The notebook stores a record ID, the observed field and the next unresolved question. The graph links claims to source spans and marks contradictions. Charge all model calls, including summaries, to the same 35-call limit.</li>
+<li><b>Train a common starting adapter.</b> Freeze local Qwen3.8 weights. Fit LoRA on reviewed next actions and submissions, masking the prompt and tool outputs from the loss. Stop on validation performance on separate families.</li>
+<li><b>Compare rewards.</b> Start two GRPO runs from that adapter. One scores answer correctness alone. The other averages 0 for a wrong or missing required claim, 1 for a correct claim and 2 for a correct claim supported by a captured passage. Review a blinded sample of support labels and check for repeated or irrelevant citations.</li>
+<li><b>Test action preferences.</b> From the same supervised checkpoint, sample two next calls from an identical history. Run four continuations per call with paired seeds and a fixed continuation policy. Use cached observations for repeat queries. Keep pairs only when the same call wins on supported correctness in at least three of four pairs. Use direct preference optimization on the two action strings. Compare with a control trained on winning actions alone.</li>
+</ol>
+<p>Match rollout calls across training arms and report optimizer steps, GPU hours and API costs separately. Freeze the harness before the held-out evaluation. If preference training fails to beat the winning-action control, we have no evidence that the rejected action helped.</p>
+<h2>Closest comparisons</h2>
+<p><a href="https://arxiv.org/abs/2604.13418">MERRIN</a> evaluates noisy multimodal retrieval. <a href="https://arxiv.org/abs/2509.13305">WebSailor-V2</a> studies synthetic tasks and search training. <a href="https://arxiv.org/abs/2608.24667">EviGraph</a> connects evidence memory and process rewards. We’ll compare our graph implementation with the authors’ setup before calling it a reproduction.</p>
+<p>These papers use different tasks. A competitive claim needs a matched run against a specialist agent on the same cases. We’ll report native-tool runs separately from the shared-harness table.</p>
+<script>
+const n=document.querySelector('#n'),groups=[...Array(67).fill(1),2,2,4,6,6,8,8,8,8,8,8,9,10,10,14,22];
+function update(){const t=Number(n.value);let risk=0;for(const k of groups){let p=1;for(let i=1;i<k;i++)p*=Math.max(0,t-i)/(200-i);risk+=k*(1-p)/200}
+document.querySelector('#risk').textContent=(t*risk).toFixed(1)+' of '+t+' expected to have a relative in training';
+document.querySelector('#message').textContent=(200-t)+' training cases · '+(100*risk).toFixed(1)+'% expected overlap'}
+n.oninput=update;update()</script></body></html>

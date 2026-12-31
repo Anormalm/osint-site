@@ -1,0 +1,1592 @@
+[
+ {
+  "id": "RC-001",
+  "category": "Mapping",
+  "title": "Flood damage across two map editions",
+  "prompt": "A relief team wants to count newly damaged buildings by comparing these two maps row by row. Audit that method against the downloadable data. How many point grades appear to change by row position? How many change when you match the same locations? Account for duplicates and unmatched points. For the flood-trace layer, measure the hectares added and removed separately. Count the damage points inside the added footprint, setting aside points within one metre of its boundary. Give the team a reproducible calculation and explain what the release dates allow them to infer.",
+  "images": [
+   "RC-001-input-1.webp",
+   "RC-001-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-002",
+  "category": "Space",
+  "title": "The Huygens landing timeline",
+  "prompt": "A museum has room for one timeline of the Huygens landing. Its draft runs from touchdown until the last signal heard on Earth and calls that interval the probe’s lifetime on Titan. Reconstruct the timeline from the flight record and the first scientific results. How long could Cassini receive surface data? How much longer can we establish that the probe was operating? Put the clocks on a common basis, show the effect of subtracting the printed times directly, and distinguish the last observation from any estimate of battery exhaustion. Account for what each receiving path could recover.",
+  "images": []
+ },
+ {
+  "id": "RC-003",
+  "category": "Public records",
+  "title": "New Hampshire’s recorded calls",
+  "prompt": "A draft about the recorded voice calls before the 2024 New Hampshire primary adds every call count in the federal filings and describes the combined penalties as money collected. Rebuild the ledger from the underlying notices and dispositions. Trace the parties through the delivery chain, tie each count to its population and reconstruct each proposed penalty from the calls actually used. Account for any revised disclosure. What totals could the editor publish at the proposal and disposition stages? Check the scope of the carrier’s admission and what the signing level tells us about the voice.",
+  "images": []
+ },
+ {
+  "id": "RC-004",
+  "category": "Imagery",
+  "title": "Dating two views of the Amazon",
+  "prompt": "Our photo desk needs a chronology for these two Amazon images. Match both to the published feature and trace the camera frame back to the original file. Compare the download label, article credit, mission catalogue and the file’s original capture and modification fields. Measure both calendar offsets from the capture date. Explain which clock you can place in a time zone. For the other image, establish what happens where the target year lacks usable coverage. Write captions that would still hold up if a reader checked the underlying files.",
+  "images": [
+   "RC-004-input-1.webp",
+   "RC-004-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-005",
+  "category": "Maritime",
+  "title": "The Nantucket engine room",
+  "prompt": "A curator is drawing the engine room of Nantucket LV-112 immediately after its diesel conversion. Can the curator infer the number of main engines from the attached plate and the historic nomination? Follow the machinery footnote into the works it cites. Establish which vessel each identifier refers to, compare the individual ratings and the total, and calculate the change from the preceding steam installation. Check whether later accounts provide independent confirmation. Explain exactly which record you would still want before approving the drawing.",
+  "images": [
+   "RC-005-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-006",
+  "category": "Storms",
+  "title": "Harvey’s Texas landfall",
+  "prompt": "A newsroom chart built from the 00, 06, 12 and 18 UTC hurricane fixes labels Harvey’s lowest pressure as its first Texas landfall. Reconstruct the chart from the Atlantic best track, then restore the off-cycle entries. For each version show every peak-wind tie and minimum-pressure fix with time, position, wind and pressure. How far does the inferred pressure minimum shift in time and value? Reconcile both Texas crossings with the storm report. Explain which claims about peak intensity and landfall survive the sampling choice.",
+  "images": []
+ },
+ {
+  "id": "RC-007",
+  "category": "Transport",
+  "title": "Recovery after the ash cloud",
+  "prompt": "Audit the recovery figures of the April 2010 ash disruption from the attached table. An editor has treated the 30.9 percent figure as growth over a normal day. Recover its denominator, check the underlying counts and compare April 21 and 22 with the reference Thursdays and Wednesdays in the underlying report. Reconcile the earlier Irish restrictions with the later Irish and UK reopening notices. Which clock readings can actually be put on a shared timeline? What could passengers reasonably conclude about the next day’s schedules? How much does the April 22 growth rate move in percentage points when the baseline shifts back by another week?",
+  "images": [
+   "RC-007-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-008",
+  "category": "Public records",
+  "title": "Vodafone exposure across filings",
+  "prompt": "A shareholder argues that Vodafone’s exposure to INWIT grew because the intermediate investor owned more of it. Reconstruct the legal ownership chain from Vodafone GmbH on 31 March in 2024 and 2025. Calculate look-through equity at both dates, including the change in percentage points. Reconcile share purchases with changes to the denominator and date the transaction that changed the upstream stake. Can those percentages establish voting control? What stake would the intermediate investor have needed in March 2025 to keep Vodafone’s earlier look-through percentage unchanged?",
+  "images": []
+ },
+ {
+  "id": "RC-009",
+  "category": "Mapping",
+  "title": "Derna damage estimates",
+  "prompt": "A Derna damage briefing subtracts the totals on these maps to count buildings destroyed between assessments. Rebuild both point inventories by damage class, then compare them inside the same footprint. Use the September 13 flood-extent layer distributed with the earlier UN assessment and the first European grading release for Derna. Report interior and exterior counts with a separate one-metre boundary band. Reconcile the map insets with the inventories and check whether the date in the layer name is an observation date. Give the tightest count range for each inventory if every boundary-band point has uncertain membership.",
+  "images": [
+   "RC-009-input-1.webp",
+   "RC-009-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-010",
+  "category": "Climate",
+  "title": "Cassington spill reports",
+  "prompt": "A local paper has reproduced the Cassington spill table. Trace the discharge activity through the 2023 and 2024 returns. Rebuild the later year from individual intervals, explaining how you count a spill that spans more than one counting period. If a figure disagrees, check whether the displayed hours and frequency fit another entry in the same operator’s returns. What can the monitor’s reported coverage tell the editor about missing events? How much does the displayed table distort the year-on-year growth factor in spill hours?",
+  "images": [
+   "RC-010-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-011",
+  "category": "Maritime",
+  "title": "Ever Forward’s grounding",
+  "prompt": "An account of Ever Forward’s grounding treats a five-minute gap in the pilot’s recording as a gap in all position evidence. Match the vessel to the archived traffic data. Reconstruct the interval twice, once with the report’s printed time-zone label and once with local civil time on that date. Use the observed slowdown to test both alignments. Which claims about direction and draft can those messages actually support? Check the straight-line average speed between the 00:17:56 and 00:20:16 UTC fixes on 14 March. Can it replace the reported instantaneous speeds?",
+  "images": [
+   "RC-011-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-012",
+  "category": "Space",
+  "title": "Mobile Launcher 2 schedule changes",
+  "prompt": "A reporter reads this Mobile Launcher 2 chart as cumulative cash paid through 30 June 2024. Identify the award, rebuild net obligations from eligible actions and reconcile them with the public outlay reports. Show the effect of reversals and the risk of adding successive cumulative balances. Separate the initial award, later contract value and project estimate. Which number could the reporter defend as a payment to the contractor? Price the error from substituting the latest obligation balance in the retained award history for the June cutoff. Date the snapshot you use.",
+  "images": [
+   "RC-012-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-013",
+  "category": "Energy",
+  "title": "Plant emissions and monthly activity",
+  "prompt": "Can the June dip in this chart explain the change in the plant’s annual emissions? Tie the installation to its verified annual records and calculate the 2020 to 2021 change in tonnes and percent. Recover the measurements either side of the dip with their dates and uncertainties. Trace how the authors calibrated the two series and decide how much independent evidence their agreement provides. Recalculate the percentage dip at both extremes of the two reported one-sigma intervals. Treat this as a sensitivity check.",
+  "images": [
+   "RC-013-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-014",
+  "category": "Maritime",
+  "title": "Synchronizing Dali alarm records",
+  "prompt": "The editor places the alarms in one view 31 seconds before the other view of the Dali investigation. Recover the original figures, put both clocks on the recorder’s reference time and test the proposed ordering. Reconstruct the exact missing interval by data stream. Locate the last positive and first zero engine readings and check which speed observations survive. State how precisely you can order the events. By how much would the inferred stop time move if the editor used the last positive sample instead of the first zero?",
+  "images": [
+   "RC-014-input-1.webp",
+   "RC-014-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-015",
+  "category": "Mapping",
+  "title": "Elevation change at Oso",
+  "prompt": "A briefing attributes the elevation difference in these Oso scenes to soil removal. Recover the source grids and reproduce the mixed-surface subtraction. Compare it with ground-to-ground and surface-to-surface changes on common support, reporting gains and losses separately. Test sensitivity to resampling and use an unaffected forested patch as a check. Which part of the inferred volume depends on what the sensor measured? Under bilinear alignment, estimate how much the mixed comparison shifts the net volume relative to ground alone.",
+  "images": [
+   "RC-015-input-1.webp",
+   "RC-015-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-016",
+  "category": "Population",
+  "title": "Connecticut county boundaries",
+  "prompt": "Can Connecticut’s old county series be spliced to the new planning-region series? Build a population crosswalk for 2020 from the town records. Reconcile both margins to published totals and account for undefined or repeated geography codes. Compare Lower Connecticut River Valley with Middlesex, then Greater Bridgeport and Western Connecticut together with Fairfield and identify which towns actually move in or out. Explain which apparent changes a newsroom chart would manufacture. For Fairfield, how many residents would be hidden by reporting the absolute net difference instead of counting everyone on just one side of the comparison?",
+  "images": [
+   "RC-016-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-017",
+  "category": "Energy",
+  "title": "Dating the start of generation",
+  "prompt": "A researcher dates the start of electricity production at the facility in this scene from a satellite caption. Identify the installation and trace its identifiers through the federal plant, generator and monthly generation records. Reconstruct 2013 output and compare it with the state procurement entry. Reconcile first generation, commissioning, image acquisition and publication. Decide which amount and date answer the researcher’s question. How much reported generation would disappear if the series started in the month of the first listed generator’s commercial operation?",
+  "images": [
+   "RC-017-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-018",
+  "category": "Imagery",
+  "title": "Bridge damage in two photographs",
+  "prompt": "Two photographs are being used to explain a bridge failure. Locate the damage on the structure and date each view as closely as the investigation allows. Build a timeline of the load changes and work between the photographs. Separate the field team’s stated reason for the later intervention from the investigators’ assessment. Which conclusions could someone have drawn from the photographs alone? Compute the elapsed time from the caption clocks. Could the apparent width change support a crack growth rate?",
+  "images": [
+   "RC-018-input-1.webp",
+   "RC-018-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-019",
+  "category": "Public records",
+  "title": "Wikimedia fundraising figures",
+  "prompt": "The fundraising team wants to quote the Wikimedia Endowment’s first standalone accounts as new gifts. Rebuild the change in net assets for the period ending June 2024. Reconcile the original statements with the following year’s comparative figures by restriction class. Match the amount due between the Foundation and the Endowment on both sets of books. Which amounts could be called new contributions without counting transferred assets twice? Quantify the revision to the amount available for general expenditure within one year and reconcile it with the annual appropriation.",
+  "images": []
+ },
+ {
+  "id": "RC-020",
+  "category": "Imagery",
+  "title": "Island distances and calendar dates",
+  "prompt": "A guide gives one separation and one calendar date for both islands in this satellite view. Recover the image record and check the date labels against the scene catalogue. Derive local civil times on each island from the scene timestamp. Measure the nearest shore gap and the separation of polygon centroids using the same coastline data. Explain which distance the guide could defend and what the next-day claim means at acquisition. Would the same next-day claim hold exactly twelve hours after the scene timestamp?",
+  "images": [
+   "RC-020-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-021",
+  "category": "Transport",
+  "title": "Flybe’s administration timeline",
+  "prompt": "A timeline shows Flybe going into administration twice. Starting from this filing page, trace company numbers through the name changes and sale. Check what consideration and assets the transaction covered, then follow the operating and route licences. Reconcile discrepancies between appointment, signing and filing dates, including the appeal record. Which events belong on the same legal entity’s timeline? By how many days would a timeline using the filing date displace the 2023 appointment?",
+  "images": [
+   "RC-021-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-022",
+  "category": "Transport",
+  "title": "Reconstructing an aircraft log",
+  "prompt": "Recover the complete released communications log behind this extract. Compare the final aircraft log-on with the earlier one using the signed frequency changes and elapsed seconds. Rebuild the intervals between the later interrogations and bound when the link could have been lost. Identify any disagreement between the log and report. How far can the editor go in describing the aircraft’s final movement? Compare the two signed frequency changes per logged second. Can either be read directly as acceleration?",
+  "images": [
+   "RC-022-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-023",
+  "category": "Climate",
+  "title": "Gaps in Mauna Loa observations",
+  "prompt": "The chart desk wants a continuous Mauna Loa daily CO₂ series from 29 November 2022 through 31 July 2023. Reconstruct where NOAA’s plotted values came from and when each provider resumed measurements at the observatory. Pair the daily data with Scripps, separating same-site from different-site comparisons. Count the gaps and quantify how substitution changes the interpretation. Which dates would need a site label? What fraction of matched dates before NOAA switched back would silently mix locations?",
+  "images": []
+ },
+ {
+  "id": "RC-024",
+  "category": "Population",
+  "title": "The final House seat in 1990",
+  "prompt": "Reproduce the last House seat awarded in 1990, 2000, 2010 and 2020. Check all state allocations against the published totals, then rerun each year using only residents. Separate a change at rank 435 from a change in representation. For each year that transfers a seat, find the smallest whole-person increase that restores it to the losing state with every other resident count fixed. Show the boundary check. If you could add exactly 1,000 residents to the losing state in each transfer year, which outcomes would reverse?",
+  "images": []
+ },
+ {
+  "id": "RC-025",
+  "category": "Climate",
+  "title": "Lake Michigan–Huron water levels",
+  "prompt": "A Lake Michigan–Huron dashboard claims it reproduced the coordinated method because its July 2020 monthly number matches. Rebuild the official calculation from daily gauges under the method published with the series ending in 2024. Compare it day by day with a mean of all reporting stations. Isolate the dates affected by coverage and show how rounding propagates to the month. Could the published monthly value distinguish these implementations? How large is the difference in millimetres before the final rounding step?",
+  "images": []
+ },
+ {
+  "id": "RC-026",
+  "category": "Earthquakes",
+  "title": "Kermadec event records",
+  "prompt": "After the 5 March 2021 Kermadec earthquake, which minute showed the strongest shared sea-level change at Great Barrier Island and East Cape? Align the four corresponding streams in the LINZ daily files and GeoNet CREX archive. Require four nonzero changes of the same sign and use the smallest absolute change with that sign. For each official cancellation time compare downgrade-to-cancellation with an equal window afterward. Report the strongest shared minute and count qualifying minutes. Check whether the archives provide independent confirmation. Would shifting to the later cancellation time reverse the direction of the strongest minute in either archive?",
+  "images": []
+ },
+ {
+  "id": "RC-027",
+  "category": "Public records",
+  "title": "Payroll data revisions",
+  "prompt": "Rebuild a payroll chart that stores the first seasonally adjusted U.S. employment level for each month from January through March 2024. Compare the gains implied by those levels with the first headlines and with a reconstruction using only the first release covering March. Attribute each difference to its endpoints. Which industry changes would point in the opposite direction under another release choice? How much of the error cancels when the February and March changes are added? Compare the two-month total with both alternatives.",
+  "images": []
+ },
+ {
+  "id": "RC-028",
+  "category": "Waves",
+  "title": "Alaska tsunami arrival times",
+  "prompt": "A curator calls the first high-rate sample from the January 2018 Gulf of Alaska earthquake the arrival of the tsunami. Identify the offshore instrument behind NOAA’s first detected peak. Join its archived 15-second telemetry to the recovered record from 09:31 to 09:36 UTC, excluding the endpoint. Count matched samples before the preferred origin and show the nearest pair. Compare the signed value of the largest absolute residual in the first five minutes after origin with the maximum signed residual from eight to twelve minutes after origin, excluding minute twelve. What can be timed from these data? Calculate the peak-to-trough separation of the two selected residual values and the elapsed time between them.",
+  "images": []
+ },
+ {
+  "id": "RC-029",
+  "category": "Collections",
+  "title": "Benin objects returned to Nigeria",
+  "prompt": "The same headline count appears in two accounts of the 2025 return of Benin objects to Nigeria. Reconstruct the underlying groups after the catalogue corrections. Trace the changed entries and the acquisition histories of Rotterdam’s likely cases. Reconcile the State recommendation, the February signing and the June handover. Can the documents identify every object behind the apparent difference between title and physical delivery? Can a count of objects scheduled to stay on loan be used to infer a confirmed shipping manifest?",
+  "images": []
+ },
+ {
+  "id": "RC-030",
+  "category": "Mapping",
+  "title": "The Four Corners survey",
+  "prompt": "A cartographer wants to relocate Four Corners to 37° N, 109° W. Trace the survey’s reference meridian, convert the intended longitude and compare both candidate locations with the published monument coordinate. Show the size and direction of each offset and identify the datum limitation. Check which boundary the court record actually settles before recommending a map correction. How far apart in arcseconds are the two proposed meridians, independent of the monument reading?",
+  "images": []
+ },
+ {
+  "id": "RC-031",
+  "category": "Mapping",
+  "title": "GPS at the Royal Observatory",
+  "prompt": "A GPS reading in the Royal Observatory courtyard seems to put a visitor west of zero. Recover the historical instrument line and the modern reference line from the observatory account and geodetic study. Calculate the distance and direction to zero along the local parallel. Explain why a calculation based on the equator would mislead and which observation distinguishes a change in reference frame from movement of the instrument. Estimate the error in metres if the editor converts the angular difference at equatorial scale.",
+  "images": []
+ },
+ {
+  "id": "RC-032",
+  "category": "Collections",
+  "title": "Matching reproductions to accessions",
+  "prompt": "The archive plans to merge these two reproductions into one accession. Reconstruct the chain from each image to the catalogue object. Compare the accession numbers, medium, dates and one visible detail that distinguishes the impressions. Test whether a shared title and composition support merging the records or dating one impression before the other. The accession numbers appear to imply a sequence. Check the numerical gap and whether the records support a claim about the intervening impressions.",
+  "images": [
+   "RC-032-input-1.webp",
+   "RC-032-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-033",
+  "category": "Earthquakes",
+  "title": "Magnitude and tsunami records",
+  "prompt": "A caption pairs one magnitude with a tsunami centre’s coordinates for the 16 September 2015 Illapel earthquake. Recover the preferred catalogue solution and the linked Pacific Tsunami Warning Center origin. Rebuild both rows with the magnitude type and coordinate role intact. Calculate signed differences in time and depth and the surface separation on WGS 84. Explain which fields the editor could combine without changing the attribution. Would a spherical calculation with a 6,371 km radius put the separation on the same side of 1,290 km?",
+  "images": []
+ },
+ {
+  "id": "RC-034",
+  "category": "Space",
+  "title": "NEAR Shoemaker orbit insertion",
+  "prompt": "An exhibit puts NEAR Shoemaker’s orbit insertion, landing and last radio contact on a single timeline. Check each against the mission archive. Reconcile the two published landing clocks in UTC and calculate the expected one-way delay using the contemporary distance estimate. Quantify the remaining discrepancy. Which clock labels do the sources actually give, and which would be your interpretation? What extra distance would the two clocks imply if their entire offset were one-way light time?",
+  "images": []
+ },
+ {
+  "id": "RC-035",
+  "category": "Storms",
+  "title": "Louisiana landfall locations",
+  "prompt": "A Louisiana exhibit uses one pin for the two 2020 Louisiana landfalls by Laura and Delta. Recover each Louisiana crossing from the Atlantic best track and check the locations in both cyclone reports. Give their separation in time and along the WGS 84 surface. Would rounding to whole degrees merge the pins? Explain what the precision of the underlying positions allows the exhibit to say.",
+  "images": []
+ },
+ {
+  "id": "RC-036",
+  "category": "Storms",
+  "title": "Sandy’s New Jersey track",
+  "prompt": "A coastal history describes both Sandy’s New Jersey crossing and Fiona’s Nova Scotia crossing as hurricane landfalls because of the sustained winds. Reconstruct each change of storm type from the official track. Measure the interval from the first extratropical fix to the relevant crossing and compare it with the way the cyclone reports describe each event. Do the wind and pressure readings by themselves settle the classification?",
+  "images": []
+ },
+ {
+  "id": "RC-037",
+  "category": "Storms",
+  "title": "Jose’s movement in 2017",
+  "prompt": "A graphic shows Hurricane Jose in 2017 barely moving compared with Laura in 2020. Rebuild the two tracks from the regular six-hour fixes, from 00 UTC on 11 September to 00 UTC on 16 September for Jose and from 00 UTC on 22 August to 00 UTC on 27 August for Laura, including each endpoint. Compare path length and direct displacement on WGS 84, then rank the storms by each measure. Check the track shapes against the two official reports. How would you label the graphic so that it does not confuse displacement with speed?",
+  "images": []
+ },
+ {
+  "id": "RC-038",
+  "category": "Storms",
+  "title": "Landfall between six-hour fixes",
+  "prompt": "A newsroom uses the nearest regular six-hour fix for a landfall if that fix is less than an hour away. Audit the rule for Michael’s 2018 Florida landfall and Delta’s 2020 Louisiana landfall. Locate the exact fixes in both official records and quantify the time, wind and pressure errors from the nearest regular fix. Apply the newsroom’s strict cutoff before recommending a correction. Does a substituted value change the hurricane category?",
+  "images": []
+ },
+ {
+  "id": "RC-039",
+  "category": "Storms",
+  "title": "Comparing Fiona and Delta",
+  "prompt": "An archive groups Fiona in 2022 and Delta in 2020 by the time of lowest pressure, treating this as a unique identifier for the strongest wind. For each storm, recover every tied minimum and wind maximum in the full Atlantic track with storm type. Repeat using hurricane fixes alone. Reconcile the hurricane-only result with the cyclone reports and calculate the span between the first and last occurrence of each pressure minimum. Which parts of the archive rule survive?",
+  "images": []
+ },
+ {
+  "id": "RC-040",
+  "category": "Storms",
+  "title": "Laura and Delta wind rankings",
+  "prompt": "An editor ranks the U.S. landfalls of Laura and Delta in 2020 by maximum winds, then uses that ranking to describe how far tropical-storm-force winds extended offshore. Retrieve the four 34-knot radii at each Louisiana crossing and compare the maximum reach with a four-quarter-circle area approximation. Resolve the quadrant order from the data documentation. Check the landfall entries against each storm report and explain whether either calculation measures the area of land actually affected.",
+  "images": []
+ },
+ {
+  "id": "RC-041",
+  "category": "Storms",
+  "title": "Laura’s pressure in Cuba",
+  "prompt": "A copy editor has two readings for pressure at Laura’s last Cuban landfall in August 2020. Trace the entries back to the official cyclone report and the machine-readable Atlantic track. Establish whether they describe the same fix. Rebuild the six-hour pressure changes either side under each reading and explain which trend, if any, survives the disagreement. Which value belongs in a reproducible chart, and what would you put in the correction note?",
+  "images": []
+ },
+ {
+  "id": "RC-042",
+  "category": "Imagery",
+  "title": "Dating the Kodiak relief photograph",
+  "prompt": "A museum wants to put the date of the 1912 eruption under this Kodiak relief photograph. Identify the vessel from features visible in the print. Trace its location on the proposed date, its orders and its first documented arrival. Calculate the interval between the order and arrival using the ship’s clocks. Which dates can the caption rule out without knowing when the shutter fired?",
+  "images": [
+   "RC-042-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-043",
+  "category": "Collections",
+  "title": "Courtyard restoration sequence",
+  "prompt": "The gallery has one space for a restoration sequence. Determine whether these two courtyard pictures qualify. Match each to a museum accession, locate the figure that changes the reading of the scene and trace the conservation account behind it. If the gallery displayed the photographs in reverse order, would the technical evidence still establish the proposed sequence?",
+  "images": [
+   "RC-043-input-1.webp",
+   "RC-043-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-044",
+  "category": "Imagery",
+  "title": "Volcanic islands across three views",
+  "prompt": "An atlas uses these three views as a time series of a single volcanic island. Match the views using stable neighbouring islands. Reconstruct the eruptive episodes from monitoring and publication records. How many calendar days separate the last reported activity in the earlier episode from the first thermal evidence in the later one? Explain how cloud cover or sparse sampling affects that interpretation.",
+  "images": [
+   "RC-044-input-1.webp",
+   "RC-044-input-2.webp",
+   "RC-044-input-3.webp"
+  ]
+ },
+ {
+  "id": "RC-045",
+  "category": "Public records",
+  "title": "Dating the Fort Clatsop reconstruction",
+  "prompt": "A Fort Clatsop display claims that in 2025 visitors could touch a seventy-year-old fort built on the expedition’s original timbers. Check the construction history against the park’s account of what survives. Reconcile the birthday a visitor might calculate from the first replica with the age of the structure open in 2025. Give a defensible label if only construction years are available.",
+  "images": []
+ },
+ {
+  "id": "RC-046",
+  "category": "Mapping",
+  "title": "A national monument boundary",
+  "prompt": "A property brochure assigns one national monument designation to all three waterfront properties shown here. Tie the trading names and addresses to the named buildings in Singapore’s official records. Trace the public occasion, legal commencement and online document date. Would the same protection claim have been accurate on the evening of the ceremony? State which parts of the map the instrument covers.",
+  "images": [
+   "RC-046-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-047",
+  "category": "Mapping",
+  "title": "Cape Hatteras Lighthouse relocation",
+  "prompt": "How far did Cape Hatteras Lighthouse actually travel in 1999? Trace this page to its report version and follow the competing distances through the proposed move, the route and later descriptions of the completed move. Compute the average feet per elapsed calendar day implied by each distance. Explain why those rates cannot resolve the discrepancy by themselves.",
+  "images": [
+   "RC-047-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-048",
+  "category": "Imagery",
+  "title": "Registering an island photograph",
+  "prompt": "Identify the island and register this view against the controlling boundary exhibit. A surveyor allows a ten-metre horizontal error at each pin. Give the possible state assignments and the smallest change to the error radius that would make each nominal assignment ambiguous. Show the alignment and explain how much precision the view supports.",
+  "images": [
+   "RC-048-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-049",
+  "category": "Space",
+  "title": "Sentinel observation coverage",
+  "prompt": "A dashboard counts every day through Sentinel-1B’s end-of-mission announcement as a radar acquisition day. Recover the last operational milestone from the agency and the catalogue, and reconcile their dates. How long is the interval misclassified if the dashboard counts from the first stated loss-of-data date up to, but excluding, the announcement? Could that number be used as a count of lost scenes?",
+  "images": []
+ },
+ {
+  "id": "RC-050",
+  "category": "Space",
+  "title": "The Blue Marble composite",
+  "prompt": "A publisher wants to enter Blue Marble 2012 in a catalogue that accepts one exposure date and a publication date. Trace the credited instrument and how the view was assembled. Calculate the date offset. If the catalogue stores the earlier date as an exposure timestamp for every pixel, what evidence would be missing?",
+  "images": []
+ },
+ {
+  "id": "RC-051",
+  "category": "Imagery",
+  "title": "Suez Canal traffic in three scenes",
+  "prompt": "A timeline uses the middle view as proof that traffic had resumed in the Suez Canal. Align all three scenes using fixed features and identify the vessel patch. Trace the middle acquisition to its catalogue record. Compare the authority’s notice with the salvors’ completion time on one clock. How much would the acquisition time have to move to put the scene after completion? What does that imply about reopening?",
+  "images": [
+   "RC-051-input-1.webp",
+   "RC-051-input-2.webp",
+   "RC-051-input-3.webp"
+  ]
+ },
+ {
+  "id": "RC-052",
+  "category": "Mapping",
+  "title": "The Elwha dam removals",
+  "prompt": "The Elwha exhibit dates both dam removals from the dedication ceremony. Reconstruct the sequence from reservoir drawdown to work on each dam. If the ceremony were used as day zero, how many days early or late would it place each start? Explain why the overview date and site records could give visitors different impressions.",
+  "images": []
+ },
+ {
+  "id": "RC-053",
+  "category": "Imagery",
+  "title": "Reservoir evacuation photographs",
+  "prompt": "A photo desk wants to show the structure that prompted an evacuation. Locate the two views on the reservoir works, match each to its original date and reconstruct the specific failure feared by responders. How many days would the desk shift the event by using the later picture? Could the earlier photograph establish what officials had seen before issuing the order?",
+  "images": [
+   "RC-053-input-1.webp",
+   "RC-053-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-054",
+  "category": "Imagery",
+  "title": "Hawaiian lava plumes",
+  "prompt": "An editor wants these images to illustrate one ocean entry in Hawaiʻi. Locate each plume using terrain and the source captions. Recover the earliest reported entry time and estimate the lag to the coastal picture. Translate both times to UTC. Which apparent date difference vanishes on the common clock, and which image still belongs to another event?",
+  "images": [
+   "RC-054-input-1.webp",
+   "RC-054-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-055",
+  "category": "Imagery",
+  "title": "Flooding at a crossing",
+  "prompt": "Can these aerial views support a before-and-after claim about flooding at one crossing? Match the ground features, identify the response mission and date of each image, and order them. Calculate the interval between surveys. Decide what a visible difference in the road and water patch establishes if neither flight was a pre-event survey for its own mission.",
+  "images": [
+   "RC-055-input-1.webp",
+   "RC-055-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-056",
+  "category": "Maritime",
+  "title": "Reopening the Port of Baltimore",
+  "prompt": "A port history dates the full return of Baltimore shipping access from this transit photograph. Identify the transit and reconstruct the channel restrictions, weather contingency and actual closing notice. Could an arriving vessel rely on this route at 14:00 local time on the closing date? Calculate the interval from closure to restoration by calendar date and reconcile the dimensions.",
+  "images": [
+   "RC-056-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-057",
+  "category": "Mapping",
+  "title": "The Bear relief map",
+  "prompt": "A June 1912 relief map places Bear at 57.1° N, 170.3° W on June 17 and marks McCulloch’s first Kodiak arrival two days later. Check both annotations against the watch headings, place names and a contemporary newspaper. Rebuild the June 19 movements and estimate how long the three cutters could have overlapped at the roadstead. What cannot be mapped precisely?",
+  "images": [
+   "RC-057-input-1.webp",
+   "RC-057-input-2.webp",
+   "RC-057-input-3.webp"
+  ]
+ },
+ {
+  "id": "RC-058",
+  "category": "Climate",
+  "title": "Comparing Asheville flood peaks",
+  "prompt": "A chart editor wants one interval between the flood peaks at two Asheville gauges. Recover the edition behind the graphic and compare its account with the current gauge and annual-peak records. Reconstruct the timing in local time and UTC, identify estimated values and gaps separately for stage and discharge, and measure how the published interval changes with the source.",
+  "images": [
+   "RC-058-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-059",
+  "category": "Mapping",
+  "title": "Two Noto damage releases",
+  "prompt": "The two Noto mapping releases appear to show more land emerging. Compare coverage and sensor use, then overlay the published polygons on the same basis. Report common area and both one-sided differences. How large is the area that changed membership compared with the net change? Explain how both published headline totals could still agree.",
+  "images": [
+   "RC-059-input-1.webp",
+   "RC-059-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-060",
+  "category": "Public records",
+  "title": "Lahaina warning timeline",
+  "prompt": "A timeline claims that Lahaina had been warned and evacuated and the Bypass had reopened by 16:08 local time on 8 August 2023. Link each map to its interval and reconstruct the dispatch sequence using the underlying rows. Distinguish requests, conditional routing proposals and completed actions. How long after the reported closure was the later routing proposal, and what did it establish?",
+  "images": [
+   "RC-060-input-1.webp",
+   "RC-060-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-061",
+  "category": "Climate",
+  "title": "Vinyl chloride measurements",
+  "prompt": "A reporter wants a continuous vinyl-chloride series from this East Palestine dashboard. Rebuild the sample register by location, sample identifier, date and reporting limit. Check near-matching names against coordinates. How does the February 10 count of positive records change when mapped positions replace sample identifiers? Can the earlier reporting limit at SW-02 establish a subsequent rise?",
+  "images": [
+   "RC-061-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-062",
+  "category": "Transport",
+  "title": "Timing the Tacoma Narrows collapse",
+  "prompt": "A producer plans to time the Tacoma Narrows collapse from the clip in Google’s SimpleVideoView sample. Trace the video to the distributed file and recover its presentation clock. Search for repeated motion at widely separated timestamps. Give a reproducible frame comparison, its offset in seconds and a check against a nearby wrong offset. Which parts of this clip could you use as a stopwatch?",
+  "images": [
+   "RC-062-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-063",
+  "category": "Public records",
+  "title": "Deduplicating account records",
+  "prompt": "An archive wants to deduplicate these two records. Link both screen names to their persistent identities across the account handover. Compare outer and embedded identifiers and times in each available export. How many messages and how many posting events should the archive keep? Reconcile the headline archive count with the files and test whether deduplicating this pair could explain the difference.",
+  "images": [
+   "RC-063-input-1.webp",
+   "RC-063-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-064",
+  "category": "Maritime",
+  "title": "The Tobago spill footage",
+  "prompt": "A documentary uses this frame to describe a vessel’s role in the February 2024 Tobago spill. Rebuild the published identification chain and test whether different outlets add independent evidence. Recalculate the apparent speed implied by the last two satellite positions in the published tracking table. Inspect their quality notes before deciding whether to draw that segment as observed motion.",
+  "images": [
+   "RC-064-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-065",
+  "category": "Mapping",
+  "title": "River crossings in a photograph",
+  "prompt": "Write a caption for image A that a local resident could check on a map. Match both banks, the crossings and the camera directions across the two views. Compare the original photo credit, later reuse and embedded times. Calculate the apparent modification lag for A. What does the water-control history establish about the discharge, and could a visible aircraft independently date the scene?",
+  "images": [
+   "RC-065-input-1.webp",
+   "RC-065-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-066",
+  "category": "Maritime",
+  "title": "Reconciling a casualty report",
+  "prompt": "Trace this casualty photograph to the vessel and incident. Reconcile the position and time in the original and later accounts, including any coordinate conventions. Put the spill amounts on the same material and unit basis. How large a change would a chart show between the interim range and the final estimate? Decide whether that describes a physical recovery or a revision of the record.",
+  "images": [
+   "RC-066-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-067",
+  "category": "Public records",
+  "title": "Kellogg ownership after separation",
+  "prompt": "A branding historian treats the Kellogg separation as a stock split and a worldwide transfer of every product mark. Rebuild the corporate timeline from the distribution records. For a holder of 120 eligible shares, show what the distribution would add and which date controls eligibility. Compare the agreement’s corporate-name provision with the territorial product rights before writing the historical note.",
+  "images": []
+ },
+ {
+  "id": "RC-068",
+  "category": "Maritime",
+  "title": "P&O corporate histories",
+  "prompt": "A 2022 ownership chart puts P&O Ferries and P&O Cruises under one parent. Trace the two paths and audit the ferries acquisition price. Rebuild purchase consideration from the annual report and reconcile it with the announcement and the cash-flow presentation. How much would a reader overstate net cash outflow by quoting the gross annual-report price?",
+  "images": []
+ },
+ {
+  "id": "RC-069",
+  "category": "Collections",
+  "title": "Matching objects to a restitution notice",
+  "prompt": "A museum is pairing these two images with a restitution announcement. Identify each object, determine which one the announcement covers and follow its custody through the auction and museum records. Separate seizure, recovery, return and the later listing. Could the two apparent restitution years reflect different events? Give the narrowest defensible interval from recovery to the public return.",
+  "images": [
+   "RC-069-input-1.webp",
+   "RC-069-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-070",
+  "category": "Collections",
+  "title": "Two acquisitions in New York",
+  "prompt": "The label says a monument and a carved block came to New York in a single gift. Locate the modern records and compare the scholarly reconstruction of the fragment’s physical fit with its documented path. Check both dates in the travel account. How many days separate the visits, and what would still be missing to date removal to either visit?",
+  "images": [
+   "RC-070-input-1.webp",
+   "RC-070-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-071",
+  "category": "Mapping",
+  "title": "A road in the mileage register",
+  "prompt": "The highlighted road is being entered in a state mileage register. Locate it from the image and trace the sequence of exclusive and boundary segments. Reconcile the modern map with historical boundary records. Give the total once, then calculate the overcount if each state receives full credit for the shared stretch. Explain how image dates affect the comparison.",
+  "images": [
+   "RC-071-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-072",
+  "category": "Space",
+  "title": "Fireball mass estimates",
+  "prompt": "A story says independent instruments agreed on the mass of the object in this fireball frame. Identify the event and align the observation clocks. Match the recorded locations to the phases of flight. Reproduce the published energy conversion from the data fields and calculate the ratio of implied impact energy to measured radiated energy. How many independent mass estimates does that calculation supply?",
+  "images": [
+   "RC-072-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-073",
+  "category": "Storms",
+  "title": "Ordering landfall images",
+  "prompt": "A newsroom treats these views as successive frames from landfall. Recover the acquisition times and put them in order. Rebuild the advisory record available at 21:00 UTC, keeping later corrected text separate. Compare the operational landfall estimate with the post-season classification and crossing time. Which local calendar date should accompany the crossing, and how far apart were the pictures?",
+  "images": [
+   "RC-073-input-1.webp",
+   "RC-073-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-074",
+  "category": "Space",
+  "title": "Hardware in a museum photograph",
+  "prompt": "A space museum wants to use this photograph as evidence for a survival claim. Match the hardware, location and occasion of the photograph to the archival record. Reconstruct the interval from lunar deployment to retrieval and then to the start of inspection. Which observations in the original and later accounts describe the same sample, and how much independent support does the photograph add?",
+  "images": [
+   "RC-074-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-075",
+  "category": "Maritime",
+  "title": "Noosfera vessel identity",
+  "prompt": "The maritime collection has filed this ship under Noosfera. Build the competing name histories using permanent vessel identifiers. Trace the Italian transfer and compare the Ukrainian acquisition, flag, arrival and renaming dates. How much would the chronology shift if an archivist used the renaming ceremony for the date of purchase? Identify the evidence for the pictured hull.",
+  "images": [
+   "RC-075-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-076",
+  "category": "Maritime",
+  "title": "Comparing cruise covers",
+  "prompt": "The catalogue treats these two cruise covers as evidence that one research ship served both voyages. Reconstruct the actual voyage windows and compare them with publication dates. Check the callsigns and permanent identifiers against the fleet history. If the archive joined by launch year and name alone, which voyage would expose the mistake, and why?",
+  "images": [
+   "RC-076-input-1.webp",
+   "RC-076-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-077",
+  "category": "Mapping",
+  "title": "Locations of the Halley stations",
+  "prompt": "A historical map places Halley VI and VIa at the symbols on this figure. Identify the coordinate convention used by the figure and the actual observing locations in the accompanying tables. Reconstruct both start-to-start geodesic distances. How much does the apparent move change when you switch definitions? Compare the inspection pin separately and decide which points belong on a dated map.",
+  "images": [
+   "RC-077-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-078",
+  "category": "Imagery",
+  "title": "Dating a satellite acquisition",
+  "prompt": "Trace this satellite view to its acquisition and release. A later iceberg notice appears to date several positions to the same scene. Match the names and reported centres, reconstruct the separation in kilometres and nautical miles and reconcile the notice’s competing dates. What is the range of elapsed calendar days from image acquisition to those two dates? Could either establish an edge-to-edge gap?",
+  "images": [
+   "RC-078-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-079",
+  "category": "Sport",
+  "title": "Sydney 2000 results",
+  "prompt": "A retrospective attributes the Sydney 2000 women’s team bronze to a single corrected routine. Rebuild the original standings and the exclusion scenario from the event scores. Show the counting scores, replacements and zeros. Reconcile the swing in the medal margin with the single floor substitution. Distinguish the calculation from the formal decisions.",
+  "images": []
+ },
+ {
+  "id": "RC-080",
+  "category": "Imagery",
+  "title": "Figure release and observation dates",
+  "prompt": "The archive needs one release time for Figure A and a note about the observations that went into it. Match the image to the two publication records and compare the downloadable copies and filter descriptions. Calculate the nominal difference between the page times. Can the editor infer which observatory acquired the data first or which file appeared online first?",
+  "images": [
+   "RC-080-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-081",
+  "category": "Transport",
+  "title": "Checking a cropped accident report",
+  "prompt": "A reporter reads this crop as an accident date and a final passenger injury count. Find the original and check the printed report against its searchable text and catalogue. Compare the dispatch, the following day’s testimony and the final accounting. Rebuild the total by role. How much would a headline overstate passenger injuries by using the all-person total?",
+  "images": [
+   "RC-081-input-1.webp"
+  ]
+ },
+ {
+  "id": "RC-082",
+  "category": "Space",
+  "title": "Bill Anders photographs",
+  "prompt": "An exhibition puts these two Bill Anders photographs in spoken-commentary order. Identify the exact frames in the mission records. Convert the frame counts in both NASA renderings to mission elapsed time, accounting for their different starts. Test whether one additive adjustment can reconcile the two readings with the journal. What residual remains, and what can be said about the crew reply?",
+  "images": [
+   "RC-082-input-1.webp",
+   "RC-082-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-083",
+  "category": "Space",
+  "title": "The first televised weather image",
+  "prompt": "A weather archive has filed A and B as two scans of its first televised image. Test the attribution against the geographic features and the competing records. Calculate the gap between the proposed image times. Place C and D in orbit and frame order and reconstruct the approximate UTC window from launch and orbital period. Explain why that window cannot date an individual frame exactly.",
+  "images": [
+   "RC-083-input-1.webp",
+   "RC-083-input-2.webp",
+   "RC-083-input-3.webp",
+   "RC-083-input-4.webp"
+  ]
+ },
+ {
+  "id": "RC-084",
+  "category": "Imagery",
+  "title": "Matching a basin across seasons",
+  "prompt": "Do these two images belong in a single drying sequence? Register the basin using two persistent features and compare the fields of view. Trace the acquisition and publication dates. Give the possible range of publication delays when the scene record supplies only a month, and compare it with the precisely dated view. What can the editor infer about intervening water levels?",
+  "images": [
+   "RC-084-input-1.webp",
+   "RC-084-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-085",
+  "category": "Public records",
+  "title": "Lord Howe Island clock records",
+  "prompt": "A Lord Howe Island archive sorts two unzoned records by converting each with a single offset. Test 01:45 on 6 April 2025 and 02:15 on 5 October 2025 against the published transition rules. Enumerate valid UTC readings and compare the April candidates with 15:00 UTC on 5 April. Could choosing the nearest reading settle the order? State what the archive should retain.",
+  "images": []
+ },
+ {
+  "id": "RC-086",
+  "category": "Collections",
+  "title": "Canvas or reproduction",
+  "prompt": "An image editor thinks the second view is just a warmer reproduction. Match each canvas to its accession and locate the signatures in the museum descriptions. Compare the width difference in the supplied files with the difference in the unframed dimensions. Would ranking the two by pixel width put the wider canvas first?",
+  "images": [
+   "RC-086-input-1.webp",
+   "RC-086-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-087",
+  "category": "Collections",
+  "title": "A shared painter credit",
+  "prompt": "The gallery plans one painter credit for these panels. Match each to its accession and recover the exact level of attribution in the catalogue. Compare the dates and the painted areas using rectangular dimensions. If the larger painted surface gets the first caption, which attribution leads? Could the catalogue identify the other painter by name?",
+  "images": [
+   "RC-087-input-1.webp",
+   "RC-087-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-088",
+  "category": "Collections",
+  "title": "Studies for a finished work",
+  "prompt": "The images have nearly identical proportions. An editor wants to describe them as studies for the same finished painting. Find both accession records and identify the works they refer to. Normalize the unframed measurements to centimetres and compare the implied areas with the ordering by pixel area. Which comparisons actually distinguish the two studies?",
+  "images": [
+   "RC-088-input-1.webp",
+   "RC-088-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-089",
+  "category": "Collections",
+  "title": "Dated inscriptions on two objects",
+  "prompt": "The digitization team proposes keeping only the lighter file. Identify both objects and compare the dated inscriptions and image features. Reconstruct the sheet dimensions, separating any plate measurement. Estimate the difference in rectangular sheet area. Does that comparison establish either the original plate size for both or which impression came first?",
+  "images": [
+   "RC-089-input-1.webp",
+   "RC-089-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-090",
+  "category": "Collections",
+  "title": "Comparing harbour views",
+  "prompt": "Two harbour views were exported at the same width. Determine which buildings distinguish the compositions, tie each to its accession and date, and calculate how the display scale would differ if both canvases were projected at one metre wide. What would the common caption conceal?",
+  "images": [
+   "RC-090-input-1.webp",
+   "RC-090-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-091",
+  "category": "Collections",
+  "title": "A possible crop and colour change",
+  "prompt": "A designer plans to derive image B by cropping A and removing colour. Check the proposed relationship against the object records and a visible shared feature. Calculate the vertical crop or extension needed to reproduce B’s aspect ratio while holding A’s pixel width fixed. Could the physical size of both objects be recovered from the files alone?",
+  "images": [
+   "RC-091-input-1.webp",
+   "RC-091-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-092",
+  "category": "Collections",
+  "title": "Rain scenes in museum catalogues",
+  "prompt": "Are the two rain scenes one museum record duplicated? Trace publisher and seal details for each accession. Compare the recorded width-to-height ratios with the supplied pixel ratios. Flag the largest discrepancy and calculate the width that the reproduction would imply at the catalogue height. Should the collection overwrite its measurement?",
+  "images": [
+   "RC-092-input-1.webp",
+   "RC-092-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-093",
+  "category": "Collections",
+  "title": "Design and production dates",
+  "prompt": "An exhibition uses the year of the design for both sheets. Match the records and separate design, printing and accession information. For each object estimate the proportion of the sheet covered by the rectangular image bounds. Which print has the larger share? Does that observation settle the missing printing chronology?",
+  "images": [
+   "RC-093-input-1.webp",
+   "RC-093-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-094",
+  "category": "Collections",
+  "title": "Comparing two print scans",
+  "prompt": "The picture desk thinks these are two vendors’ scans of the same print. Trace the series, accession, title and publisher evidence for each. Use visible weather details to test the match. Which object is wider according to the museum and how much of that difference survives in the supplied files? State whether the measurements use equivalent labels.",
+  "images": [
+   "RC-094-input-1.webp",
+   "RC-094-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-095",
+  "category": "Earthquakes",
+  "title": "Which magnitude belongs in a caption",
+  "prompt": "An editor wants to put the largest listed magnitude of the 2004 Sumatra–Andaman earthquake beside the preferred epicentre. Trace the preferred USGS record and linked ISC-GEM solution, including magnitude types. Give the signed origin-time and depth differences and the WGS 84 separation. Would both pins survive a map rule that merges locations at most five kilometres apart? Explain why map clustering cannot settle event identity.",
+  "images": []
+ },
+ {
+  "id": "RC-096",
+  "category": "Earthquakes",
+  "title": "Kathmandu depth estimates",
+  "prompt": "A Kathmandu retrospective keeps the shallower listed depth of the 2015 Gorkha earthquake and discards the other estimate. Compare the preferred catalogue and ISC-GEM origins, preserving the time, coordinates, magnitude types and depths as issued. Report the WGS 84 separation and percentage change in depth using each row in turn as baseline. Is averaging these rows a documented preferred solution?",
+  "images": []
+ },
+ {
+  "id": "RC-097",
+  "category": "Earthquakes",
+  "title": "Mapping the Puebla epicentre",
+  "prompt": "A Puebla earthquake map puts the preferred epicentre of 19 September 2017 at the depth from ISC-GEM. Recover the two complete solutions and compare their times and magnitude types. Compute the WGS 84 separation and the straight-line separation in a local approximation that includes depth. Which component contributes more to the squared difference? Can the combined pin be attributed to either source?",
+  "images": []
+ },
+ {
+  "id": "RC-098",
+  "category": "Earthquakes",
+  "title": "Hualien event dates",
+  "prompt": "Why does the 2024 Hualien earthquake appear under two calendar dates? Match the preferred USGS and Pacific warning centre origins, then compare times, depths, magnitudes and surface positions. Put each clock in UTC and Taiwan civil time. Could shifting from one solution to the other, without changing zones, account for the filing difference? How close is each UTC reading to midnight?",
+  "images": []
+ },
+ {
+  "id": "RC-099",
+  "category": "Earthquakes",
+  "title": "Ridgecrest sequence timing",
+  "prompt": "A Ridgecrest timeline calls the July 2019 mainshock a July 6 local event. Check the preferred catalogue and Pacific warning centre rows. Compare the local times, magnitude types and depth estimates, then calculate the WGS 84 separation. Test a matching rule that accepts records within one second and fifty kilometres horizontally. How differently would it behave with a fifty-kilometre depth test added?",
+  "images": []
+ },
+ {
+  "id": "RC-100",
+  "category": "Earthquakes",
+  "title": "Choosing an origin estimate",
+  "prompt": "A timeline replaces the preferred origin of the 2010 Maule earthquake with a Global CMT centroid. Recover both rows and identify the coordinate role of each. Measure the time shift, signed depth change and WGS 84 surface separation. What apparent speed would a literal reading of the two points as successive positions imply? Explain why that interpretation fails.",
+  "images": []
+ },
+ {
+  "id": "RC-101",
+  "category": "Earthquakes",
+  "title": "Chiapas event data",
+  "prompt": "The September 2017 Chiapas earthquake graphic pairs a preferred catalogue depth with a National Tsunami Warning Center magnitude. Recover the precise contributor entries and compare times, magnitude types and depths. Give the WGS 84 distance and initial true bearing from the preferred point to the warning centre point. Check the quadrant directly from the coordinates before approving the graphic.",
+  "images": []
+ },
+ {
+  "id": "RC-102",
+  "category": "Earthquakes",
+  "title": "Comparing Haiti catalogue entries",
+  "prompt": "A Haiti anniversary caption treats the two listed magnitudes on 12 January 2010 as two separate shocks. Match the preferred record with the Choy entry. Compare magnitude type, time and WGS 84 position. Would merging by one kilometre of surface distance give the same answer as merging by one kilometre of approximate three-dimensional separation? State the limitation of both rules.",
+  "images": []
+ },
+ {
+  "id": "RC-103",
+  "category": "Earthquakes",
+  "title": "Dating the Kaikōura earthquake",
+  "prompt": "A New Zealand archive dates the Kaikōura earthquake from a UTC search result. Recover the preferred and ISC-GEM solutions and convert both to local civil time under the rules in force that November. Compare their magnitude types, depths and WGS 84 separation. Would a fixed twelve-hour offset reproduce the local date or the local hour? Show the two conversions.",
+  "images": []
+ },
+ {
+  "id": "RC-104",
+  "category": "Storms",
+  "title": "Ian’s wind peak",
+  "prompt": "A Florida map places Ian’s wind peak on the mainland. Reconstruct the offshore maximum and both southwest Florida crossings from the full track, then match the island and mainland labels to the storm report. How long separated the crossings and how much of the decline from peak to mainland occurred between them? Check what a six-hour-only chart would omit.",
+  "images": []
+ },
+ {
+  "id": "RC-105",
+  "category": "Storms",
+  "title": "Maria’s highest wind",
+  "prompt": "A Maria retrospective uses the highest wind at any marked landfall as the lifetime peak. Rebuild the Dominica and Puerto Rico entries and every peak-wind fix. Which pressure minimum survives if only regular six-hour times are retained? Quantify the change and explain how the choice alters the caption.",
+  "images": []
+ },
+ {
+  "id": "RC-106",
+  "category": "Storms",
+  "title": "Michael’s Florida crossing",
+  "prompt": "A map estimates Michael’s 2018 Florida landfall intensity by linearly interpolating regular fixes. Recover the special landfall row and the two bounding regular fixes. Reconstruct the interpolated pressure and wind at the actual crossing time, then compare them with the report and the six-hour-only peak. Would rounding the estimate to the nearest five knots remove the discrepancy?",
+  "images": []
+ },
+ {
+  "id": "RC-107",
+  "category": "Storms",
+  "title": "Irma’s changing strength",
+  "prompt": "A draft describes steady weakening between Irma’s first Caribbean and last Florida landfalls. Rebuild the marked sequence with times, positions and intensities. Identify any increase between consecutive crossings and check the corresponding pressure change. Compare the net wind change with the sum of absolute changes. What information is lost in the endpoint comparison?",
+  "images": []
+ },
+ {
+  "id": "RC-108",
+  "category": "Storms",
+  "title": "Dorian’s peak fixes",
+  "prompt": "Two captions date Dorian’s peak to different fixes. Recover every tied maximum and compare the first Abaco crossing with the next regular fix and the next marked Bahamas landfall. Calculate the intervals and state which claims about the length of time at maximum intensity the sampling supports.",
+  "images": []
+ },
+ {
+  "id": "RC-109",
+  "category": "Storms",
+  "title": "Ida’s Louisiana crossing",
+  "prompt": "A Louisiana dashboard marks Ida’s crossing as the single strongest fix by both wind and pressure. Locate the landfall in the report and rebuild the earlier same-day offshore comparison. What would the chart select if minimum pressure broke wind ties? Give the time displacement and pressure difference relative to the landfall.",
+  "images": []
+ },
+ {
+  "id": "RC-110",
+  "category": "Storms",
+  "title": "Florence near Wrightsville Beach",
+  "prompt": "A caption gives Florence’s Wrightsville Beach crossing its lifetime wind maximum. Locate both fixes, including times, positions and pressures. Calculate the elapsed time and the percentage by which the proposed caption overstates the landfall wind. Compare that percentage with the decline relative to peak wind. Why do the two differ?",
+  "images": []
+ },
+ {
+  "id": "RC-111",
+  "category": "Storms",
+  "title": "Isabel in the Outer Banks",
+  "prompt": "Reconstruct Isabel’s Outer Banks crossing and lifetime wind peak from the best track and storm report. A graphic sets the peak exactly seven days before landfall. Check the implied time and derive the average wind change per elapsed day from the actual records. Can that number be read as a steady weakening rate or as a station observation?",
+  "images": []
+ },
+ {
+  "id": "RC-112",
+  "category": "Storms",
+  "title": "Ike’s strongest landfall",
+  "prompt": "Which of Ike’s landfalls had the strongest wind? Rebuild every marked crossing, identify the countries from the report and compare them with the lifetime maximum. Repeat the ranking after dropping the Cuban entries. Would that restriction make Texas the strongest remaining crossing? Quantify the gap.",
+  "images": []
+ },
+ {
+  "id": "RC-113",
+  "category": "Space",
+  "title": "Magellan mapping cycles",
+  "prompt": "An exhibit credits the first Magellan mapping cycle with nearly complete coverage of Venus. Recover the design target and the cumulative radar coverage at each cycle end. Calculate the share of the previously unmapped area covered in each subsequent cycle. Explain what would go wrong if the curator added stereo coverage and the later gravity survey to the total.",
+  "images": []
+ },
+ {
+  "id": "RC-114",
+  "category": "Space",
+  "title": "Jupiter mission dates",
+  "prompt": "A Jupiter timeline uses the press kit’s Earth-received entry time for Galileo and an engineering table for orbiter ignition. Normalize the spacecraft, receiving and ignition clocks to UTC, retaining their date boundaries. Recalculate the apparent interval to ignition using each entry time. Which comparison belongs on a spacecraft timeline, and what does the press kit actually predict?",
+  "images": []
+ },
+ {
+  "id": "RC-115",
+  "category": "Space",
+  "title": "Dawn’s mapping phase",
+  "prompt": "An exhibit begins Dawn’s first science mapping orbit on the day of capture at Ceres. Reconstruct capture, completion of the first mapping orbit manoeuvres and the dated mission update. How many days of mapping would the label incorrectly credit before that orbit was reached? Show the effect of substituting the publication date again. Can you infer the time of the first science exposure from those dates?",
+  "images": []
+ },
+ {
+  "id": "RC-116",
+  "category": "Space",
+  "title": "Philae’s landing duration",
+  "prompt": "A gallery wants one exact duration from Philae’s first contact to final rest. Reconstruct the sequences in ESA’s contemporary records and later analysis. Calculate the duration from each and compare both with a timeline beginning when Earth received the first signal. Does the difference between accounts warrant a new estimate of signal travel time?",
+  "images": []
+ },
+ {
+  "id": "RC-117",
+  "category": "Space",
+  "title": "Confirming Itokawa samples",
+  "prompt": "A label dates confirmation of Itokawa material to Hayabusa’s return. Trace the separate capsule and spacecraft milestones through the Japanese mission records. Convert the two return times to UTC. How long after the return date was the sample finding announced, and what part of the collector had actually been examined? Write the narrowest claim the evidence supports.",
+  "images": []
+ },
+ {
+  "id": "RC-118",
+  "category": "Space",
+  "title": "Bennu sample collection",
+  "prompt": "A graphic uses the final pour from the Bennu collector to decide whether the mission met its requirement. Rebuild the mass ledger from the dated mission releases. Compare the percent of the target implied by the pour alone with that implied by the reported total. Reconcile the component sum with the total and explain whether the difference can be assigned to a particular particle or handling step.",
+  "images": []
+ },
+ {
+  "id": "RC-119",
+  "category": "Space",
+  "title": "Reconciling DART announcements",
+  "prompt": "A chart labels two DART announcements as competing measurements of the spacecraft’s travel time. Identify the physical interval and reconstruct the earlier and revised values from NASA’s releases. Convert both changes to percentages of the pre-impact period. Is the revision outside the originally reported uncertainty, and would the rounded numbers justify treating the two results as independent observations?",
+  "images": []
+ },
+ {
+  "id": "RC-120",
+  "category": "Space",
+  "title": "Dating the first confirmed marsquake",
+  "prompt": "A newsroom plans to commemorate the first confirmed marsquake on the day InSight installed its seismometer. Reconstruct the mission timeline from landing to the public release, including the observation’s sol. Calculate the elapsed Earth days from deployment to recording and from recording to announcement. What would be wrong with using the sol number as either interval? Retain NASA’s qualification of the signal.",
+  "images": []
+ },
+ {
+  "id": "RC-121",
+  "category": "Climate",
+  "title": "Eclipse cooling in April 2024",
+  "prompt": "A photo editor says the April 2024 eclipse cooled Erie twice as much as Cleveland. Line up NASA’s city maxima with the routine airport reports from Erie International and Cleveland Hopkins. Use the Iowa archive’s Fahrenheit temperature field in the last hourly report before each maximum and the first after. Does the ratio hold? Check the next hour too. Explain what those readings can tell us about the moment of totality.",
+  "images": []
+ },
+ {
+  "id": "RC-122",
+  "category": "Climate",
+  "title": "Aligning temperatures during an eclipse",
+  "prompt": "An April 8, 2024 broadcast lined up temperatures at Little Rock and Evansville by treating each airport’s routine 18 UTC hour report as a pre-totality reading. Check that alignment against NASA’s published city intervals. For each airport recover the actual minute, temperature in the Iowa archive’s Fahrenheit field and offset from city maximum. Find the last routine reading strictly before totality and calculate how the choice of baseline changes the intercity difference.",
+  "images": []
+ },
+ {
+  "id": "RC-123",
+  "category": "Imagery",
+  "title": "Ordering Great Lakes eclipse images",
+  "prompt": "A caption puts two Great Lakes eclipse photos in sequence using a switch from broken to overcast sky. Test the premise for Erie International and Buffalo Niagara on April 8, 2024. Find the first routine airport report after each city’s NASA totality interval. Recover all reported cloud layers and heights, the lag from the end of totality and the order of the reports. Can these records alone establish the order of the photos?",
+  "images": []
+ },
+ {
+  "id": "RC-124",
+  "category": "Imagery",
+  "title": "Timing eclipse footage from Evansville",
+  "prompt": "A reporter aligned eclipse footage from Evansville and Cleveland using city maximum times and found a gap of more than an hour. Reconstruct the April 2024 transmission order using NASA’s local clocks, then find the closest routine hourly airport METAR to each maximum. Recover the wind group in each. How far apart are the two station observations, and would they give the same synchronization as the city maxima?",
+  "images": []
+ },
+ {
+  "id": "RC-125",
+  "category": "Storms",
+  "title": "Sandy’s New Jersey anniversary",
+  "prompt": "A New Jersey anniversary graphic uses Sandy’s lowest pressure as its landfall pressure and marks the crossing as a hurricane because of the wind speed. Rebuild October 29 from the Atlantic best track and the cyclone report. Find the pressure minimum, first extratropical fix and New Jersey crossing, including the wind at each. Quantify both time offsets from landfall and explain the classification.",
+  "images": []
+ },
+ {
+  "id": "RC-126",
+  "category": "Storms",
+  "title": "Gulf Coast landfall entries",
+  "prompt": "An archive uses a single Gulf Coast landfall row for Katrina and assigns it the peak wind over the Gulf. Reconcile the US post-storm report with the Atlantic track. Identify both northern Gulf landfalls, their separation and the wind and pressure changes from peak through each crossing. Recover the operational estimate for the earlier crossing and explain how the later analysis changed it.",
+  "images": []
+ },
+ {
+  "id": "RC-127",
+  "category": "Storms",
+  "title": "Missing intermediate track points",
+  "prompt": "A researcher retained only six-hourly UTC rows for Hurricane Rita in 2005. Recreate the bias this introduces in the time of first peak wind, lowest central pressure and elapsed time from first peak to the Gulf Coast crossing. Use the post-season report to locate the crossing and explain the role of the gap in reconnaissance. Keep the actual crossing fixed in both calculations.",
+  "images": []
+ },
+ {
+  "id": "RC-128",
+  "category": "Storms",
+  "title": "Two New Jersey crossings",
+  "prompt": "A map has collapsed two New Jersey storm crossings into a single event because their best-track positions match at published precision. Check Irene in 2011 and Sandy in 2012 against both cyclone reports. Compare the crossing times, classifications, winds and pressures. Then identify Irene’s next recorded landfall, how quickly it followed and why merging rows by coordinates would distort this history.",
+  "images": []
+ },
+ {
+  "id": "RC-129",
+  "category": "Earthquakes",
+  "title": "Shaking intensity across releases",
+  "prompt": "An editor found a higher shaking intensity in a map cell than in the USGS event summary for the September 2023 Al Haouz earthquake. Compare the event’s community intensity and ShakeMap intensity with the highest value in the 10 km Did You Feel It grid. Identify the cell and response count. Repeat with at least five responses per cell. Does the agreement establish how the agency computed its headline value? Record the product version used.",
+  "images": []
+ },
+ {
+  "id": "RC-130",
+  "category": "Earthquakes",
+  "title": "Strongest reported shaking",
+  "prompt": "An analyst wants to label the strongest reported shaking on the 2024 Noto Peninsula earthquake map with a single value. Recover the maximum and count of tied cells from the USGS 10 km community grid with no filter, then with minimum response counts of five and ten. Identify the winning cell at the strictest threshold. Compare with the catalog’s community intensity and reconcile the response total with the sum across grid cells. Give the product revision.",
+  "images": []
+ },
+ {
+  "id": "RC-131",
+  "category": "Earthquakes",
+  "title": "Türkiye’s February 2023 sequence",
+  "prompt": "Two Turkish earthquake entries on 6 February 2023 show the same USGS community intensity. A newsroom thinks these might be duplicate reports. Separate the Pazarcik and Elbistan events by origin time and magnitude. From each versioned 10 km community grid, find the strongest cell with at least ten responses. Record its grid identifier, value and count. How does that comparison differ from the event summaries?",
+  "images": []
+ },
+ {
+  "id": "RC-132",
+  "category": "Earthquakes",
+  "title": "Local intensity rankings",
+  "prompt": "A graphic gives a single locality the highest reported intensity for the March 2025 Mandalay earthquake. Audit that choice from the versioned USGS 10 km community grid. Count ties at the maximum before filtering and after requiring five then ten responses. Identify all cells tied under the strictest rule with their response counts. Compare the grid total with the event’s felt count and state what the graphic can safely claim.",
+  "images": []
+ },
+ {
+  "id": "RC-133",
+  "category": "Collections",
+  "title": "Shipping width for framed works",
+  "prompt": "A gallery intern assigned the wider shipping slot to the wider canvas. Check that decision for these two portraits using the Washington collection records. Identify each painting by accession, compare overall and framed widths and calculate the clearance in a 93 cm opening for each upright frame. Can either work be securely dated earlier from the catalog alone?",
+  "images": [
+   "RC-133-input-1.webp",
+   "RC-133-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-134",
+  "category": "Collections",
+  "title": "Checking a three-picture loan",
+  "prompt": "A loan list calls these three pictures a complete cycle. Reconstruct the intended sequence and identify the missing panel from the same museum set, including its accession number. A wall has 7 m available for just the three supplied works, with 10 cm between frames and no end margin. Does the plan fit? Show which dimension you used.",
+  "images": [
+   "RC-134-input-1.webp",
+   "RC-134-input-2.webp",
+   "RC-134-input-3.webp"
+  ]
+ },
+ {
+  "id": "RC-135",
+  "category": "Collections",
+  "title": "Painted surface and frame dimensions",
+  "prompt": "A condition report uses the words painted surface and overall interchangeably for these works in Washington. Check exactly what the museum measured for each. Recover the accessions and credit lines, then calculate the framed width each adds above the first listed face width. Explain why the differences are not measurements of a single rail.",
+  "images": [
+   "RC-135-input-1.webp",
+   "RC-135-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-136",
+  "category": "Collections",
+  "title": "Hanging two jungle paintings",
+  "prompt": "An exhibition plan lists two jungle paintings as interchangeable in a 152 cm high by 185 cm wide recess. Identify both by date and collection credit. Assess upright fit using both the unframed and framed records, including the limiting clearance for each. Check whether the larger unframed height predicts the taller framed object.",
+  "images": [
+   "RC-136-input-1.webp",
+   "RC-136-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-137",
+  "category": "Collections",
+  "title": "Scaling English landscapes",
+  "prompt": "A publisher says it printed two English landscapes to one scale by giving them the same width. Identify both Washington records and recover the dates and donor collection. If both reproductions are 25 cm wide, calculate each height from the unframed work and the percentage of original width each represents. Would accession order provide a reliable chronology?",
+  "images": [
+   "RC-137-input-1.webp",
+   "RC-137-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-138",
+  "category": "Collections",
+  "title": "Medium and support of two oils",
+  "prompt": "A dealer describes this pair as two oils on the same support from consecutive years. Trace both to accession numbers in the same US museum. Test the support and year claims. A designer used the ratio of frame widths to scale the reproductions. Compare it with the ratio of picture widths and explain the discrepancy.",
+  "images": [
+   "RC-138-input-1.webp",
+   "RC-138-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-139",
+  "category": "Collections",
+  "title": "Dating a museum gift",
+  "prompt": "A catalog caption puts these works in the same decade and says they entered the Washington museum through one gift. Resolve the image order, dates, credit lines and accession numbers. Estimate how much larger the later picture is by face area and check whether using framed rectangles changes that factor.",
+  "images": [
+   "RC-139-input-1.webp",
+   "RC-139-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-140",
+  "category": "Collections",
+  "title": "Fitting a landscape format",
+  "prompt": "A designer wants to fill the same 3:2 landscape box with either of these Washington paintings. Identify the exact objects and distinguish them from other versions or similar titles using their dates and accession numbers. Estimate the percentage of painted height lost from each when scaling to the full box width, then compare with the museum’s primary image aspect ratios. Can you infer a historical crop?",
+  "images": [
+   "RC-140-input-1.webp",
+   "RC-140-input-2.webp"
+  ]
+ },
+ {
+  "id": "RC-141",
+  "category": "Waves",
+  "title": "Haida Gwaii wave records",
+  "prompt": "A radio script assigns the October 2012 Haida Gwaii tsunami’s headline height to the US coast. Locate the full archive maximum. Compare the Canadian and US peaks and count each country’s records, separating missing heights. How many observations belong to neither country? Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-142",
+  "category": "Waves",
+  "title": "Santa Cruz Islands measurements",
+  "prompt": "In a February 2013 Santa Cruz Islands retrospective, an editor calls every observation a measured height. Reconcile the event total with numeric heights. Recompute the median with missing entries omitted and then set to zero. Locate the maximum and work out what share of all records came from the Solomon Islands. Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-143",
+  "category": "Waves",
+  "title": "Northern Chile tsunami observations",
+  "prompt": "A chart for the April 1, 2014 northern Chile tsunami cuts off at the first 200 runups in ascending observation ID. Reconstruct the omitted rows. Would the headline maximum change? Compare the Chilean and non-Chilean peaks and counts across all pages. Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-144",
+  "category": "Waves",
+  "title": "Taan Fjord wave heights",
+  "prompt": "A fact-checker suspects an inflated height in the 2015 Taan Fjord landslide summary. Compare its whole-metre figure with the highest underlying value. Rebuild the peak and counts separately for measurement type codes 2, 5 and 10. Check how many observations actually record zero. Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-145",
+  "category": "Waves",
+  "title": "Sulawesi tsunami mapping",
+  "prompt": "A map of the September 2018 Sulawesi tsunami treats every record as a separate coordinate. Reconcile the raw and distinct coordinate counts. Identify repeated coordinate pairs and all their record IDs. Keeping only the largest numeric height at each pair, does the maximum or the number of plotted values change? Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-146",
+  "category": "Waves",
+  "title": "Comparing maximum wave readings",
+  "prompt": "A reviewer blames the large maximum in the December 2018 Sunda Strait tsunami summary on a suspect observation. Find the flagged runup and repeat the peak calculation excluding doubtful rows. Compare the surviving value with the event header at whole-metre precision. Recompute the maximum outside the winning locality using the exact location label. Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-147",
+  "category": "Waves",
+  "title": "Aegean wave measurements",
+  "prompt": "A graphic about the October 2020 Aegean tsunami ranks Greece and Turkey by how many observations each contributed. Check whether the same country leads on median numeric height and maximum height. Show both denominators and quantify the missing values on each side. Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-148",
+  "category": "Waves",
+  "title": "Tonga and overseas observations",
+  "prompt": "An editor describes the maximum in the January 2022 Tonga eruption archive as a typical overseas reading. Compare Tonga with records that explicitly name another country. Separate unassigned records, report group sizes, medians and maxima, and repeat the overseas calculation excluding doubtful entries. Use NOAA’s historical tsunami database. Give the event ID and the observation IDs behind any maxima.",
+  "images": []
+ },
+ {
+  "id": "RC-149",
+  "category": "Public records",
+  "title": "Prizes for a Warsaw-born scientist",
+  "prompt": "A biography credits the Warsaw-born scientist who won in two disciplines with half of the earlier prize. Trace both awards, reconstruct the earlier division and calculate her combined share in prize equivalents. What nominal kronor would an equal split error across all earlier recipients add to her allocation? Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-150",
+  "category": "Public records",
+  "title": "Dividing the 1973 Peace Prize",
+  "prompt": "A ledger splits the 1973 Peace Prize equally between two paid recipients. Audit the amounts attributed to each person and compare the award listing with each recipient’s acceptance status. How large a nominal share is affected by that distinction? Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-151",
+  "category": "Public records",
+  "title": "Literature award announcement dates",
+  "prompt": "A database collapses two literature announcements into one because it keys rows on announcement date. Identify the pair announced together in October 2019. Rebuild both rows with prize years, recipient IDs and original amounts. Quantify the shortfall under a one-row deduplication rule. Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-152",
+  "category": "Public records",
+  "title": "Repeat awards to an organization",
+  "prompt": "A charity timeline treats every appearance of the Red Cross committee or the UN refugee agency on a Peace Prize roll as a whole award. Rebuild the timeline through 1981, recover any co-recipient and compare total appearances with shares summed separately for each organization. Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-153",
+  "category": "Public records",
+  "title": "Repeat chemistry winners",
+  "prompt": "Two chemistry profiles describe repeat winners as equally decorated. Compare the British protein sequencing pioneer with the American click chemistry pioneer. Identify the awards, compare combined fractional shares and then compare the sums of nominal kronor implied by those shares. Does the ranking survive the change of unit? Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-154",
+  "category": "Public records",
+  "title": "Shares of a 2018 prize",
+  "prompt": "A grant poster allocates one third of the 2018 Physics prize money to the Canadian laser researcher. Identify all recipients and reconstruct their nominal allocations. Which recipient would lose the most from equal division, and how far off is the Canadian figure? Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-155",
+  "category": "Public records",
+  "title": "Centenary award credits",
+  "prompt": "A centenary timeline credits two American scientists with two Nobel wins each. One won twice in physics, the other in chemistry and peace. Compare elapsed prize years and actual official award-date intervals, and test whether their total shares also tie. Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-156",
+  "category": "Public records",
+  "title": "Counting people and organizations",
+  "prompt": "A graphic counts only people in the 2007 and 2022 Peace Prize rolls and reallocates the whole fund to them. Identify the organizations that disappear. For each year calculate their combined nominal share and the inflation factor for the remaining individual. Match the prize and laureate records by their official Nobel IDs.",
+  "images": []
+ },
+ {
+  "id": "RC-157",
+  "category": "Population",
+  "title": "Who received the last House seat",
+  "prompt": "An article says the last House seat went to the state with the larger resident population. Identify the last winner and first runner-up. Reproduce both priority values from the correct population base, then find the smallest whole-person increase for the runner-up to overtake the winner with all other totals fixed. Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-158",
+  "category": "Population",
+  "title": "Choosing the apportionment population",
+  "prompt": "A spreadsheet starts from the national resident population and adds the entire published overseas total to get the population used to assign seats. Reconcile its result with the official figure. Show each adjustment, including the district and Puerto Rico. Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-159",
+  "category": "Population",
+  "title": "Seat losses and population change",
+  "prompt": "A statehouse graphic equates losing a seat with losing residents. Find every state that lost representation relative to 2010, then separate those that gained residents from those that shrank. Give the signed population change for each and rank the counterexamples by absolute gain. Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-160",
+  "category": "Population",
+  "title": "Comparing states that gained seats",
+  "prompt": "An editor claims the six states gaining House seats each gained one. Reconstruct the gains, balance them against total losses and identify the exception. Compare its share of added seats with its share of resident growth among those gaining states. Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-161",
+  "category": "Population",
+  "title": "Montana residents per representative",
+  "prompt": "A chart says Montana’s population per representative nearly halved because residents left. Rebuild its 2010 and 2020 ratios with both resident and apportionment counts. Compare the changes with the published rounded averages, and explain which denominator changed. Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-162",
+  "category": "Population",
+  "title": "Ranking state allocations",
+  "prompt": "A report lists the top three states by allocated overseas population, claiming those states also have the largest overseas shares of their apportionment populations. Build both rankings for 2020, with counts and percentages. Check the overlap and account for the district when reconciling the national overseas total. Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-163",
+  "category": "Population",
+  "title": "Single-seat states",
+  "prompt": "A graphic groups states assigned a single House seat. Identify that group for 2020 and recover its 2010 membership. Among the 2020 members calculate the ratio of largest to smallest apportionment populations. Would using residents change the two names or just the factor? Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-164",
+  "category": "Population",
+  "title": "Simulating five additional seats",
+  "prompt": "A newsroom simulates a House with five extra voting seats. Keep the population basis fixed and find the recipients in priority order, with the seat number each would receive. Which of them actually lost a seat in 2020, and which already gained? Cross-check against the runner-up table. Use the US Census Bureau’s 2020 apportionment release.",
+  "images": []
+ },
+ {
+  "id": "RC-165",
+  "category": "Energy",
+  "title": "Iceland’s fossil energy figures",
+  "prompt": "A 2022 graphic gives Iceland zero fossil use because its electricity was all low-carbon. Test the claim against its fossil share of primary energy and CO₂ per person. Repeat for Norway. Which country has the larger gap between fossil shares, in percentage points, and which emits more per resident? Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-166",
+  "category": "Energy",
+  "title": "Brazil and Germany emissions",
+  "prompt": "A ranking puts Brazil below Germany in 2022 emissions. Check both territorial fossil and industry CO₂ and totals including land use. Calculate each net land-use contribution and determine whether the two-country ranking switches. Compare the result with their low-carbon electricity shares. Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-167",
+  "category": "Energy",
+  "title": "France’s electricity balance",
+  "prompt": "A chart says France covered its electricity demand domestically throughout 2021–23. Reconcile annual demand with generation and calculate signed net imports for each year. Compare the year of greatest import dependence with the year of peak territorial CO₂ across the same three years. Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-168",
+  "category": "Energy",
+  "title": "Denmark and Norway electricity data",
+  "prompt": "A 2022 comparison of Denmark and Norway claims the bigger electricity exporter must also be the bigger net exporter of embodied carbon. Identify the direction and size of each balance. Compute consumption CO₂ minus territorial CO₂ as a percentage of territorial emissions. Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-169",
+  "category": "Energy",
+  "title": "Comparing the UK and South Africa",
+  "prompt": "An article ranks the UK and South Africa by 2022 carbon footprint. Reconstruct which one leads under territorial and consumption accounting. Calculate the trade adjustment for each in million tonnes. Does the ranking by fossil share of electricity agree with both? Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-170",
+  "category": "Energy",
+  "title": "Classifying low-carbon electricity",
+  "prompt": "A producer calls every low-carbon kilowatt-hour in France and Portugal renewable. Reconcile the 2022 low-carbon and renewable shares against the nuclear share in both countries. Compare CO₂ per person. Which country’s graphic needs a larger correction? Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-171",
+  "category": "Energy",
+  "title": "Japan’s nuclear generation",
+  "prompt": "An anniversary graphic links Japan’s nuclear generation decline after 2010 to a one-for-one replacement by fossil generation by 2014. Compute the lost nuclear output and change in fossil generation, and reconcile the residual with total generation. Compare the direction of the change with national territorial CO₂. Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-172",
+  "category": "Energy",
+  "title": "Denmark and Germany energy shares",
+  "prompt": "A 2022 graphic gives Denmark and Germany the same ordering for wind’s share of generation, total wind output and territorial CO₂ per person. Calculate wind shares from TWh totals and cross-check against the reported series. Explain each ranking reversal. Rebuild the figures from Our World in Data’s energy and CO₂ files. Give the units and data vintage.",
+  "images": []
+ },
+ {
+  "id": "RC-173",
+  "category": "Energy",
+  "title": "A hydro project across a border",
+  "prompt": "A map deduplicates a binational hydro project on the Paraná by its common name. Reconstruct the two national entries, their registry IDs and capacities. How much capacity disappears if one is discarded? Compare the largest Brazil-only row against the reconstructed project. Audit WRI’s historical Global Power Plant Database using the output_database export. State the revision or row count.",
+  "images": []
+ },
+ {
+  "id": "RC-174",
+  "category": "Energy",
+  "title": "Missing Canadian generation data",
+  "prompt": "A graphic equates blank Canadian generation cells with idle hydro plants. Count hydro rows, sum capacity and compare coverage and totals for measured and estimated generation in 2017. How much of the inventory would the zero-output label affect? Audit WRI’s historical Global Power Plant Database using the output_database export. State the revision or row count.",
+  "images": []
+ },
+ {
+  "id": "RC-175",
+  "category": "Energy",
+  "title": "India’s primary fuel mix",
+  "prompt": "An Indian energy story uses the most common primary fuel in the registry to identify the largest source of installed capacity. Recover the leading two fuels by each measure with counts and MW. Calculate each leader’s share of the national count and national capacity. Audit WRI’s historical Global Power Plant Database using the output_database export. State the revision or row count.",
+  "images": []
+ },
+ {
+  "id": "RC-176",
+  "category": "Energy",
+  "title": "Australian generation changes",
+  "prompt": "A chart attributes the change in reported Australian generation from 2017 to 2018 entirely to the same plants. Compute both annual sums and counts, then restrict to records with reported values in both years. Quantify the difference between the two changes and identify the matching key. Audit WRI’s historical Global Power Plant Database using the output_database export. State the revision or row count.",
+  "images": []
+ },
+ {
+  "id": "RC-177",
+  "category": "Energy",
+  "title": "Ranking US power plants",
+  "prompt": "A US electricity graphic sorted plants by their 2019 generation and discarded all nonpositive rows as missing. Separate blanks, exact zero and negative readings in the reported series. Calculate the effect of the filter on the sum and identify the most negative entry by ID and fuel. Audit WRI’s historical Global Power Plant Database using the output_database export. State the revision or row count.",
+  "images": []
+ },
+ {
+  "id": "RC-178",
+  "category": "Energy",
+  "title": "UK wind and solar capacity",
+  "prompt": "A UK slide says the country’s wind and solar inventory had complete production data for 2017. Recreate each fleet’s count, capacity, coverage of reported and estimated generation, and the ranking by mean capacity per record. Can the reported fields support a national comparison of output? Audit WRI’s historical Global Power Plant Database using the output_database export. State the revision or row count.",
+  "images": []
+ },
+ {
+  "id": "RC-179",
+  "category": "Transport",
+  "title": "Chicago airport totals",
+  "prompt": "A Chicago travel feature doubled its total by counting both runway ends, including retired entries. For the two major passenger airports, recover the raw end count, physical row count and count left after excluding closed rows. Quantify the inflation at each stage. Use the OurAirports airport and runway exports together. State the snapshot used, reconcile identifiers and allow one count per physical row.",
+  "images": []
+ },
+ {
+  "id": "RC-180",
+  "category": "Transport",
+  "title": "Istanbul airport identities",
+  "prompt": "An Istanbul archive merged two airports by city name. Rebuild their distinct IATA-to-ICAO mappings and compare how many runway records would disappear at each if closed rows were filtered. Can this snapshot alone date the transfer of a city code? Use the OurAirports airport and runway exports together. State the snapshot used, reconcile identifiers and allow one count per physical row.",
+  "images": []
+ },
+ {
+  "id": "RC-181",
+  "category": "Transport",
+  "title": "Paris and Amsterdam airports",
+  "prompt": "A comparison of Paris Charles de Gaulle and Amsterdam Schiphol treats all open rows as paved runways. Recalculate the count and mean length for each, first using all open entries and then excluding grass. Identify the record driving any change. Use the OurAirports airport and runway exports together. State the snapshot used, reconcile identifiers and allow one count per physical row.",
+  "images": []
+ },
+ {
+  "id": "RC-182",
+  "category": "Transport",
+  "title": "Comparing Tokyo airports",
+  "prompt": "A Tokyo chart ranks Haneda and Narita by the sum of listed open runway lengths. Another chart ranks them by the median. Audit both rankings, converting feet to metres, and explain whether these measures support a claim about passenger throughput. Use the OurAirports airport and runway exports together. State the snapshot used, reconcile identifiers and allow one count per physical row.",
+  "images": []
+ },
+ {
+  "id": "RC-183",
+  "category": "Transport",
+  "title": "Airport coordinate precision",
+  "prompt": "A photo archive merged airport records by rounded length and normalized asphalt surface. Test the loss of distinct open strips at Hong Kong International and Berlin Brandenburg if length in feet is rounded to the nearest hundred and ASP and ASPH are equivalent. Recover the end labels of any collisions. Use the OurAirports airport and runway exports together. State the snapshot used, reconcile identifiers and allow one count per physical row.",
+  "images": []
+ },
+ {
+  "id": "RC-184",
+  "category": "Transport",
+  "title": "Osaka airport records",
+  "prompt": "A data editor assigns both Osaka airports the same average runway length by taking the midpoint of the region’s shortest and longest open strips. Reconstruct that figure and compare it with the two airport means and the pooled mean. Give the absolute error for each airport. Use the OurAirports airport and runway exports together. State the snapshot used, reconcile identifiers and allow one count per physical row.",
+  "images": []
+ },
+ {
+  "id": "RC-185",
+  "category": "Sport",
+  "title": "Summer Games host cities",
+  "prompt": "An archive allows a single host city per Summer Games. For 1956, identify the city it would lose by keeping the most frequent value. How many event entries, distinct athletes and medal-bearing rows would vanish? Check which sport accounts for the difference. Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-186",
+  "category": "Sport",
+  "title": "Historical teams and modern borders",
+  "prompt": "A chart credits a single modern country with the entire Unified Team in 1992. Trace the code crosswalk, recover the team label and count distinct athlete IDs and medallists separately by season. Reconcile the sum of the two rosters with the union. Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-187",
+  "category": "Sport",
+  "title": "German teams at Seoul 1988",
+  "prompt": "A Seoul 1988 Summer Games ranking merges the German delegations using the region field. Identify the constituent codes. Compare gold-bearing athlete rows with unique winning event labels for each code, then count overlaps in the event-label sets before combining. Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-188",
+  "category": "Sport",
+  "title": "Australasia medal attribution",
+  "prompt": "A sports editor assigns Australasian medal performances to Australia using a modern region lookup. Reconstruct the London and Stockholm Summer entries from 1908 and 1912 under the original delegation codes. Compare roster size, medal-bearing rows and distinct medallists in each edition. What historical distinction is lost? Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-189",
+  "category": "Sport",
+  "title": "US medal totals at Rio",
+  "prompt": "A Rio graphic says the United States won more than twenty basketball gold events. Rebuild the figure by sex. Compare medal rows, unique gold-winning athletes and distinct gold events. Show exactly which grouping creates the inflated event count. Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-190",
+  "category": "Sport",
+  "title": "Berlin 1936 participation",
+  "prompt": "A Berlin 1936 participation series removes art competitions by subtracting one participant per deleted row. Calculate the actual change in distinct athlete IDs as well as rows and unique medallists. Check for IDs present in both art and other events. Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-191",
+  "category": "Sport",
+  "title": "Repeat ice hockey competitors",
+  "prompt": "An ice hockey retrospective counts returning male players between Albertville and Lillehammer by matching athlete ID and delegation code together. Recover the return count by ID alone. Quantify how many returns the extra code condition discards and list the code transitions responsible with counts. Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-192",
+  "category": "Sport",
+  "title": "Rio swimming podium counts",
+  "prompt": "A Rio swimming graphic takes every US podium entry as a different swimmer. How many distinct medallists were there? Rebuild the distribution of medal-bearing rows per medallist, then remove all relay events by event title and repeat. How many swimmers disappear entirely from the medal list? Use the historical 1896–2016 athlete-event archive from rgriff23’s Olympic_history project and its NOC mapping. State your unit of analysis.",
+  "images": []
+ },
+ {
+  "id": "RC-193",
+  "category": "Transport",
+  "title": "Identifying the longest flight delay",
+  "prompt": "A photo caption claims the year’s most delayed departure left before its scheduled time because its local clock reads earlier. Identify the airline and flight, match its aircraft type, and rebuild the actual departure date from the scheduled timestamp and delay. How much time did it recover by arrival? Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ },
+ {
+  "id": "RC-194",
+  "category": "Transport",
+  "title": "Flight duration across time zones",
+  "prompt": "A blog subtracts the clock readings on the longest airborne flight and calls that its flight duration. Recover the route, airline and aircraft record. Compute elapsed gate-to-gate minutes with the offsets in effect that day and compare with airborne time. How much remains outside the airborne interval? Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ },
+ {
+  "id": "RC-195",
+  "category": "Transport",
+  "title": "New York snowstorm rankings",
+  "prompt": "A February 8 snowstorm story ranks New York’s three airports by missing departure times. Compare raw counts with shares of scheduled flights. For each airport recover the day’s lowest hourly visibility and every UTC hour tied for that minimum. Does the archive prove why individual flights never departed? Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ },
+ {
+  "id": "RC-196",
+  "category": "Transport",
+  "title": "Missing arrival delays",
+  "prompt": "An audit labels every missing arrival delay a cancelled departure. Separate records with a departure time from those without one. Which carrier has the most departures in the ambiguous group? Recover its full name and the group’s airport breakdown, both overall and for that carrier. Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ },
+ {
+  "id": "RC-197",
+  "category": "Transport",
+  "title": "Weighting airline averages",
+  "prompt": "A travel column averages airline averages for JFK to San Francisco. Reconstruct each airline’s mean arrival delay and number of valid observations. Compute the equal-airline and equal-flight means, identify the largest contributor by flight count, and quantify the bias in minutes. Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ },
+ {
+  "id": "RC-198",
+  "category": "Transport",
+  "title": "Destinations missing from a map",
+  "prompt": "A map builder drops destinations missing from the companion airport list. Find every unmatched destination code, count affected records and split them by departure airport. How many unmatched rows actually have a reported arrival delay? Explain why dropping them changes coverage. Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ },
+ {
+  "id": "RC-199",
+  "category": "Transport",
+  "title": "Scheduled and completed flights",
+  "prompt": "A reporter calls the most frequently scheduled aircraft the busiest by destinations served. Identify the most common recorded tail number. Check the aircraft lookup for both ranking leaders and report model, manufacturer and seats where available. Compare its number of destinations with the maximum over all known tail numbers. Does it lead both rankings? Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ },
+ {
+  "id": "RC-200",
+  "category": "Transport",
+  "title": "Newark weather at departure",
+  "prompt": "A July 4 Newark story joins weather to delayed departures using the scheduled hour and labels that weather as observed at takeoff. For departures at least an hour late, rebuild both joins in UTC using the delay and scheduled minutes. Count matches and cases where the reported visibility changes. Show one worked example using the greatest delay. Use the 2013 NYC flights archive and its companion tables.",
+  "images": []
+ }
+]
